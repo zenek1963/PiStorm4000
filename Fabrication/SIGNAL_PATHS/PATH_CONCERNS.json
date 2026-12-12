@@ -12,9 +12,9 @@
       "section": "fpga_to_channel",
       "connected_bits": 32,
       "minimum_estimated_ns": 0.3163935761992166,
-      "min_bit": 24,
+      "min_bit": 1,
       "maximum_estimated_ns": 1.5611017896552501,
-      "max_bit": 26,
+      "max_bit": 5,
       "spread_estimated_ns": 1.2447082134560334
     },
     {
@@ -22,9 +22,9 @@
       "section": "channel_to_kel",
       "connected_bits": 32,
       "minimum_estimated_ns": 0.11921946270476111,
-      "min_bit": 18,
+      "min_bit": 4,
       "maximum_estimated_ns": 0.9050890020366308,
-      "max_bit": 0,
+      "max_bit": 9,
       "spread_estimated_ns": 0.7858695393318696
     },
     {
@@ -32,9 +32,9 @@
       "section": "fpga_to_channel",
       "connected_bits": 32,
       "minimum_estimated_ns": 0.19925598770676436,
-      "min_bit": 3,
+      "min_bit": 0,
       "maximum_estimated_ns": 1.4122128620514909,
-      "max_bit": 17,
+      "max_bit": 5,
       "spread_estimated_ns": 1.2129568743447265
     },
     {
@@ -42,83 +42,83 @@
       "section": "channel_to_kel",
       "connected_bits": 32,
       "minimum_estimated_ns": 0.5166721832905123,
-      "min_bit": 4,
+      "min_bit": 9,
       "maximum_estimated_ns": 0.8138738235503297,
-      "max_bit": 14,
+      "max_bit": 28,
       "spread_estimated_ns": 0.2972016402598173
     }
   ],
   "DA_to_LE_PCB_relative_arrival": [
     {
       "A_bit": 0,
-      "DA_bit": 10,
-      "latch": "U10",
-      "DA_estimated_ns": 0.6853218363028893,
-      "LE_estimated_ns": 0.5708325099180929,
-      "DA_minus_LE_estimated_ns": 0.11448932638479647,
+      "DA_bit": 1,
+      "latch": "U9",
+      "DA_estimated_ns": 0.38172007737626035,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": -0.6545494358847654,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
       "A_bit": 1,
-      "DA_bit": 3,
-      "latch": "U10",
-      "DA_estimated_ns": 0.6131878016855721,
-      "LE_estimated_ns": 0.5708325099180929,
-      "DA_minus_LE_estimated_ns": 0.04235529176747921,
+      "DA_bit": 0,
+      "latch": "U9",
+      "DA_estimated_ns": 0.3163935761992166,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": -0.7198759370618092,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
       "A_bit": 2,
-      "DA_bit": 28,
-      "latch": "U8",
-      "DA_estimated_ns": 1.0272666434073068,
-      "LE_estimated_ns": 1.353394645580431,
-      "DA_minus_LE_estimated_ns": -0.3261280021731243,
+      "DA_bit": 6,
+      "latch": "U9",
+      "DA_estimated_ns": 0.45239887342914026,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": -0.5838706398318856,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
       "A_bit": 3,
-      "DA_bit": 25,
-      "latch": "U8",
-      "DA_estimated_ns": 1.0619050846255025,
-      "LE_estimated_ns": 1.353394645580431,
-      "DA_minus_LE_estimated_ns": -0.2914895609549286,
+      "DA_bit": 7,
+      "latch": "U9",
+      "DA_estimated_ns": 0.4860196618730369,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": -0.5502498513879889,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
       "A_bit": 4,
-      "DA_bit": 18,
-      "latch": "U8",
-      "DA_estimated_ns": 0.9021553584060765,
-      "LE_estimated_ns": 1.353394645580431,
-      "DA_minus_LE_estimated_ns": -0.4512392871743546,
+      "DA_bit": 16,
+      "latch": "U9",
+      "DA_estimated_ns": 1.1720763481596879,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": 0.13580683489866208,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
       "A_bit": 5,
-      "DA_bit": 15,
-      "latch": "U8",
-      "DA_estimated_ns": 0.8055433500879262,
-      "LE_estimated_ns": 1.353394645580431,
-      "DA_minus_LE_estimated_ns": -0.5478512954925049,
+      "DA_bit": 17,
+      "latch": "U9",
+      "DA_estimated_ns": 1.5611017896552501,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": 0.5248322763942244,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
       "A_bit": 6,
-      "DA_bit": 5,
-      "latch": "U10",
-      "DA_estimated_ns": 1.2894261852615285,
-      "LE_estimated_ns": 0.5708325099180929,
-      "DA_minus_LE_estimated_ns": 0.7185936753434357,
+      "DA_bit": 26,
+      "latch": "U9",
+      "DA_estimated_ns": 0.6966395519331533,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": -0.3396299613278725,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
       "A_bit": 7,
-      "DA_bit": 8,
-      "latch": "U10",
-      "DA_estimated_ns": 0.8840411776906494,
-      "LE_estimated_ns": 0.5708325099180929,
-      "DA_minus_LE_estimated_ns": 0.3132086677725565,
+      "DA_bit": 27,
+      "latch": "U9",
+      "DA_estimated_ns": 0.5506831897140166,
+      "LE_estimated_ns": 1.0362695132610258,
+      "DA_minus_LE_estimated_ns": -0.48558632354700915,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
@@ -132,6 +132,15 @@
     },
     {
       "A_bit": 9,
+      "DA_bit": 10,
+      "latch": "U10",
+      "DA_estimated_ns": 0.6853218363028893,
+      "LE_estimated_ns": 0.5708325099180929,
+      "DA_minus_LE_estimated_ns": 0.11448932638479647,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 10,
       "DA_bit": 2,
       "latch": "U10",
       "DA_estimated_ns": 0.7501522344179694,
@@ -140,7 +149,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 10,
+      "A_bit": 11,
+      "DA_bit": 3,
+      "latch": "U10",
+      "DA_estimated_ns": 0.6131878016855721,
+      "LE_estimated_ns": 0.5708325099180929,
+      "DA_minus_LE_estimated_ns": 0.04235529176747921,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 12,
       "DA_bit": 29,
       "latch": "U8",
       "DA_estimated_ns": 0.6921604146707228,
@@ -149,7 +167,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 11,
+      "A_bit": 13,
+      "DA_bit": 28,
+      "latch": "U8",
+      "DA_estimated_ns": 1.0272666434073068,
+      "LE_estimated_ns": 1.353394645580431,
+      "DA_minus_LE_estimated_ns": -0.3261280021731243,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 14,
       "DA_bit": 24,
       "latch": "U8",
       "DA_estimated_ns": 1.1076083843326372,
@@ -158,7 +185,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 12,
+      "A_bit": 15,
+      "DA_bit": 25,
+      "latch": "U8",
+      "DA_estimated_ns": 1.0619050846255025,
+      "LE_estimated_ns": 1.353394645580431,
+      "DA_minus_LE_estimated_ns": -0.2914895609549286,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 16,
       "DA_bit": 19,
       "latch": "U8",
       "DA_estimated_ns": 0.7842448657612282,
@@ -167,7 +203,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 13,
+      "A_bit": 17,
+      "DA_bit": 18,
+      "latch": "U8",
+      "DA_estimated_ns": 0.9021553584060765,
+      "LE_estimated_ns": 1.353394645580431,
+      "DA_minus_LE_estimated_ns": -0.4512392871743546,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 18,
       "DA_bit": 14,
       "latch": "U8",
       "DA_estimated_ns": 0.8463064626661584,
@@ -176,7 +221,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 14,
+      "A_bit": 19,
+      "DA_bit": 15,
+      "latch": "U8",
+      "DA_estimated_ns": 0.8055433500879262,
+      "LE_estimated_ns": 1.353394645580431,
+      "DA_minus_LE_estimated_ns": -0.5478512954925049,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 20,
       "DA_bit": 4,
       "latch": "U10",
       "DA_estimated_ns": 0.9907396329130546,
@@ -185,7 +239,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 15,
+      "A_bit": 21,
+      "DA_bit": 5,
+      "latch": "U10",
+      "DA_estimated_ns": 1.2894261852615285,
+      "LE_estimated_ns": 0.5708325099180929,
+      "DA_minus_LE_estimated_ns": 0.7185936753434357,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 22,
       "DA_bit": 9,
       "latch": "U10",
       "DA_estimated_ns": 0.5761605922452885,
@@ -194,43 +257,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 16,
-      "DA_bit": 1,
-      "latch": "U9",
-      "DA_estimated_ns": 0.38172007737626035,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": -0.6545494358847654,
+      "A_bit": 23,
+      "DA_bit": 8,
+      "latch": "U10",
+      "DA_estimated_ns": 0.8840411776906494,
+      "LE_estimated_ns": 0.5708325099180929,
+      "DA_minus_LE_estimated_ns": 0.3132086677725565,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 17,
-      "DA_bit": 6,
-      "latch": "U9",
-      "DA_estimated_ns": 0.45239887342914026,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": -0.5838706398318856,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 18,
-      "DA_bit": 16,
-      "latch": "U9",
-      "DA_estimated_ns": 1.1720763481596879,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": 0.13580683489866208,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 19,
-      "DA_bit": 26,
-      "latch": "U9",
-      "DA_estimated_ns": 0.6966395519331533,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": -0.3396299613278725,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 20,
+      "A_bit": 24,
       "DA_bit": 12,
       "latch": "U11",
       "DA_estimated_ns": 1.4506963660360832,
@@ -239,70 +275,7 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 21,
-      "DA_bit": 21,
-      "latch": "U11",
-      "DA_estimated_ns": 0.9087995041090005,
-      "LE_estimated_ns": 0.6612200520572343,
-      "DA_minus_LE_estimated_ns": 0.24757945205176612,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 22,
-      "DA_bit": 22,
-      "latch": "U11",
-      "DA_estimated_ns": 0.6967699829252908,
-      "LE_estimated_ns": 0.6612200520572343,
-      "DA_minus_LE_estimated_ns": 0.03554993086805647,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 23,
-      "DA_bit": 30,
-      "latch": "U11",
-      "DA_estimated_ns": 0.8966435029701944,
-      "LE_estimated_ns": 0.6612200520572343,
-      "DA_minus_LE_estimated_ns": 0.23542345091296002,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 24,
-      "DA_bit": 0,
-      "latch": "U9",
-      "DA_estimated_ns": 0.3163935761992166,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": -0.7198759370618092,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
       "A_bit": 25,
-      "DA_bit": 7,
-      "latch": "U9",
-      "DA_estimated_ns": 0.4860196618730369,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": -0.5502498513879889,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 26,
-      "DA_bit": 17,
-      "latch": "U9",
-      "DA_estimated_ns": 1.5611017896552501,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": 0.5248322763942244,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 27,
-      "DA_bit": 27,
-      "latch": "U9",
-      "DA_estimated_ns": 0.5506831897140166,
-      "LE_estimated_ns": 1.0362695132610258,
-      "DA_minus_LE_estimated_ns": -0.48558632354700915,
-      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
-    },
-    {
-      "A_bit": 28,
       "DA_bit": 13,
       "latch": "U11",
       "DA_estimated_ns": 1.414696233448494,
@@ -311,7 +284,16 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 29,
+      "A_bit": 26,
+      "DA_bit": 21,
+      "latch": "U11",
+      "DA_estimated_ns": 0.9087995041090005,
+      "LE_estimated_ns": 0.6612200520572343,
+      "DA_minus_LE_estimated_ns": 0.24757945205176612,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 27,
       "DA_bit": 20,
       "latch": "U11",
       "DA_estimated_ns": 0.8033337295950171,
@@ -320,12 +302,30 @@
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
-      "A_bit": 30,
+      "A_bit": 28,
+      "DA_bit": 22,
+      "latch": "U11",
+      "DA_estimated_ns": 0.6967699829252908,
+      "LE_estimated_ns": 0.6612200520572343,
+      "DA_minus_LE_estimated_ns": 0.03554993086805647,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 29,
       "DA_bit": 23,
       "latch": "U11",
       "DA_estimated_ns": 1.083345868898575,
       "LE_estimated_ns": 0.6612200520572343,
       "DA_minus_LE_estimated_ns": 0.42212581684134076,
+      "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
+    },
+    {
+      "A_bit": 30,
+      "DA_bit": 30,
+      "latch": "U11",
+      "DA_estimated_ns": 0.8966435029701944,
+      "LE_estimated_ns": 0.6612200520572343,
+      "DA_minus_LE_estimated_ns": 0.23542345091296002,
       "meaning": "PCB differential arrival only; no FPGA Tco or 573 setup/hold qualification"
     },
     {
@@ -341,7 +341,7 @@
   "longest_sections": [
     {
       "bus": "A",
-      "bit": 26,
+      "bit": 5,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA17",
       "source": "U1.65",
@@ -359,7 +359,7 @@
     },
     {
       "bus": "A",
-      "bit": 20,
+      "bit": 24,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA12",
       "source": "U1.38",
@@ -377,7 +377,7 @@
     },
     {
       "bus": "D",
-      "bit": 17,
+      "bit": 5,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA5",
       "source": "U1.56",
@@ -395,7 +395,7 @@
     },
     {
       "bus": "D",
-      "bit": 22,
+      "bit": 12,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA12",
       "source": "U1.38",
@@ -413,7 +413,7 @@
     },
     {
       "bus": "A",
-      "bit": 28,
+      "bit": 25,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA13",
       "source": "U1.39",
@@ -431,7 +431,7 @@
     },
     {
       "bus": "A",
-      "bit": 6,
+      "bit": 21,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA5",
       "source": "U1.56",
@@ -449,7 +449,7 @@
     },
     {
       "bus": "A",
-      "bit": 18,
+      "bit": 4,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA16",
       "source": "U1.66",
@@ -467,7 +467,7 @@
     },
     {
       "bus": "D",
-      "bit": 24,
+      "bit": 22,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA22",
       "source": "U1.42",
@@ -485,7 +485,7 @@
     },
     {
       "bus": "D",
-      "bit": 1,
+      "bit": 4,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA4",
       "source": "U1.55",
@@ -503,7 +503,7 @@
     },
     {
       "bus": "D",
-      "bit": 6,
+      "bit": 13,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA13",
       "source": "U1.39",
@@ -521,7 +521,7 @@
     },
     {
       "bus": "A",
-      "bit": 30,
+      "bit": 29,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA23",
       "source": "U1.43",
@@ -539,7 +539,7 @@
     },
     {
       "bus": "A",
-      "bit": 11,
+      "bit": 14,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA24",
       "source": "U1.84",
@@ -557,7 +557,7 @@
     },
     {
       "bus": "A",
-      "bit": 3,
+      "bit": 15,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA25",
       "source": "U1.83",
@@ -575,7 +575,7 @@
     },
     {
       "bus": "A",
-      "bit": 14,
+      "bit": 20,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA4",
       "source": "U1.55",
@@ -593,7 +593,7 @@
     },
     {
       "bus": "A",
-      "bit": 2,
+      "bit": 13,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA28",
       "source": "U1.86",
@@ -611,7 +611,7 @@
     },
     {
       "bus": "D",
-      "bit": 25,
+      "bit": 20,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA20",
       "source": "U1.41",
@@ -629,7 +629,7 @@
     },
     {
       "bus": "A",
-      "bit": 4,
+      "bit": 17,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA18",
       "source": "U1.81",
@@ -647,7 +647,7 @@
     },
     {
       "bus": "D",
-      "bit": 12,
+      "bit": 24,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA24",
       "source": "U1.84",
@@ -665,7 +665,7 @@
     },
     {
       "bus": "A",
-      "bit": 0,
+      "bit": 9,
       "section": "channel_to_kel",
       "net": "P32SRC_PS27",
       "source": "U10.13",
@@ -683,7 +683,7 @@
     },
     {
       "bus": "A",
-      "bit": 7,
+      "bit": 23,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA8",
       "source": "U1.59",
@@ -703,7 +703,7 @@
   "highest_via_sections": [
     {
       "bus": "D",
-      "bit": 17,
+      "bit": 5,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA5",
       "source": "U1.56",
@@ -721,7 +721,7 @@
     },
     {
       "bus": "A",
-      "bit": 6,
+      "bit": 21,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA5",
       "source": "U1.56",
@@ -739,7 +739,7 @@
     },
     {
       "bus": "A",
-      "bit": 30,
+      "bit": 29,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA23",
       "source": "U1.43",
@@ -757,7 +757,7 @@
     },
     {
       "bus": "D",
-      "bit": 1,
+      "bit": 4,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA4",
       "source": "U1.55",
@@ -775,7 +775,7 @@
     },
     {
       "bus": "A",
-      "bit": 14,
+      "bit": 20,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA4",
       "source": "U1.55",
@@ -793,7 +793,7 @@
     },
     {
       "bus": "D",
-      "bit": 8,
+      "bit": 23,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA23",
       "source": "U1.43",
@@ -811,7 +811,7 @@
     },
     {
       "bus": "D",
-      "bit": 23,
+      "bit": 14,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA14",
       "source": "U1.72",
@@ -829,25 +829,7 @@
     },
     {
       "bus": "A",
-      "bit": 2,
-      "section": "fpga_to_channel",
-      "net": "P32SRC_DA28",
-      "source": "U1.86",
-      "receiver": "U8.3",
-      "connected": true,
-      "shortest_route_mm": 154.5167165228091,
-      "planar_mm": 138.0083165228091,
-      "barrel_mm": 16.5084,
-      "route_via_count": 16,
-      "contact_bridge_mm": 0.0,
-      "pad_access_mm": 1.443872390048579,
-      "estimated_flight_ns": 1.0272666434073068,
-      "screen_low_ns": 0.864667970953174,
-      "screen_high_ns": 1.0822245278232252
-    },
-    {
-      "bus": "A",
-      "bit": 26,
+      "bit": 5,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA17",
       "source": "U1.65",
@@ -862,6 +844,24 @@
       "estimated_flight_ns": 1.5611017896552501,
       "screen_low_ns": 1.3887478409985596,
       "screen_high_ns": 1.6150420575181275
+    },
+    {
+      "bus": "A",
+      "bit": 13,
+      "section": "fpga_to_channel",
+      "net": "P32SRC_DA28",
+      "source": "U1.86",
+      "receiver": "U8.3",
+      "connected": true,
+      "shortest_route_mm": 154.5167165228091,
+      "planar_mm": 138.0083165228091,
+      "barrel_mm": 16.5084,
+      "route_via_count": 16,
+      "contact_bridge_mm": 0.0,
+      "pad_access_mm": 1.443872390048579,
+      "estimated_flight_ns": 1.0272666434073068,
+      "screen_low_ns": 0.864667970953174,
+      "screen_high_ns": 1.0822245278232252
     },
     {
       "bus": "A",
@@ -883,7 +883,7 @@
     },
     {
       "bus": "A",
-      "bit": 20,
+      "bit": 24,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA12",
       "source": "U1.38",
@@ -901,7 +901,7 @@
     },
     {
       "bus": "A",
-      "bit": 28,
+      "bit": 25,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA13",
       "source": "U1.39",
@@ -919,7 +919,7 @@
     },
     {
       "bus": "D",
-      "bit": 12,
+      "bit": 24,
       "section": "channel_to_kel",
       "net": "P32SRC_PS48",
       "source": "U2.18",
@@ -937,7 +937,7 @@
     },
     {
       "bus": "D",
-      "bit": 14,
+      "bit": 28,
       "section": "channel_to_kel",
       "net": "P32SRC_PS44",
       "source": "U2.4",
@@ -955,25 +955,7 @@
     },
     {
       "bus": "A",
-      "bit": 4,
-      "section": "fpga_to_channel",
-      "net": "P32SRC_DA18",
-      "source": "U1.81",
-      "receiver": "U8.7",
-      "connected": true,
-      "shortest_route_mm": 136.6620040837284,
-      "planar_mm": 124.2182040837284,
-      "barrel_mm": 12.443800000000003,
-      "route_via_count": 13,
-      "contact_bridge_mm": 0.08099999999998886,
-      "pad_access_mm": 0.6619101147436919,
-      "estimated_flight_ns": 0.9021553584060765,
-      "screen_low_ns": 0.7478591013473856,
-      "screen_high_ns": 0.9552683739762887
-    },
-    {
-      "bus": "A",
-      "bit": 9,
+      "bit": 10,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA2",
       "source": "U1.53",
@@ -991,7 +973,25 @@
     },
     {
       "bus": "A",
-      "bit": 14,
+      "bit": 17,
+      "section": "fpga_to_channel",
+      "net": "P32SRC_DA18",
+      "source": "U1.81",
+      "receiver": "U8.7",
+      "connected": true,
+      "shortest_route_mm": 136.6620040837284,
+      "planar_mm": 124.2182040837284,
+      "barrel_mm": 12.443800000000003,
+      "route_via_count": 13,
+      "contact_bridge_mm": 0.08099999999998886,
+      "pad_access_mm": 0.6619101147436919,
+      "estimated_flight_ns": 0.9021553584060765,
+      "screen_low_ns": 0.7478591013473856,
+      "screen_high_ns": 0.9552683739762887
+    },
+    {
+      "bus": "A",
+      "bit": 20,
       "section": "channel_to_kel",
       "net": "P32SRC_PS14",
       "source": "U10.16",
@@ -1009,7 +1009,7 @@
     },
     {
       "bus": "A",
-      "bit": 15,
+      "bit": 22,
       "section": "channel_to_kel",
       "net": "P32SRC_PS12",
       "source": "U10.18",
@@ -1027,7 +1027,25 @@
     },
     {
       "bus": "D",
-      "bit": 6,
+      "bit": 3,
+      "section": "channel_to_kel",
+      "net": "P32SRC_P75",
+      "source": "U4.17",
+      "receiver": "J400.184",
+      "connected": true,
+      "shortest_route_mm": 99.51377058208266,
+      "planar_mm": 89.58167058208265,
+      "barrel_mm": 9.932100000000002,
+      "route_via_count": 13,
+      "contact_bridge_mm": 0.0,
+      "pad_access_mm": 1.3485988568386786,
+      "estimated_flight_ns": 0.6802744085402861,
+      "screen_low_ns": 0.6078196293651217,
+      "screen_high_ns": 0.7025349123991306
+    },
+    {
+      "bus": "D",
+      "bit": 13,
       "section": "fpga_to_channel",
       "net": "P32SRC_DA13",
       "source": "U1.39",
@@ -1042,24 +1060,6 @@
       "estimated_flight_ns": 1.1299624400953094,
       "screen_low_ns": 0.9247090290658405,
       "screen_high_ns": 1.1993038046144604
-    },
-    {
-      "bus": "D",
-      "bit": 7,
-      "section": "channel_to_kel",
-      "net": "P32SRC_P61",
-      "source": "U3.21",
-      "receiver": "J400.140",
-      "connected": true,
-      "shortest_route_mm": 100.77824721492456,
-      "planar_mm": 93.11814721492455,
-      "barrel_mm": 7.660100000000002,
-      "route_via_count": 13,
-      "contact_bridge_mm": 0.0,
-      "pad_access_mm": 1.3451102892442321,
-      "estimated_flight_ns": 0.6622481199662847,
-      "screen_low_ns": 0.5436361209833668,
-      "screen_high_ns": 0.7035422469629902
     }
   ],
   "STERM_paths": [

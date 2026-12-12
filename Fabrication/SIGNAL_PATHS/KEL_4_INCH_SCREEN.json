@@ -19,7 +19,7 @@
   "branches_over_limit": 18,
   "worst_first_device": {
     "J400_pin": 37,
-    "signal": "A0",
+    "signal": "A9",
     "net": "P32SRC_PS27",
     "active_device_pad": "U10.13",
     "connected": true,
@@ -36,7 +36,7 @@
   "ten_longest_connector_to_first_device": [
     {
       "J400_pin": 37,
-      "signal": "A0",
+      "signal": "A9",
       "net": "P32SRC_PS27",
       "active_device_pad": "U10.13",
       "connected": true,
@@ -52,7 +52,7 @@
     },
     {
       "J400_pin": 45,
-      "signal": "A1",
+      "signal": "A11",
       "net": "P32SRC_PS25",
       "active_device_pad": "U10.15",
       "connected": true,
@@ -68,7 +68,7 @@
     },
     {
       "J400_pin": 41,
-      "signal": "A9",
+      "signal": "A10",
       "net": "P32SRC_PS26",
       "active_device_pad": "U10.14",
       "connected": true,
@@ -116,7 +116,7 @@
     },
     {
       "J400_pin": 149,
-      "signal": "D14",
+      "signal": "D28",
       "net": "P32SRC_PS44",
       "active_device_pad": "U2.4",
       "connected": true,
@@ -132,7 +132,7 @@
     },
     {
       "J400_pin": 197,
-      "signal": "D8",
+      "signal": "D23",
       "net": "P32SRC_PS51",
       "active_device_pad": "U2.17",
       "connected": true,
@@ -148,7 +148,7 @@
     },
     {
       "J400_pin": 76,
-      "signal": "A21",
+      "signal": "A26",
       "net": "P32SRC_PS6",
       "active_device_pad": "U11.14",
       "connected": true,
@@ -164,7 +164,7 @@
     },
     {
       "J400_pin": 68,
-      "signal": "A20",
+      "signal": "A24",
       "net": "P32SRC_PS8",
       "active_device_pad": "U11.12",
       "connected": true,
@@ -180,7 +180,7 @@
     },
     {
       "J400_pin": 80,
-      "signal": "A29",
+      "signal": "A27",
       "net": "P32SRC_PS5",
       "active_device_pad": "U11.15",
       "connected": true,

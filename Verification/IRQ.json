@@ -918,7 +918,7 @@
     "rtl/p4000_fpga_quiesce_candidate.v": "ddb86460405ec6b54083fae346cd8ec989d0e0b55486c477a7af120d759556ad",
     "rtl/fpga_pad_adapter/p4000_v149_power_guard.v": "dffc8e4e7e784171e5c14b27505b02d65a96e5e239b6375ff40e71dc93fb95ef",
     "rtl/fpga_pad_adapter/p4000_v149_engine_pad_stack.v": "b2174c0815bb95a920c4e36132e4b5331d6c7c3e8e6a19ff23fd34e7e376fe23",
-    "rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "32886c1f7e42a14a4f2a26c9624a9a1897f98b61d126ad1f6627f6b4ef6a6253",
+    "rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "b0fb8abf35dc75309c6a81c3f1785d24e427e937aeb46ea9cb76a3f6de1ab698",
     "rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
     "rtl/p4000_cpld_bridge_candidate.v": "6ba918b2b7b525dcd6d39c8e27da98b98bf17a973211a05fcd10cd4f5ed7f340",
     "rtl/p4000_arbiter_sop_candidate.v": "d9836501ccfd2e5dde238b201ca4c31b6e5c0aeb12c2803c5a9b8fc03b8addee",
@@ -929,7 +929,7 @@
     "production/SD_BOOT_REVIEW/Emu68.img": "38bfbf8ae2bbe042db8c2b07abec45a2d9e06f37370afb57f4ea62fdcf8a59f3",
     "host/integration/experimental_build/BUILD_MANIFEST.json": "0e4f16a549ffb29167563428b9c5e48cadb4486430cb8fca142ef48217583483",
     "evidence/v198/firmware/PIN_MANIFEST.json": "cdcc010fe8923709cca39c1cf97b2629ac89b1596927bdd6530cf54c5847e6c1",
-    "tests/fpga_da_adapter/derive_mapping.py": "f6ecf8f920659fe25262e14b8739603cf4492e4868ccd9c47f31dc9ffe2d21df",
+    "tests/fpga_da_adapter/derive_mapping.py": "f1621ad2200328e3314e8b6ef1d5d8b6b168b91ddffae0f12113dc24512047ba",
     "tools/v203/gpio_kel/run.py": "db0c3ba40ccedc68a84cc057b980ee3603be0a267414a53c2dcc0bfbe12e59d4",
     "tools/v203/gpio_kel/host.c": "9456989e32ffb61f0b5a06a78645e3fd009b8429c11aa5538d88ac7494f60730",
     "tools/v203/gpio_kel/tb_gpio_kel.sv": "7468b5fd8ccb5d21c1b5e402b23c5438062113c20b1bd632e491cb7d9efd441d"

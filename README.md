@@ -1,8 +1,16 @@
 # PiStorm4000 · Amiga 4000 Desktop Rev.B
 
-**V211 · prototyp w opracowaniu.** Jednopłytowa karta procesorowa RetroZen do Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Płytka ma sześć warstw, obrys A3660 i złącze procesorowe KEL 200 od spodu. Zasilanie +5 V pobiera ze złącza KEL. Projekt obejmuje logikę Efinix Trion T8 oraz Xilinx XC95144XL.
+**V211.1 · prototyp w opracowaniu · płytka V211.** Jednopłytowa karta procesorowa RetroZen do Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Płytka ma sześć warstw, obrys A3660 i złącze procesorowe KEL 200 od spodu. Zasilanie +5 V pobiera ze złącza KEL. Projekt obejmuje logikę Efinix Trion T8 oraz Xilinx XC95144XL.
 
-[Pełny pakiet MASTER V211](https://github.com/zenek1963/PiStorm4000/releases/download/v211/PiStorm4000_V211_MASTER_PROTOTYP.zip) · [Pliki KiCad](Hardware) · [Schemat PDF](Docs/Pistorm4000_V211_schemat.pdf) · [Nadruki obu stron 1:1](Docs/Pistorm4000_V211_Nadruk_1do1.pdf)
+[Pełny pakiet MASTER V211.1](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki KiCad](Hardware) · [Schemat PDF](Docs/Pistorm4000_V211_schemat.pdf) · [Nadruki obu stron 1:1](Docs/Pistorm4000_V211_Nadruk_1do1.pdf)
+
+## Magistrala Amigi i podgląd montażu
+
+V211.1 koryguje przypisania sygnałów FPGA do fizycznych styków CN651. Symulacja przeszła 96 z 96 prób pojedynczego bitu. Do uruchomienia sprzętu potrzebne są jeszcze końcowe wsady obu układów. Na aktualnej PCB 17 tras od KEL przekracza 101,6 mm. [Pomiary i fizyczne nazwy sygnałów](Verification/KEL/README.md)
+
+![PiStorm4000 V211 z fabrycznym Pi 3 Model A+](Docs/Montaz_Pi3Aplus/PiStorm4000_V211_Pi3Aplus_3D.png)
+
+[Boczny widok złożenia i model mechaniczny STEP](Docs/Montaz_Pi3Aplus/README.md)
 
 ## Gniazdo Raspberry Pi
 
@@ -24,7 +32,7 @@ Obrys karty ma 206,8909 × 97,9934 mm. Środek gniazda oraz cztery otwory pod Pi
 | ERC schematu | 0 błędów, 17 ostrzeżeń o etykietach przy pojedynczych pinach |
 | Pady JGPIO w położeniu montażowym | 40/40 zgodnych z J8 maliny, z uwzględnieniem NC na pinie 1 karty |
 | Zmiana płaszczyzny odniesienia na badanych trasach | 1060 przelotek sygnałowych, maks. 4,953 mm do połączenia masy z obiema płaszczyznami |
-| Drogi KEL do pierwszego układu | 17 z 97 przekracza przyjęte 101,6 mm. Najdłuższa A0 ma 135,81 mm |
+| Drogi KEL do pierwszego układu | 17 z 97 przekracza przyjęte 101,6 mm. Najdłuższa A9 ma 135,81 mm |
 
 Przeniesienie styków JGPIO wydłużyło część tras. W porównaniu 334 różnych par padów cztery drogi skróciły się o ponad 0,001 mm, a 34 się wydłużyły. Dwie drogi od KEL do pierwszego układu skróciły się łącznie o 1,37 mm. [Pomiary każdej pary](Verification/routes_V210_V211.csv) · [Kontrola powrotów masy](Verification/routing.json)
 

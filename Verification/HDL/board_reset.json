@@ -11,7 +11,7 @@
     "Design/rtl/p4000_fpga_quiesce_candidate.v": "ddb86460405ec6b54083fae346cd8ec989d0e0b55486c477a7af120d759556ad",
     "Design/rtl/fpga_pad_adapter/p4000_v149_engine_pad_stack.v": "b2174c0815bb95a920c4e36132e4b5331d6c7c3e8e6a19ff23fd34e7e376fe23",
     "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
-    "Design/rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "32886c1f7e42a14a4f2a26c9624a9a1897f98b61d126ad1f6627f6b4ef6a6253",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "b0fb8abf35dc75309c6a81c3f1785d24e427e937aeb46ea9cb76a3f6de1ab698",
     "Design/rtl/fpga_pad_adapter/p4000_v149_power_guard.v": "dffc8e4e7e784171e5c14b27505b02d65a96e5e239b6375ff40e71dc93fb95ef",
     "Design/rtl/board_v198/p4000_v198_response_capture.v": "71cb027f9a6c077f9186ac459b9fef94914a8a5cc8ce3650bf4aa2c2b1c7b1a3",
     "Design/tools/v198/validation/tb_board_reset_acceptance.sv": "25f61b0be9e48601afc0cf51c84a6e20b5f0cdb40f3081d6135ad49befb2edb7"
@@ -27,7 +27,7 @@
         "-s",
         "tb_board_reset_acceptance",
         "-o",
-        "build/logic211/board_reset/test.vvp",
+        "build/logic/board_reset/test.vvp",
         "Design/rtl/board_v198/p4000_v198_fpga_top.v",
         "Design/rtl/board_v198/p4000_v198_clock_reset.v",
         "Design/rtl/board_v198/p4000_v198_reset_request.v",
@@ -48,7 +48,7 @@
       "label": "simulate",
       "argv": [
         "runtime/bin/vvp",
-        "build/logic211/board_reset/test.vvp"
+        "build/logic/board_reset/test.vvp"
       ],
       "returncode": 0
     }

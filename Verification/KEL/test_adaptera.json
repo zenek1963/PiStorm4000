@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "measured_utc": "2026-12-12T18:51:08.873414+00:00",
+  "measured_europe_warsaw": "2026-12-12T19:51:08.873414+01:00",
+  "scenarios": 18,
+  "assertions": 109439,
+  "adapter_states_hex": "07ff",
+  "permutation_checks": 96,
+  "model_gate_bindings_checked": 18,
+  "power_route_verified": true,
+  "power_route_checks": 13,
+  "negative_timing_contract_witness_detected": true,
+  "netlist_sha256": "82ff39783b79e7c285805e458a5b490eba4a27f2211201293a8c593450f7aa40",
+  "runner_sha256": "74508458548ff0c21fce8693614f58b4c62fbd5326274fcf78a14ed5350f20ff",
+  "mapping_script_sha256": "f1621ad2200328e3314e8b6ef1d5d8b6b168b91ddffae0f12113dc24512047ba"
+}

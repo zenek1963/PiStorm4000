@@ -2,6 +2,8 @@
 
 Wersja PCB V211 korzysta z implementacji dla Trion T8Q144C4 (U1) i XC95144XL-10TQG100C (U20). Numery V198–V209 w nazwach modułów wskazują pochodzenie interfejsów i testów. Aktualne przypisania 116 pinów pochodzą z płytki V211. [Tabela pinów](evidence/v198/firmware/PIN_MANIFEST.csv) · [Źródła RTL](rtl/board_v198) · [Wyniki testów](../Verification/HDL)
 
+W wydaniu V211.1 sprawdzono kolejność 32 linii adresu i 32 linii danych względem CN651 na płycie głównej. [Wyniki wszystkich prób](../Verification/KEL/README.md)
+
 ## Odtworzenie źródeł
 
 Pełny pakiet MASTER zawiera przypięte źródła Emu68 wraz z zależnościami. Przy pracy na klonie Git pobierz je poleceniem z katalogu repozytorium.

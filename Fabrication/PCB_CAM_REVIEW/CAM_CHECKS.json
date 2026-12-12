@@ -33,12 +33,12 @@
     "Legend,Bot": {
       "file": "Pistorm4000-B_Silkscreen.gbr",
       "draw_commands": 2100,
-      "sha256": "bfc89e4f18770003b4d46962f78a94ef63fdcc846eeea78e194c12c19a1410b8"
+      "sha256": "e0cd3c659be951d44680bed904eb63696491bbe22c3c2cfbf44f79ee5682e3c6"
     },
     "Legend,Top": {
       "file": "Pistorm4000-F_Silkscreen.gbr",
       "draw_commands": 9834,
-      "sha256": "ddd8037d80c555f5ab55520f50b54ba83b1d25a901294f1ca46c6f29f9484c5a"
+      "sha256": "ee205b5ae529dc344d516825d853dbb6762c6e46ea2e2887e37f92e06320dbbb"
     }
   },
   "header_and_KEL_nominal_drills_mm": {

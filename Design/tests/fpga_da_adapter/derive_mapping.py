@@ -1,18 +1,26 @@
 #!/usr/bin/env python3
 """Re-derive DA permutation from KiCad netlist and explicit A4000D Rev.B KEL table.
 
-KEL logical-bit table comes from the V147 A4000 Rev.B evidence. It is an
-inherited documentation interpretation, not a new authenticity or copper test.
+Pin numbers were compared with CN651 on the A4000 Desktop Rev.B motherboard
+and Commodore A4000 Hardware Developer Notes, section 12.9.
 Channel pin pairs follow TI SCAS300S / SCDS133A, opened 2026-11-01.
 """
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import hashlib, json, re, argparse
 
-KEL_A = [37,45,53,61,69,77,85,93,33,41,49,57,65,73,81,89,
-         36,44,52,60,68,76,84,92,40,48,56,64,72,80,88,96]
-KEL_D = [196,188,180,172,164,156,148,140,197,189,181,173,165,157,149,141,
-         200,192,184,176,168,160,152,144,193,185,177,169,161,153,145,137]
+KEL_A = [
+    36, 40, 44, 48, 52, 56, 60, 64,
+    33, 37, 41, 45, 49, 53, 57, 61,
+    65, 69, 73, 77, 81, 85, 89, 93,
+    68, 72, 76, 80, 84, 88, 92, 96,
+]
+KEL_D = [
+    172, 176, 180, 184, 188, 192, 196, 200,
+    168, 164, 160, 156, 152, 148, 144, 140,
+    169, 173, 177, 181, 185, 189, 193, 197,
+    165, 161, 157, 153, 149, 145, 141, 137,
+]
 PAIRS = {a:b for a,b in [(2,3),(4,5),(6,7),(8,9),(10,11),(14,15),(16,17),(18,19),(20,21),(22,23)]}
 PAIRS.update({v:k for k,v in list(PAIRS.items())})
 
@@ -135,10 +143,11 @@ def derive(netlist):
             'sources':[
              {'url':'https://www.ti.com/lit/ds/symlink/sn74lvc573a.pdf','revision':'SCAS300S, May 2014','role':'latch pins and transparent LE behavior'},
              {'url':'https://www.ti.com/lit/ds/symlink/sn74cbtd3384c.pdf','revision':'SCDS133A, October 2003','role':'bidirectional switch and paired channel pins'},
-             {'path':'V147_CYCLE_ENGINE_HOLD/evidence/DA_PERMUTATION_REQUIRED.json','role':'inherited logical KEL bit numbering; re-derived component paths from given netlist'}],
+             {'url':'https://www.amigawiki.org/dnl/schematics/A4000_Rb.pdf#page=12','role':'CN651 physical A4000D Rev.B slot pad numbers'},
+             {'url':'https://amiga.net.au/files/Tech_Amiga/Commodore_A4000-A3000_Hardware_Developer_Notes_v1.11_ocr.pdf','role':'section 12.9, physical local bus connector pinout'}],
             'limitations':['Netlist paths do not prove routed copper or hardware bit levels.',
                            'No vendor peripheral pin assignment or Efinix fit is produced.',
-                           'KEL logical numbering inherits the V147 A4000 Rev.B evidence interpretation.']}
+                           'Physical pin numbering was checked against the Rev.B CN651 schematic. Hardware voltage levels and timing require measurements.']}
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('netlist',type=Path);p.add_argument('output',type=Path);a=p.parse_args()

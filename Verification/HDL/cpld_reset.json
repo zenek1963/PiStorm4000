@@ -19,7 +19,7 @@
         "-s",
         "tb_cpld_reset_acceptance",
         "-o",
-        "build/logic211/cpld_reset/test.vvp",
+        "build/logic/cpld_reset/test.vvp",
         "Design/rtl/board_v198/p4000_v198_cpld_top.v",
         "Design/rtl/pad_adapter/p4000_v148_cpld_pad_adapter.v",
         "Design/rtl/p4000_cpld_bridge_candidate.v",
@@ -32,7 +32,7 @@
       "label": "simulate",
       "argv": [
         "runtime/bin/vvp",
-        "build/logic211/cpld_reset/test.vvp"
+        "build/logic/cpld_reset/test.vvp"
       ],
       "returncode": 0
     }

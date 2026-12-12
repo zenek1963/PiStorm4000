@@ -1,14 +1,14 @@
 {
   "pcb_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
   "inputs_sha256": {
-    "p4000_v149_da_pad_adapter.v": "32886c1f7e42a14a4f2a26c9624a9a1897f98b61d126ad1f6627f6b4ef6a6253",
-    "p4000_v198_fpga_top_generic.json": "a928c0e08de802d1370ce725204305400fc3282bfeb8ec1ef9699aaca2aff597",
-    "SOURCE_RECEIVER_PATHS.json": "611ec71399518c3d7a9c016909d60165950266b805a7feb1d8130563e272894b",
-    "schematic-netlist.xml": "82ff39783b79e7c285805e458a5b490eba4a27f2211201293a8c593450f7aa40",
+    "p4000_v149_da_pad_adapter.v": "b0fb8abf35dc75309c6a81c3f1785d24e427e937aeb46ea9cb76a3f6de1ab698",
+    "p4000_v198_fpga_top_generic.json": "3bf40d39b791bd8b9525140094d5c27a7dff3bd9c08dc2fcff204e2d50796045",
+    "SOURCE_RECEIVER_PATHS.json": "e76de20fce46de81b4e6d798e2d378649bccc52a9f86507756dd38f39f598416",
+    "schematic-netlist.xml": "a3994379ade6c7739a65d6024aeccdeb4cec20294131ee76b8612ddeb5296ab4",
     "BOM_PROCUREMENT_FULL.csv": "368217d6cd3be4e2fc6c0a9c1a5c6390db8d3ad199a44dc262c64c73465071b9",
-    "OUTPUT_SHA256.json": "4459c5a6a868f123b38bb79e11a8cfa24cb2a2ccab90cc897ba4acb5e487fa61",
+    "OUTPUT_SHA256.json": "9f1a53b74db1d8a85401ac1907d707b515b1c61ed47cd25ca2243a27f3a19c8a",
     "PIN_MANIFEST.json": "cdcc010fe8923709cca39c1cf97b2629ac89b1596927bdd6530cf54c5847e6c1",
-    "GENERIC_BUILD_RESULT.json": "e325b0cbddca99cdee2a388703d44bc0c2e72d4e1ed65bef92bec8dda7bafb3a"
+    "GENERIC_BUILD_RESULT.json": "fed67610e94004138e348896d00738edff65b3f0403e2ca037af0c9f862b3ca0"
   },
   "launch_interval_ns": {
     "setup_to_close": 40.0,
@@ -25,147 +25,147 @@
   "channels": [
     {
       "A": 0,
-      "DA": 10,
-      "source": "U1.48",
-      "receiver": "U10.8",
-      "LE_receiver": "U10.11",
+      "DA": 1,
+      "source": "U1.70",
+      "receiver": "U9.9",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        0.4956844864963346,
-        0.746535199166351
+        0.30802096485845887,
+        0.40636990914152116
       ],
       "LE_copper_ns": [
-        0.5036626566865737,
-        0.5892560359433349
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 37.75712745752022,
-      "hold_allowance_ns": 18.406428450552998,
-      "LE_width_allowance_ns": 16.614406620743235
+      "setup_allowance_ns": 38.56025048295672,
+      "hold_allowance_ns": 17.755779296080327,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 1,
-      "DA": 3,
-      "source": "U1.54",
-      "receiver": "U10.6",
-      "LE_receiver": "U10.11",
+      "DA": 0,
+      "source": "U1.69",
+      "receiver": "U9.8",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        0.42773519348541916,
-        0.6720928958502056
+        0.2548217983969183,
+        0.33707623582920326
       ],
       "LE_copper_ns": [
-        0.5036626566865737,
-        0.5892560359433349
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 37.831569760836366,
-      "hold_allowance_ns": 18.338479157542082,
-      "LE_width_allowance_ns": 16.614406620743235
+      "setup_allowance_ns": 38.62954415626904,
+      "hold_allowance_ns": 17.702580129618788,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 2,
-      "DA": 28,
-      "source": "U1.86",
-      "receiver": "U8.3",
-      "LE_receiver": "U8.11",
+      "DA": 6,
+      "source": "U1.68",
+      "receiver": "U9.7",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        0.864667970953174,
-        1.0822245278232252
+        0.3310163752451885,
+        0.49639997220935195
       ],
       "LE_copper_ns": [
-        1.2724025637144236,
-        1.3709597882999591
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 38.19017803589119,
-      "hold_allowance_ns": 17.993708182653215,
-      "LE_width_allowance_ns": 16.601442775414462
+      "setup_allowance_ns": 38.47022041988889,
+      "hold_allowance_ns": 17.778774706467058,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 3,
-      "DA": 25,
-      "source": "U1.83",
-      "receiver": "U8.5",
-      "LE_receiver": "U8.11",
+      "DA": 7,
+      "source": "U1.67",
+      "receiver": "U9.6",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        0.8713172205751685,
-        1.1283623826256495
+        0.38538651969486765,
+        0.5216378222094631
       ],
       "LE_copper_ns": [
-        1.2724025637144236,
-        1.3709597882999591
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 38.14404018108877,
-      "hold_allowance_ns": 18.00035743227521,
-      "LE_width_allowance_ns": 16.601442775414462
+      "setup_allowance_ns": 38.44498256988878,
+      "hold_allowance_ns": 17.83314485091674,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 4,
-      "DA": 18,
-      "source": "U1.81",
-      "receiver": "U8.7",
-      "LE_receiver": "U8.11",
+      "DA": 16,
+      "source": "U1.66",
+      "receiver": "U9.5",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        0.7478591013473856,
-        0.9552683739762887
+        0.8840743543687025,
+        1.2764286484946394
       ],
       "LE_copper_ns": [
-        1.2724025637144236,
-        1.3709597882999591
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 38.317134189738134,
-      "hold_allowance_ns": 17.876899313047424,
-      "LE_width_allowance_ns": 16.601442775414462
+      "setup_allowance_ns": 37.690191743603606,
+      "hold_allowance_ns": 18.331832685590573,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 5,
-      "DA": 15,
-      "source": "U1.71",
-      "receiver": "U8.9",
-      "LE_receiver": "U8.11",
+      "DA": 17,
+      "source": "U1.65",
+      "receiver": "U9.4",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        0.6363035302849708,
-        0.8653282801818534
+        1.3887478409985596,
+        1.6150420575181275
       ],
       "LE_copper_ns": [
-        1.2724025637144236,
-        1.3709597882999591
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 38.407074283532566,
-      "hold_allowance_ns": 17.76534374198501,
-      "LE_width_allowance_ns": 16.601442775414462
+      "setup_allowance_ns": 37.35157833458012,
+      "hold_allowance_ns": 18.836506172220428,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 6,
-      "DA": 5,
-      "source": "U1.56",
-      "receiver": "U10.4",
-      "LE_receiver": "U10.11",
+      "DA": 26,
+      "source": "U1.61",
+      "receiver": "U9.3",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        1.0279210898031634,
-        1.3798487518379354
+        0.4903751742516324,
+        0.7725466106833782
       ],
       "LE_copper_ns": [
-        0.5036626566865737,
-        0.5892560359433349
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 37.12381390484864,
-      "hold_allowance_ns": 18.93866505385983,
-      "LE_width_allowance_ns": 16.614406620743235
+      "setup_allowance_ns": 38.194073781414865,
+      "hold_allowance_ns": 17.938133505473502,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 7,
-      "DA": 8,
-      "source": "U1.59",
-      "receiver": "U10.2",
-      "LE_receiver": "U10.11",
+      "DA": 27,
+      "source": "U1.60",
+      "receiver": "U9.2",
+      "LE_receiver": "U9.11",
       "data_copper_ns": [
-        0.71128221962719,
-        0.9439062884098559
+        0.5301259681112596,
+        0.5536059896171094
       ],
       "LE_copper_ns": [
-        0.5036626566865737,
-        0.5892560359433349
+        0.9666203920982428,
+        1.052241668778131
       ],
-      "setup_allowance_ns": 37.559756368276716,
-      "hold_allowance_ns": 18.622026183683854,
-      "LE_width_allowance_ns": 16.614406620743235
+      "setup_allowance_ns": 38.41301440248113,
+      "hold_allowance_ns": 17.97788429933313,
+      "LE_width_allowance_ns": 16.61437872332011
     },
     {
       "A": 8,
@@ -187,6 +187,24 @@
     },
     {
       "A": 9,
+      "DA": 10,
+      "source": "U1.48",
+      "receiver": "U10.8",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.4956844864963346,
+        0.746535199166351
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.75712745752022,
+      "hold_allowance_ns": 18.406428450552998,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 10,
       "DA": 2,
       "source": "U1.53",
       "receiver": "U10.7",
@@ -204,7 +222,25 @@
       "LE_width_allowance_ns": 16.614406620743235
     },
     {
-      "A": 10,
+      "A": 11,
+      "DA": 3,
+      "source": "U1.54",
+      "receiver": "U10.6",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.42773519348541916,
+        0.6720928958502056
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.831569760836366,
+      "hold_allowance_ns": 18.338479157542082,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 12,
       "DA": 29,
       "source": "U1.87",
       "receiver": "U8.2",
@@ -222,7 +258,25 @@
       "LE_width_allowance_ns": 16.601442775414462
     },
     {
-      "A": 11,
+      "A": 13,
+      "DA": 28,
+      "source": "U1.86",
+      "receiver": "U8.3",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.864667970953174,
+        1.0822245278232252
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.19017803589119,
+      "hold_allowance_ns": 17.993708182653215,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 14,
       "DA": 24,
       "source": "U1.84",
       "receiver": "U8.4",
@@ -240,7 +294,25 @@
       "LE_width_allowance_ns": 16.601442775414462
     },
     {
-      "A": 12,
+      "A": 15,
+      "DA": 25,
+      "source": "U1.83",
+      "receiver": "U8.5",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.8713172205751685,
+        1.1283623826256495
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.14404018108877,
+      "hold_allowance_ns": 18.00035743227521,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 16,
       "DA": 19,
       "source": "U1.82",
       "receiver": "U8.6",
@@ -258,7 +330,25 @@
       "LE_width_allowance_ns": 16.601442775414462
     },
     {
-      "A": 13,
+      "A": 17,
+      "DA": 18,
+      "source": "U1.81",
+      "receiver": "U8.7",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.7478591013473856,
+        0.9552683739762887
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.317134189738134,
+      "hold_allowance_ns": 17.876899313047424,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 18,
       "DA": 14,
       "source": "U1.72",
       "receiver": "U8.8",
@@ -276,7 +366,25 @@
       "LE_width_allowance_ns": 16.601442775414462
     },
     {
-      "A": 14,
+      "A": 19,
+      "DA": 15,
+      "source": "U1.71",
+      "receiver": "U8.9",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.6363035302849708,
+        0.8653282801818534
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.407074283532566,
+      "hold_allowance_ns": 17.76534374198501,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 20,
       "DA": 4,
       "source": "U1.55",
       "receiver": "U10.5",
@@ -294,7 +402,25 @@
       "LE_width_allowance_ns": 16.614406620743235
     },
     {
-      "A": 15,
+      "A": 21,
+      "DA": 5,
+      "source": "U1.56",
+      "receiver": "U10.4",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        1.0279210898031634,
+        1.3798487518379354
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.12381390484864,
+      "hold_allowance_ns": 18.93866505385983,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 22,
       "DA": 9,
       "source": "U1.58",
       "receiver": "U10.3",
@@ -312,79 +438,25 @@
       "LE_width_allowance_ns": 16.614406620743235
     },
     {
-      "A": 16,
-      "DA": 1,
-      "source": "U1.70",
-      "receiver": "U9.9",
-      "LE_receiver": "U9.11",
+      "A": 23,
+      "DA": 8,
+      "source": "U1.59",
+      "receiver": "U10.2",
+      "LE_receiver": "U10.11",
       "data_copper_ns": [
-        0.30802096485845887,
-        0.40636990914152116
+        0.71128221962719,
+        0.9439062884098559
       ],
       "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
+        0.5036626566865737,
+        0.5892560359433349
       ],
-      "setup_allowance_ns": 38.56025048295672,
-      "hold_allowance_ns": 17.755779296080327,
-      "LE_width_allowance_ns": 16.61437872332011
+      "setup_allowance_ns": 37.559756368276716,
+      "hold_allowance_ns": 18.622026183683854,
+      "LE_width_allowance_ns": 16.614406620743235
     },
     {
-      "A": 17,
-      "DA": 6,
-      "source": "U1.68",
-      "receiver": "U9.7",
-      "LE_receiver": "U9.11",
-      "data_copper_ns": [
-        0.3310163752451885,
-        0.49639997220935195
-      ],
-      "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
-      ],
-      "setup_allowance_ns": 38.47022041988889,
-      "hold_allowance_ns": 17.778774706467058,
-      "LE_width_allowance_ns": 16.61437872332011
-    },
-    {
-      "A": 18,
-      "DA": 16,
-      "source": "U1.66",
-      "receiver": "U9.5",
-      "LE_receiver": "U9.11",
-      "data_copper_ns": [
-        0.8840743543687025,
-        1.2764286484946394
-      ],
-      "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
-      ],
-      "setup_allowance_ns": 37.690191743603606,
-      "hold_allowance_ns": 18.331832685590573,
-      "LE_width_allowance_ns": 16.61437872332011
-    },
-    {
-      "A": 19,
-      "DA": 26,
-      "source": "U1.61",
-      "receiver": "U9.3",
-      "LE_receiver": "U9.11",
-      "data_copper_ns": [
-        0.4903751742516324,
-        0.7725466106833782
-      ],
-      "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
-      ],
-      "setup_allowance_ns": 38.194073781414865,
-      "hold_allowance_ns": 17.938133505473502,
-      "LE_width_allowance_ns": 16.61437872332011
-    },
-    {
-      "A": 20,
+      "A": 24,
       "DA": 12,
       "source": "U1.38",
       "receiver": "U11.9",
@@ -402,133 +474,7 @@
       "LE_width_allowance_ns": 16.562309924758935
     },
     {
-      "A": 21,
-      "DA": 21,
-      "source": "U1.40",
-      "receiver": "U11.7",
-      "LE_receiver": "U11.11",
-      "data_copper_ns": [
-        0.8215486955497728,
-        0.933807230013932
-      ],
-      "LE_copper_ns": [
-        0.5544963552132113,
-        0.6921864304542761
-      ],
-      "setup_allowance_ns": 37.62068912519928,
-      "hold_allowance_ns": 18.629362265095498,
-      "LE_width_allowance_ns": 16.562309924758935
-    },
-    {
-      "A": 22,
-      "DA": 22,
-      "source": "U1.42",
-      "receiver": "U11.5",
-      "LE_receiver": "U11.11",
-      "data_copper_ns": [
-        0.5086360647418068,
-        0.7655727853544491
-      ],
-      "LE_copper_ns": [
-        0.5544963552132113,
-        0.6921864304542761
-      ],
-      "setup_allowance_ns": 37.78892356985876,
-      "hold_allowance_ns": 18.316449634287533,
-      "LE_width_allowance_ns": 16.562309924758935
-    },
-    {
-      "A": 23,
-      "DA": 30,
-      "source": "U1.45",
-      "receiver": "U11.3",
-      "LE_receiver": "U11.11",
-      "data_copper_ns": [
-        0.7708271733744031,
-        0.9366070406148721
-      ],
-      "LE_copper_ns": [
-        0.5544963552132113,
-        0.6921864304542761
-      ],
-      "setup_allowance_ns": 37.61788931459834,
-      "hold_allowance_ns": 18.57864074292013,
-      "LE_width_allowance_ns": 16.562309924758935
-    },
-    {
-      "A": 24,
-      "DA": 0,
-      "source": "U1.69",
-      "receiver": "U9.8",
-      "LE_receiver": "U9.11",
-      "data_copper_ns": [
-        0.2548217983969183,
-        0.33707623582920326
-      ],
-      "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
-      ],
-      "setup_allowance_ns": 38.62954415626904,
-      "hold_allowance_ns": 17.702580129618788,
-      "LE_width_allowance_ns": 16.61437872332011
-    },
-    {
       "A": 25,
-      "DA": 7,
-      "source": "U1.67",
-      "receiver": "U9.6",
-      "LE_receiver": "U9.11",
-      "data_copper_ns": [
-        0.38538651969486765,
-        0.5216378222094631
-      ],
-      "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
-      ],
-      "setup_allowance_ns": 38.44498256988878,
-      "hold_allowance_ns": 17.83314485091674,
-      "LE_width_allowance_ns": 16.61437872332011
-    },
-    {
-      "A": 26,
-      "DA": 17,
-      "source": "U1.65",
-      "receiver": "U9.4",
-      "LE_receiver": "U9.11",
-      "data_copper_ns": [
-        1.3887478409985596,
-        1.6150420575181275
-      ],
-      "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
-      ],
-      "setup_allowance_ns": 37.35157833458012,
-      "hold_allowance_ns": 18.836506172220428,
-      "LE_width_allowance_ns": 16.61437872332011
-    },
-    {
-      "A": 27,
-      "DA": 27,
-      "source": "U1.60",
-      "receiver": "U9.2",
-      "LE_receiver": "U9.11",
-      "data_copper_ns": [
-        0.5301259681112596,
-        0.5536059896171094
-      ],
-      "LE_copper_ns": [
-        0.9666203920982428,
-        1.052241668778131
-      ],
-      "setup_allowance_ns": 38.41301440248113,
-      "hold_allowance_ns": 17.97788429933313,
-      "LE_width_allowance_ns": 16.61437872332011
-    },
-    {
-      "A": 28,
       "DA": 13,
       "source": "U1.39",
       "receiver": "U11.8",
@@ -546,7 +492,25 @@
       "LE_width_allowance_ns": 16.562309924758935
     },
     {
-      "A": 29,
+      "A": 26,
+      "DA": 21,
+      "source": "U1.40",
+      "receiver": "U11.7",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.8215486955497728,
+        0.933807230013932
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.62068912519928,
+      "hold_allowance_ns": 18.629362265095498,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 27,
       "DA": 20,
       "source": "U1.41",
       "receiver": "U11.6",
@@ -564,7 +528,25 @@
       "LE_width_allowance_ns": 16.562309924758935
     },
     {
-      "A": 30,
+      "A": 28,
+      "DA": 22,
+      "source": "U1.42",
+      "receiver": "U11.5",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.5086360647418068,
+        0.7655727853544491
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.78892356985876,
+      "hold_allowance_ns": 18.316449634287533,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 29,
       "DA": 23,
       "source": "U1.43",
       "receiver": "U11.4",
@@ -579,6 +561,24 @@
       ],
       "setup_allowance_ns": 37.37936391652676,
       "hold_allowance_ns": 18.634468203520466,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 30,
+      "DA": 30,
+      "source": "U1.45",
+      "receiver": "U11.3",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.7708271733744031,
+        0.9366070406148721
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.61788931459834,
+      "hold_allowance_ns": 18.57864074292013,
       "LE_width_allowance_ns": 16.562309924758935
     },
     {
@@ -602,7 +602,7 @@
   ],
   "worst": {
     "setup_allowance_ns": {
-      "A": 20,
+      "A": 24,
       "DA": 12,
       "source": "U1.38",
       "receiver": "U11.9",
@@ -620,7 +620,7 @@
       "LE_width_allowance_ns": 16.562309924758935
     },
     "hold_allowance_ns": {
-      "A": 24,
+      "A": 1,
       "DA": 0,
       "source": "U1.69",
       "receiver": "U9.8",
@@ -638,7 +638,7 @@
       "LE_width_allowance_ns": 16.61437872332011
     },
     "LE_width_allowance_ns": {
-      "A": 20,
+      "A": 24,
       "DA": 12,
       "source": "U1.38",
       "receiver": "U11.9",

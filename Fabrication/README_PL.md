@@ -14,7 +14,7 @@ Dobór pełnej wysokości gniazda JGPIO i dystansów Pi 3A+ wymaga przymiarki w 
 
 ## Długość linii od złącza KEL
 
-Zalecenie Commodore dla niebuforowanych linii slotu wynosi 4 cale (101,6 mm) do pierwszego nadajnika lub odbiornika. W tej wersji 17 z 97 użytych styków sygnałowych przekracza tę wartość na trasie miedzianej z przelotkami. Sam rzut trasy na płaszczyznę przekracza limit w 16 przypadkach. Najdłuższy jest A0, od J400.37 do U10.13, o długości 135.81 mm. Dla 0 sygnałów już prosta między środkami najbliższych padów przekracza 101,6 mm. Te połączenia wymagają zmiany rozmieszczenia elementów lub architektury buforowania. Zestawienia dla wszystkich styków i wszystkich bezpośrednich odbiorników znajdują się w plikach zaczynających się od `KEL_`.
+Zalecenie Commodore dla niebuforowanych linii slotu wynosi 4 cale (101,6 mm) do pierwszego nadajnika lub odbiornika. W tej wersji 17 z 97 użytych styków sygnałowych przekracza tę wartość na trasie miedzianej z przelotkami. Sam rzut trasy na płaszczyznę przekracza limit w 16 przypadkach. Najdłuższy jest A9, od J400.37 do U10.13, o długości 135.81 mm. Dla 0 sygnałów już prosta między środkami najbliższych padów przekracza 101,6 mm. Te połączenia wymagają zmiany rozmieszczenia elementów lub architektury buforowania. Zestawienia dla wszystkich styków i wszystkich bezpośrednich odbiorników znajdują się w plikach zaczynających się od `KEL_`.
 
 Na tej samej stronie producent zaleca maksymalnie 2 A przy 5 V dla całej karty slotu. Wymagany pomiar obciążenia obejmuje także Raspberry Pi i podłączone peryferia. [Commodore, A4000/A3000 Hardware Developer Notes, §11.4, s. 73](https://amiga.net.au/files/Tech_Amiga/Commodore_A4000-A3000_Hardware_Developer_Notes_v1.11_ocr.pdf)
 

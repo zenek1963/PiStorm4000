@@ -1,85 +1,85 @@
 {
-  "netlist": "/workspace/scratch/cf1abe4d0e34/p4000-work/v211/CAM_FINAL/SIGNAL_PATHS/schematic-netlist.xml",
-  "netlist_sha256": "82ff39783b79e7c285805e458a5b490eba4a27f2211201293a8c593450f7aa40",
+  "netlist": "/workspace/scratch/cf1abe4d0e34/p4000-work/v212/cam211p1/SIGNAL_PATHS/schematic-netlist.xml",
+  "netlist_sha256": "a3994379ade6c7739a65d6024aeccdeb4cec20294131ee76b8612ddeb5296ab4",
   "status": "PASS_NETLIST_PERMUTATION_AND_CONTROL_MAP",
   "rows": [
     {
       "logical_bus": "A",
       "logical_bit": 0,
-      "kel_pin": 37,
-      "legacy_da_bit": 10,
-      "fpga_pad": 48,
-      "channel_ref": "U10",
-      "channel_kel_side_pin": 13,
-      "channel_da_side_pin": 8
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 1,
-      "kel_pin": 45,
-      "legacy_da_bit": 3,
-      "fpga_pad": 54,
-      "channel_ref": "U10",
-      "channel_kel_side_pin": 15,
-      "channel_da_side_pin": 6
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 2,
-      "kel_pin": 53,
-      "legacy_da_bit": 28,
-      "fpga_pad": 86,
-      "channel_ref": "U8",
-      "channel_kel_side_pin": 18,
-      "channel_da_side_pin": 3
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 3,
-      "kel_pin": 61,
-      "legacy_da_bit": 25,
-      "fpga_pad": 83,
-      "channel_ref": "U8",
-      "channel_kel_side_pin": 16,
-      "channel_da_side_pin": 5
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 4,
-      "kel_pin": 69,
-      "legacy_da_bit": 18,
-      "fpga_pad": 81,
-      "channel_ref": "U8",
-      "channel_kel_side_pin": 14,
-      "channel_da_side_pin": 7
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 5,
-      "kel_pin": 77,
-      "legacy_da_bit": 15,
-      "fpga_pad": 71,
-      "channel_ref": "U8",
+      "kel_pin": 36,
+      "legacy_da_bit": 1,
+      "fpga_pad": 70,
+      "channel_ref": "U9",
       "channel_kel_side_pin": 12,
       "channel_da_side_pin": 9
     },
     {
       "logical_bus": "A",
-      "logical_bit": 6,
-      "kel_pin": 85,
-      "legacy_da_bit": 5,
-      "fpga_pad": 56,
-      "channel_ref": "U10",
+      "logical_bit": 1,
+      "kel_pin": 40,
+      "legacy_da_bit": 0,
+      "fpga_pad": 69,
+      "channel_ref": "U9",
+      "channel_kel_side_pin": 13,
+      "channel_da_side_pin": 8
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 2,
+      "kel_pin": 44,
+      "legacy_da_bit": 6,
+      "fpga_pad": 68,
+      "channel_ref": "U9",
+      "channel_kel_side_pin": 14,
+      "channel_da_side_pin": 7
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 3,
+      "kel_pin": 48,
+      "legacy_da_bit": 7,
+      "fpga_pad": 67,
+      "channel_ref": "U9",
+      "channel_kel_side_pin": 15,
+      "channel_da_side_pin": 6
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 4,
+      "kel_pin": 52,
+      "legacy_da_bit": 16,
+      "fpga_pad": 66,
+      "channel_ref": "U9",
+      "channel_kel_side_pin": 16,
+      "channel_da_side_pin": 5
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 5,
+      "kel_pin": 56,
+      "legacy_da_bit": 17,
+      "fpga_pad": 65,
+      "channel_ref": "U9",
       "channel_kel_side_pin": 17,
       "channel_da_side_pin": 4
     },
     {
       "logical_bus": "A",
+      "logical_bit": 6,
+      "kel_pin": 60,
+      "legacy_da_bit": 26,
+      "fpga_pad": 61,
+      "channel_ref": "U9",
+      "channel_kel_side_pin": 18,
+      "channel_da_side_pin": 3
+    },
+    {
+      "logical_bus": "A",
       "logical_bit": 7,
-      "kel_pin": 93,
-      "legacy_da_bit": 8,
-      "fpga_pad": 59,
-      "channel_ref": "U10",
+      "kel_pin": 64,
+      "legacy_da_bit": 27,
+      "fpga_pad": 60,
+      "channel_ref": "U9",
       "channel_kel_side_pin": 19,
       "channel_da_side_pin": 2
     },
@@ -96,6 +96,16 @@
     {
       "logical_bus": "A",
       "logical_bit": 9,
+      "kel_pin": 37,
+      "legacy_da_bit": 10,
+      "fpga_pad": 48,
+      "channel_ref": "U10",
+      "channel_kel_side_pin": 13,
+      "channel_da_side_pin": 8
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 10,
       "kel_pin": 41,
       "legacy_da_bit": 2,
       "fpga_pad": 53,
@@ -105,7 +115,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 10,
+      "logical_bit": 11,
+      "kel_pin": 45,
+      "legacy_da_bit": 3,
+      "fpga_pad": 54,
+      "channel_ref": "U10",
+      "channel_kel_side_pin": 15,
+      "channel_da_side_pin": 6
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 12,
       "kel_pin": 49,
       "legacy_da_bit": 29,
       "fpga_pad": 87,
@@ -115,7 +135,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 11,
+      "logical_bit": 13,
+      "kel_pin": 53,
+      "legacy_da_bit": 28,
+      "fpga_pad": 86,
+      "channel_ref": "U8",
+      "channel_kel_side_pin": 18,
+      "channel_da_side_pin": 3
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 14,
       "kel_pin": 57,
       "legacy_da_bit": 24,
       "fpga_pad": 84,
@@ -125,7 +155,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 12,
+      "logical_bit": 15,
+      "kel_pin": 61,
+      "legacy_da_bit": 25,
+      "fpga_pad": 83,
+      "channel_ref": "U8",
+      "channel_kel_side_pin": 16,
+      "channel_da_side_pin": 5
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 16,
       "kel_pin": 65,
       "legacy_da_bit": 19,
       "fpga_pad": 82,
@@ -135,7 +175,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 13,
+      "logical_bit": 17,
+      "kel_pin": 69,
+      "legacy_da_bit": 18,
+      "fpga_pad": 81,
+      "channel_ref": "U8",
+      "channel_kel_side_pin": 14,
+      "channel_da_side_pin": 7
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 18,
       "kel_pin": 73,
       "legacy_da_bit": 14,
       "fpga_pad": 72,
@@ -145,7 +195,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 14,
+      "logical_bit": 19,
+      "kel_pin": 77,
+      "legacy_da_bit": 15,
+      "fpga_pad": 71,
+      "channel_ref": "U8",
+      "channel_kel_side_pin": 12,
+      "channel_da_side_pin": 9
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 20,
       "kel_pin": 81,
       "legacy_da_bit": 4,
       "fpga_pad": 55,
@@ -155,7 +215,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 15,
+      "logical_bit": 21,
+      "kel_pin": 85,
+      "legacy_da_bit": 5,
+      "fpga_pad": 56,
+      "channel_ref": "U10",
+      "channel_kel_side_pin": 17,
+      "channel_da_side_pin": 4
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 22,
       "kel_pin": 89,
       "legacy_da_bit": 9,
       "fpga_pad": 58,
@@ -165,47 +235,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 16,
-      "kel_pin": 36,
-      "legacy_da_bit": 1,
-      "fpga_pad": 70,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 12,
-      "channel_da_side_pin": 9
+      "logical_bit": 23,
+      "kel_pin": 93,
+      "legacy_da_bit": 8,
+      "fpga_pad": 59,
+      "channel_ref": "U10",
+      "channel_kel_side_pin": 19,
+      "channel_da_side_pin": 2
     },
     {
       "logical_bus": "A",
-      "logical_bit": 17,
-      "kel_pin": 44,
-      "legacy_da_bit": 6,
-      "fpga_pad": 68,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 14,
-      "channel_da_side_pin": 7
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 18,
-      "kel_pin": 52,
-      "legacy_da_bit": 16,
-      "fpga_pad": 66,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 16,
-      "channel_da_side_pin": 5
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 19,
-      "kel_pin": 60,
-      "legacy_da_bit": 26,
-      "fpga_pad": 61,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 18,
-      "channel_da_side_pin": 3
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 20,
+      "logical_bit": 24,
       "kel_pin": 68,
       "legacy_da_bit": 12,
       "fpga_pad": 38,
@@ -215,77 +255,7 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 21,
-      "kel_pin": 76,
-      "legacy_da_bit": 21,
-      "fpga_pad": 40,
-      "channel_ref": "U11",
-      "channel_kel_side_pin": 14,
-      "channel_da_side_pin": 7
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 22,
-      "kel_pin": 84,
-      "legacy_da_bit": 22,
-      "fpga_pad": 42,
-      "channel_ref": "U11",
-      "channel_kel_side_pin": 16,
-      "channel_da_side_pin": 5
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 23,
-      "kel_pin": 92,
-      "legacy_da_bit": 30,
-      "fpga_pad": 45,
-      "channel_ref": "U11",
-      "channel_kel_side_pin": 18,
-      "channel_da_side_pin": 3
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 24,
-      "kel_pin": 40,
-      "legacy_da_bit": 0,
-      "fpga_pad": 69,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 13,
-      "channel_da_side_pin": 8
-    },
-    {
-      "logical_bus": "A",
       "logical_bit": 25,
-      "kel_pin": 48,
-      "legacy_da_bit": 7,
-      "fpga_pad": 67,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 15,
-      "channel_da_side_pin": 6
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 26,
-      "kel_pin": 56,
-      "legacy_da_bit": 17,
-      "fpga_pad": 65,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 17,
-      "channel_da_side_pin": 4
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 27,
-      "kel_pin": 64,
-      "legacy_da_bit": 27,
-      "fpga_pad": 60,
-      "channel_ref": "U9",
-      "channel_kel_side_pin": 19,
-      "channel_da_side_pin": 2
-    },
-    {
-      "logical_bus": "A",
-      "logical_bit": 28,
       "kel_pin": 72,
       "legacy_da_bit": 13,
       "fpga_pad": 39,
@@ -295,7 +265,17 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 29,
+      "logical_bit": 26,
+      "kel_pin": 76,
+      "legacy_da_bit": 21,
+      "fpga_pad": 40,
+      "channel_ref": "U11",
+      "channel_kel_side_pin": 14,
+      "channel_da_side_pin": 7
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 27,
       "kel_pin": 80,
       "legacy_da_bit": 20,
       "fpga_pad": 41,
@@ -305,13 +285,33 @@
     },
     {
       "logical_bus": "A",
-      "logical_bit": 30,
+      "logical_bit": 28,
+      "kel_pin": 84,
+      "legacy_da_bit": 22,
+      "fpga_pad": 42,
+      "channel_ref": "U11",
+      "channel_kel_side_pin": 16,
+      "channel_da_side_pin": 5
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 29,
       "kel_pin": 88,
       "legacy_da_bit": 23,
       "fpga_pad": 43,
       "channel_ref": "U11",
       "channel_kel_side_pin": 17,
       "channel_da_side_pin": 4
+    },
+    {
+      "logical_bus": "A",
+      "logical_bit": 30,
+      "kel_pin": 92,
+      "legacy_da_bit": 30,
+      "fpga_pad": 45,
+      "channel_ref": "U11",
+      "channel_kel_side_pin": 18,
+      "channel_da_side_pin": 3
     },
     {
       "logical_bus": "A",
@@ -326,22 +326,22 @@
     {
       "logical_bus": "D",
       "logical_bit": 0,
-      "kel_pin": 196,
-      "legacy_da_bit": 6,
-      "fpga_pad": 68,
-      "channel_ref": "U4",
-      "channel_kel_side_pin": 22,
-      "channel_da_side_pin": 23
+      "kel_pin": 172,
+      "legacy_da_bit": 0,
+      "fpga_pad": 69,
+      "channel_ref": "U5",
+      "channel_kel_side_pin": 4,
+      "channel_da_side_pin": 5
     },
     {
       "logical_bus": "D",
       "logical_bit": 1,
-      "kel_pin": 188,
-      "legacy_da_bit": 4,
-      "fpga_pad": 55,
-      "channel_ref": "U4",
-      "channel_kel_side_pin": 18,
-      "channel_da_side_pin": 19
+      "kel_pin": 176,
+      "legacy_da_bit": 1,
+      "fpga_pad": 70,
+      "channel_ref": "U5",
+      "channel_kel_side_pin": 3,
+      "channel_da_side_pin": 2
     },
     {
       "logical_bus": "D",
@@ -356,156 +356,6 @@
     {
       "logical_bus": "D",
       "logical_bit": 3,
-      "kel_pin": 172,
-      "legacy_da_bit": 0,
-      "fpga_pad": 69,
-      "channel_ref": "U5",
-      "channel_kel_side_pin": 4,
-      "channel_da_side_pin": 5
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 4,
-      "kel_pin": 164,
-      "legacy_da_bit": 9,
-      "fpga_pad": 58,
-      "channel_ref": "U4",
-      "channel_kel_side_pin": 7,
-      "channel_da_side_pin": 6
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 5,
-      "kel_pin": 156,
-      "legacy_da_bit": 11,
-      "fpga_pad": 47,
-      "channel_ref": "U4",
-      "channel_kel_side_pin": 11,
-      "channel_da_side_pin": 10
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 6,
-      "kel_pin": 148,
-      "legacy_da_bit": 13,
-      "fpga_pad": 39,
-      "channel_ref": "U3",
-      "channel_kel_side_pin": 17,
-      "channel_da_side_pin": 16
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 7,
-      "kel_pin": 140,
-      "legacy_da_bit": 15,
-      "fpga_pad": 71,
-      "channel_ref": "U3",
-      "channel_kel_side_pin": 21,
-      "channel_da_side_pin": 20
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 8,
-      "kel_pin": 197,
-      "legacy_da_bit": 23,
-      "fpga_pad": 43,
-      "channel_ref": "U2",
-      "channel_kel_side_pin": 17,
-      "channel_da_side_pin": 16
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 9,
-      "kel_pin": 189,
-      "legacy_da_bit": 21,
-      "fpga_pad": 40,
-      "channel_ref": "U3",
-      "channel_kel_side_pin": 11,
-      "channel_da_side_pin": 10
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 10,
-      "kel_pin": 181,
-      "legacy_da_bit": 19,
-      "fpga_pad": 82,
-      "channel_ref": "U3",
-      "channel_kel_side_pin": 7,
-      "channel_da_side_pin": 6
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 11,
-      "kel_pin": 173,
-      "legacy_da_bit": 17,
-      "fpga_pad": 65,
-      "channel_ref": "U3",
-      "channel_kel_side_pin": 3,
-      "channel_da_side_pin": 2
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 12,
-      "kel_pin": 165,
-      "legacy_da_bit": 24,
-      "fpga_pad": 84,
-      "channel_ref": "U2",
-      "channel_kel_side_pin": 18,
-      "channel_da_side_pin": 19
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 13,
-      "kel_pin": 157,
-      "legacy_da_bit": 26,
-      "fpga_pad": 61,
-      "channel_ref": "U2",
-      "channel_kel_side_pin": 22,
-      "channel_da_side_pin": 23
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 14,
-      "kel_pin": 149,
-      "legacy_da_bit": 28,
-      "fpga_pad": 86,
-      "channel_ref": "U2",
-      "channel_kel_side_pin": 4,
-      "channel_da_side_pin": 5
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 15,
-      "kel_pin": 141,
-      "legacy_da_bit": 30,
-      "fpga_pad": 45,
-      "channel_ref": "U2",
-      "channel_kel_side_pin": 8,
-      "channel_da_side_pin": 9
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 16,
-      "kel_pin": 200,
-      "legacy_da_bit": 7,
-      "fpga_pad": 67,
-      "channel_ref": "U4",
-      "channel_kel_side_pin": 3,
-      "channel_da_side_pin": 2
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 17,
-      "kel_pin": 192,
-      "legacy_da_bit": 5,
-      "fpga_pad": 56,
-      "channel_ref": "U4",
-      "channel_kel_side_pin": 21,
-      "channel_da_side_pin": 20
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 18,
       "kel_pin": 184,
       "legacy_da_bit": 3,
       "fpga_pad": 54,
@@ -515,17 +365,47 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 19,
-      "kel_pin": 176,
-      "legacy_da_bit": 1,
-      "fpga_pad": 70,
-      "channel_ref": "U5",
+      "logical_bit": 4,
+      "kel_pin": 188,
+      "legacy_da_bit": 4,
+      "fpga_pad": 55,
+      "channel_ref": "U4",
+      "channel_kel_side_pin": 18,
+      "channel_da_side_pin": 19
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 5,
+      "kel_pin": 192,
+      "legacy_da_bit": 5,
+      "fpga_pad": 56,
+      "channel_ref": "U4",
+      "channel_kel_side_pin": 21,
+      "channel_da_side_pin": 20
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 6,
+      "kel_pin": 196,
+      "legacy_da_bit": 6,
+      "fpga_pad": 68,
+      "channel_ref": "U4",
+      "channel_kel_side_pin": 22,
+      "channel_da_side_pin": 23
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 7,
+      "kel_pin": 200,
+      "legacy_da_bit": 7,
+      "fpga_pad": 67,
+      "channel_ref": "U4",
       "channel_kel_side_pin": 3,
       "channel_da_side_pin": 2
     },
     {
       "logical_bus": "D",
-      "logical_bit": 20,
+      "logical_bit": 8,
       "kel_pin": 168,
       "legacy_da_bit": 8,
       "fpga_pad": 59,
@@ -535,7 +415,17 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 21,
+      "logical_bit": 9,
+      "kel_pin": 164,
+      "legacy_da_bit": 9,
+      "fpga_pad": 58,
+      "channel_ref": "U4",
+      "channel_kel_side_pin": 7,
+      "channel_da_side_pin": 6
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 10,
       "kel_pin": 160,
       "legacy_da_bit": 10,
       "fpga_pad": 48,
@@ -545,7 +435,17 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 22,
+      "logical_bit": 11,
+      "kel_pin": 156,
+      "legacy_da_bit": 11,
+      "fpga_pad": 47,
+      "channel_ref": "U4",
+      "channel_kel_side_pin": 11,
+      "channel_da_side_pin": 10
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 12,
       "kel_pin": 152,
       "legacy_da_bit": 12,
       "fpga_pad": 38,
@@ -555,7 +455,17 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 23,
+      "logical_bit": 13,
+      "kel_pin": 148,
+      "legacy_da_bit": 13,
+      "fpga_pad": 39,
+      "channel_ref": "U3",
+      "channel_kel_side_pin": 17,
+      "channel_da_side_pin": 16
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 14,
       "kel_pin": 144,
       "legacy_da_bit": 14,
       "fpga_pad": 72,
@@ -565,37 +475,17 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 24,
-      "kel_pin": 193,
-      "legacy_da_bit": 22,
-      "fpga_pad": 42,
-      "channel_ref": "U2",
-      "channel_kel_side_pin": 14,
-      "channel_da_side_pin": 15
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 25,
-      "kel_pin": 185,
-      "legacy_da_bit": 20,
-      "fpga_pad": 41,
+      "logical_bit": 15,
+      "kel_pin": 140,
+      "legacy_da_bit": 15,
+      "fpga_pad": 71,
       "channel_ref": "U3",
-      "channel_kel_side_pin": 8,
-      "channel_da_side_pin": 9
+      "channel_kel_side_pin": 21,
+      "channel_da_side_pin": 20
     },
     {
       "logical_bus": "D",
-      "logical_bit": 26,
-      "kel_pin": 177,
-      "legacy_da_bit": 18,
-      "fpga_pad": 81,
-      "channel_ref": "U3",
-      "channel_kel_side_pin": 4,
-      "channel_da_side_pin": 5
-    },
-    {
-      "logical_bus": "D",
-      "logical_bit": 27,
+      "logical_bit": 16,
       "kel_pin": 169,
       "legacy_da_bit": 16,
       "fpga_pad": 66,
@@ -605,7 +495,87 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 28,
+      "logical_bit": 17,
+      "kel_pin": 173,
+      "legacy_da_bit": 17,
+      "fpga_pad": 65,
+      "channel_ref": "U3",
+      "channel_kel_side_pin": 3,
+      "channel_da_side_pin": 2
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 18,
+      "kel_pin": 177,
+      "legacy_da_bit": 18,
+      "fpga_pad": 81,
+      "channel_ref": "U3",
+      "channel_kel_side_pin": 4,
+      "channel_da_side_pin": 5
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 19,
+      "kel_pin": 181,
+      "legacy_da_bit": 19,
+      "fpga_pad": 82,
+      "channel_ref": "U3",
+      "channel_kel_side_pin": 7,
+      "channel_da_side_pin": 6
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 20,
+      "kel_pin": 185,
+      "legacy_da_bit": 20,
+      "fpga_pad": 41,
+      "channel_ref": "U3",
+      "channel_kel_side_pin": 8,
+      "channel_da_side_pin": 9
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 21,
+      "kel_pin": 189,
+      "legacy_da_bit": 21,
+      "fpga_pad": 40,
+      "channel_ref": "U3",
+      "channel_kel_side_pin": 11,
+      "channel_da_side_pin": 10
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 22,
+      "kel_pin": 193,
+      "legacy_da_bit": 22,
+      "fpga_pad": 42,
+      "channel_ref": "U2",
+      "channel_kel_side_pin": 14,
+      "channel_da_side_pin": 15
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 23,
+      "kel_pin": 197,
+      "legacy_da_bit": 23,
+      "fpga_pad": 43,
+      "channel_ref": "U2",
+      "channel_kel_side_pin": 17,
+      "channel_da_side_pin": 16
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 24,
+      "kel_pin": 165,
+      "legacy_da_bit": 24,
+      "fpga_pad": 84,
+      "channel_ref": "U2",
+      "channel_kel_side_pin": 18,
+      "channel_da_side_pin": 19
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 25,
       "kel_pin": 161,
       "legacy_da_bit": 25,
       "fpga_pad": 83,
@@ -615,7 +585,17 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 29,
+      "logical_bit": 26,
+      "kel_pin": 157,
+      "legacy_da_bit": 26,
+      "fpga_pad": 61,
+      "channel_ref": "U2",
+      "channel_kel_side_pin": 22,
+      "channel_da_side_pin": 23
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 27,
       "kel_pin": 153,
       "legacy_da_bit": 27,
       "fpga_pad": 60,
@@ -625,13 +605,33 @@
     },
     {
       "logical_bus": "D",
-      "logical_bit": 30,
+      "logical_bit": 28,
+      "kel_pin": 149,
+      "legacy_da_bit": 28,
+      "fpga_pad": 86,
+      "channel_ref": "U2",
+      "channel_kel_side_pin": 4,
+      "channel_da_side_pin": 5
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 29,
       "kel_pin": 145,
       "legacy_da_bit": 29,
       "fpga_pad": 87,
       "channel_ref": "U2",
       "channel_kel_side_pin": 7,
       "channel_da_side_pin": 6
+    },
+    {
+      "logical_bus": "D",
+      "logical_bit": 30,
+      "kel_pin": 141,
+      "legacy_da_bit": 30,
+      "fpga_pad": 45,
+      "channel_ref": "U2",
+      "channel_kel_side_pin": 8,
+      "channel_da_side_pin": 9
     },
     {
       "logical_bus": "D",
@@ -770,13 +770,17 @@
       "role": "bidirectional switch and paired channel pins"
     },
     {
-      "path": "V147_CYCLE_ENGINE_HOLD/evidence/DA_PERMUTATION_REQUIRED.json",
-      "role": "inherited logical KEL bit numbering; re-derived component paths from given netlist"
+      "url": "https://www.amigawiki.org/dnl/schematics/A4000_Rb.pdf#page=12",
+      "role": "CN651 physical A4000D Rev.B slot pad numbers"
+    },
+    {
+      "url": "https://amiga.net.au/files/Tech_Amiga/Commodore_A4000-A3000_Hardware_Developer_Notes_v1.11_ocr.pdf",
+      "role": "section 12.9, physical local bus connector pinout"
     }
   ],
   "limitations": [
     "Netlist paths do not prove routed copper or hardware bit levels.",
     "No vendor peripheral pin assignment or Efinix fit is produced.",
-    "KEL logical numbering inherits the V147 A4000 Rev.B evidence interpretation."
+    "Physical pin numbering was checked against the Rev.B CN651 schematic. Hardware voltage levels and timing require measurements."
   ]
 }

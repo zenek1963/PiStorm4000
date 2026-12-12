@@ -127,7 +127,7 @@
       "screen_low_ns": 1.3887478409985596,
       "screen_high_ns": 1.6150420575181275,
       "bus": "A",
-      "bit": 26,
+      "bit": 5,
       "section": "fpga_to_channel"
     },
     {
@@ -145,7 +145,7 @@
       "screen_low_ns": 1.182297086370199,
       "screen_high_ns": 1.5431637546670287,
       "bus": "A",
-      "bit": 20,
+      "bit": 24,
       "section": "fpga_to_channel"
     },
     {
@@ -163,7 +163,7 @@
       "screen_low_ns": 1.1126456940964284,
       "screen_high_ns": 1.5162130735181452,
       "bus": "D",
-      "bit": 17,
+      "bit": 5,
       "section": "fpga_to_channel"
     },
     {
@@ -181,7 +181,7 @@
       "screen_low_ns": 1.1425005697191237,
       "screen_high_ns": 1.4887292766736202,
       "bus": "D",
-      "bit": 22,
+      "bit": 12,
       "section": "fpga_to_channel"
     },
     {
@@ -199,7 +199,7 @@
       "screen_low_ns": 1.178897167997962,
       "screen_high_ns": 1.4924476179201684,
       "bus": "A",
-      "bit": 28,
+      "bit": 25,
       "section": "fpga_to_channel"
     },
     {
@@ -217,7 +217,7 @@
       "screen_low_ns": 1.0279210898031634,
       "screen_high_ns": 1.3798487518379354,
       "bus": "A",
-      "bit": 6,
+      "bit": 21,
       "section": "fpga_to_channel"
     },
     {
@@ -235,7 +235,7 @@
       "screen_low_ns": 0.8840743543687025,
       "screen_high_ns": 1.2764286484946394,
       "bus": "A",
-      "bit": 18,
+      "bit": 4,
       "section": "fpga_to_channel"
     },
     {
@@ -253,7 +253,7 @@
       "screen_low_ns": 0.8300827079281821,
       "screen_high_ns": 1.2446476538088818,
       "bus": "D",
-      "bit": 24,
+      "bit": 22,
       "section": "fpga_to_channel"
     },
     {
@@ -271,7 +271,7 @@
       "screen_low_ns": 0.8236794856293994,
       "screen_high_ns": 1.2247266199406748,
       "bus": "D",
-      "bit": 1,
+      "bit": 4,
       "section": "fpga_to_channel"
     },
     {
@@ -289,7 +289,7 @@
       "screen_low_ns": 0.9247090290658405,
       "screen_high_ns": 1.1993038046144604,
       "bus": "D",
-      "bit": 6,
+      "bit": 13,
       "section": "fpga_to_channel"
     },
     {
@@ -307,7 +307,7 @@
       "screen_low_ns": 0.8266546339747396,
       "screen_high_ns": 1.1751324386864497,
       "bus": "A",
-      "bit": 30,
+      "bit": 29,
       "section": "fpga_to_channel"
     },
     {
@@ -325,7 +325,7 @@
       "screen_low_ns": 0.9895308276258719,
       "screen_high_ns": 1.1444076599342377,
       "bus": "A",
-      "bit": 11,
+      "bit": 14,
       "section": "fpga_to_channel"
     }
   ]

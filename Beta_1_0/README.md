@@ -50,6 +50,18 @@ Weryfikacja łączności obejmuje każdy pad GND, +5 V, 3,3 V i 1,2 V. [Szczegó
 
 Do przeglądu użyto KiCad 10.0.8. Test RTL obejmuje kolejność bitów. Integralność sygnałów, czasy po implementacji FPGA/CPLD, dobór gniazda Pi i uruchomienie sprzętu wymagają dalszej weryfikacji. Końcowe wsady Efinity i Xilinx ISE pozostają do wygenerowania. [Test RTL](Weryfikacja/CN651_RTL.json) · [Mapa GPIO](Weryfikacja/JGPIO_40.csv) · [Mechanika i porównanie schematu](Weryfikacja/Mechanika_i_schemat.json) · [ERC](Weryfikacja/ERC.json)
 
+### Płytka bez Raspberry Pi
+
+**Góra** · Po prawej przy górnej krawędzi widać puste gniazdo GPIO 2×20. Cztery otwory wokół niego pokazują miejsce montażu Pi 3A+.
+
+![Górna strona PiStorm4000 Beta 1.0 z elementami i pustym gniazdem GPIO](PiStorm4000_Beta_1_0_3D_gora.png)
+
+**Spód** · Długie, 200-stykowe złącze J400 łączy kartę ze złączem procesora Amigi 4000 Desktop Rev.B.
+
+![Dolna strona PiStorm4000 Beta 1.0 ze złączem KEL i układami SMD](PiStorm4000_Beta_1_0_3D_dol.png)
+
+Oba widoki pochodzą z KiCada. W kopii do wizualizacji dodano uproszczone bryły złącza KEL 8817-200-170S-F (J400), gniazda GPIO (JGPIO) i dławika Coilcraft XFL4020 (L1). Kształt KEL oparto na rysunku producenta. Wysokość gniazda GPIO przyjęto taką jak we wcześniejszym złożeniu z Pi. [Rysunek KEL P3D796](https://kelconnectors.com/wp-content/uploads/assets/product/drawing/pdf/w_P3D796_8817-xxx-170Sx-F.pdf) · [Dławik Coilcraft XFL4020-222](https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xfl/xfl4020/xfl4020-222/)
+
 ### Widok z maliną 3A+
 
 ![PiStorm4000 Beta z Raspberry Pi 3 Model A+ na czterech dystansach](PiStorm4000_Beta_Pi3Aplus.png)

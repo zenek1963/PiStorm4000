@@ -1,5 +1,7 @@
 # PiStorm4000 · Amiga 4000 Desktop Rev.B
 
+> **V210 — montaż wstrzymany.** Nie podłączaj ani nie zasilaj fabrycznej maliny 3A+ na gnieździe JGPIO V210. Napięcie +5 V trafiłoby na GPIO20 i GPIO21, a pin 1 zasilania 3,3 V na masę. [Błąd orientacji i tabela 40 styków](Docs/JGPIO/README.md)
+
 **V210 · prototyp w opracowaniu.** Jednopłytowa karta procesorowa RetroZen do Amigi 4000 Desktop Rev.B z Raspberry Pi 3A+ i Emu68. Płytka ma sześć warstw, obrys A3660 i złącze procesorowe KEL 200 od spodu. Zasilanie +5 V pobiera ze złącza KEL. Projekt obejmuje logikę Efinix Trion T8 oraz Xilinx XC95144XL.
 
 [Pełny pakiet MASTER V210](https://github.com/zenek1963/PiStorm4000/releases/download/v210/PiStorm4000_V210_MASTER_PROTOTYP.zip) · [Schemat PDF](Docs/Pistorm4000_V210_schemat.pdf) · [Otwórz projekt KiCad](Hardware/Pistorm4000.kicad_pro)

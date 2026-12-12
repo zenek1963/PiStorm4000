@@ -1,0 +1,63 @@
+{
+  "file_sha256": "31586dba777a2c31af05ee882559623ca0ade5e1621f681a3bdcccad83143e3b",
+  "footprints": 232,
+  "segments": 9284,
+  "vias": 1883,
+  "segments_per_layer": {
+    "F.Cu": 2543,
+    "B.Cu": 2120,
+    "In2.Cu": 2050,
+    "In3.Cu": 1788,
+    "In4.Cu": 783
+  },
+  "length_mm_per_layer": {
+    "F.Cu": 6643.153,
+    "B.Cu": 5227.181,
+    "In2.Cu": 5510.961,
+    "In3.Cu": 4560.12,
+    "In4.Cu": 1535.559
+  },
+  "directions": {
+    "diagonal_45": 4282,
+    "axis": 5002
+  },
+  "junction_turns": {
+    "45": 6530,
+    "90": 126,
+    "180": 19,
+    "135": 137,
+    "0": 1
+  },
+  "zones": [
+    {
+      "layer": "B.Cu",
+      "net": "P32SRC_VCC_1.2",
+      "polygons": 2,
+      "area_mm2": 516.31
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "P32SRC_GND",
+      "polygons": 1,
+      "area_mm2": 18012.51
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "P32SRC_VCC",
+      "polygons": 1,
+      "area_mm2": 13407.28
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "P32SRC_+5",
+      "polygons": 1,
+      "area_mm2": 14206.99
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "P32SRC_GND",
+      "polygons": 21,
+      "area_mm2": 17035.18
+    }
+  ]
+}

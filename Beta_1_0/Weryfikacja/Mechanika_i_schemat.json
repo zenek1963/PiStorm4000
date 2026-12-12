@@ -1,0 +1,40 @@
+{
+  "alpha_commit": "c716ed47ceba9492e0a9dda637009dc6f9ee746d",
+  "schematic_sha256": "cc0027447b61bb37172495764044f904d4048b480e26f7c543e1640a4d9e2c03",
+  "schematic_byte_identical": true,
+  "pad_assignments_identical": true,
+  "pads": 1354,
+  "footprints": 232,
+  "copper_layers": 6,
+  "fixed_parts_geometry": {
+    "J400": true,
+    "JGPIO": true,
+    "HPI3": true,
+    "HPI4": true,
+    "HPI2": true,
+    "HPI1": true
+  },
+  "outline_identical": true,
+  "moved": [
+    "C401",
+    "C402",
+    "C403",
+    "C404",
+    "C405",
+    "C406",
+    "C407",
+    "C408",
+    "C409",
+    "C410",
+    "U10",
+    "U11",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9"
+  ]
+}

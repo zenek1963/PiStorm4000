@@ -1,0 +1,50 @@
+{
+  "board_sha256": "1ca2fc3c89e1b3557404ee3fce52e3318a20b1ab051ed32634775bc9be04a196",
+  "source": "Beta_1_0/Hardware/Pistorm4000.kicad_pcb",
+  "outline_valid": true,
+  "layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "B.Cu"
+  ],
+  "polygon_approximation_mm": 0.0005,
+  "violation_tolerance_mm": 0.0015,
+  "counts": {},
+  "measured_minimums": {
+    "via_to_foreign_copper_F.Cu": 0.26562728665615964,
+    "via_to_foreign_copper_In2.Cu": 0.2667273158333449,
+    "via_to_foreign_copper_In3.Cu": 0.2667273158333449,
+    "via_to_foreign_copper_B.Cu": 0.26599210598112566,
+    "via_to_foreign_copper_In1.Cu": 0.2667273158333449,
+    "via_to_foreign_copper_In4.Cu": 0.2667273158333449,
+    "npth_to_copper_In1.Cu": 0.2504991899193314,
+    "npth_to_copper_In2.Cu": 0.2504994001323171,
+    "npth_to_copper_In3.Cu": 0.25049937571458125,
+    "npth_to_copper_In4.Cu": 0.2504991899193314,
+    "npth_to_copper_F.Cu": 0.3397385479908901,
+    "npth_to_copper_B.Cu": 0.3397385479908901,
+    "pth_to_foreign_copper_In1.Cu": 0.4304985915669267,
+    "pth_to_foreign_copper_In3.Cu": 0.4304983123587124,
+    "pth_to_foreign_copper_In4.Cu": 0.4304985915669267,
+    "pth_to_foreign_copper_In2.Cu": 0.41623739915419633,
+    "pth_to_foreign_copper_B.Cu": 0.5317262970049212,
+    "pth_to_foreign_copper_F.Cu": 0.5317261967556288,
+    "copper_edge": 0.5004978379064707,
+    "mask_to_foreign_trace_F": 0.13963166897413024,
+    "mask_to_foreign_trace_B": 0.14480981193276019
+  },
+  "stats": {
+    "vias": 2058,
+    "npth_holes": 10
+  },
+  "issues_total": 0,
+  "notes": [
+    "Independent geometric screening; not manufacturer CAM approval.",
+    "Pad mask polygons follow KiCad TransformShapeToPolygon for F.Mask/B.Mask.",
+    "Hole spacing 0.45 mm applied conservatively when either item is a footprint hole.",
+    "Via-in-pad requires filled and capped process, not ordinary tenting."
+  ]
+}

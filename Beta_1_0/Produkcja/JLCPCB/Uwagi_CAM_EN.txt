@@ -1,0 +1,4 @@
+PiStorm4000 Beta 1.0 for Amiga 4000 Desktop Rev.B. Prototype CAM review.
+6-layer FR-4, nominal 1.6 mm, ENIG, green solder mask and white silkscreen on both sides. Project stack JLC06161H-3313E. Finished board thickness 1.50 to 1.76 mm.
+J400 is the 200-contact KEL 8817-200-170S-F on the bottom side. All 200 contact holes are nominal 0.80 mm in the PTH file and require a finished plated bore of at least 0.80 mm. Please confirm this lower limit and the finished board thickness before fabrication. Contact us if your standard tolerances cannot meet either requirement.
+Use the supplied hole centres and profile. The two 2.30 mm J400 locating holes are non-plated. All vias are through vias, tented on both sides. Layer order from top is F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu.

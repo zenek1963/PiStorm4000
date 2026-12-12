@@ -2,6 +2,8 @@
 
 **PCB prototypu po kontroli reguł i zgodności ze schematem.** KiCad potwierdza pełną ciągłość połączeń. [Wykaz otwartych połączeń](Weryfikacja/Otwarte_polaczenia.csv) · [Raport DRC](Weryfikacja/DRC.json)
 
+**[Pliki produkcyjne Bety](Produkcja)** · [ZIP do JLCPCB](Produkcja/JLCPCB/PiStorm4000_Beta_1_0_JLCPCB.zip)
+
 [Projekt KiCad](Hardware) · [Podgląd sześciu warstw](Warstwy.pdf) · [Wydanie Alfa V211.1](https://github.com/zenek1963/PiStorm4000/releases/tag/v211.1)
 
 ### Płytka

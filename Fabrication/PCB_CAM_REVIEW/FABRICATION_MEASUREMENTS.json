@@ -1,5 +1,5 @@
 {
-  "board_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "board_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
   "coordinate_frame": {
     "units": "mm",
     "origin_native": [
@@ -20,8 +20,8 @@
     "minimum_via_drill_mm": 0.2,
     "minimum_via_pad_mm": 0.45,
     "minimum_nominal_via_annular_ring_mm": 0.125,
-    "through_via_count": 2508,
-    "track_segment_count": 12156,
+    "through_via_count": 2573,
+    "track_segment_count": 12438,
     "outline_centerline_extent_mm": [
       206.8909,
       97.9934

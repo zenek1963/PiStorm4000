@@ -7,7 +7,7 @@
     "verified_refdes_count": 41,
     "native_plot": "back.svg"
   },
-  "source_board_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "source_board_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
   "kicad_version": "10.0.8",
   "top_credit_strings": [
     "PISTORM4000",

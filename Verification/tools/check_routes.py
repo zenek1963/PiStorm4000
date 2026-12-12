@@ -1,4 +1,4 @@
-"""Measure the same pad pairs as V209 and qualify each change of ground reference."""
+"""Measure the same pad pairs as V210 and qualify each change of ground reference."""
 import collections
 import csv
 import functools
@@ -17,7 +17,7 @@ import geos_polygons as geos
 here = Path(__file__).resolve().parent
 board, output = map(lambda value: Path(value).resolve(), sys.argv[1:3])
 output.mkdir(parents=True, exist_ok=True)
-with (here/'baseline_V209.csv').open() as file:
+with (here/'baseline_V210.csv').open() as file:
     rows = list(csv.DictReader(file))
 with tempfile.TemporaryDirectory() as temp:
     temp = Path(temp)
@@ -60,9 +60,9 @@ transitions = {}
 for row in rows:
     route = graphs[row['net']].path(tuple(row['source'].split('.')),tuple(row['receiver'].split('.')))
     assert route['connected']
-    row['V210_mm'] = round(route['shortest_route_mm'],6)
-    row['V210_vias'] = route['route_via_count']
-    row['shorter_by_mm'] = round(float(row['mm'])-row['V210_mm'],6)
+    row['V211_mm'] = round(route['shortest_route_mm'],6)
+    row['V211_vias'] = route['route_via_count']
+    row['shorter_by_mm'] = round(float(row['mm'])-row['V211_mm'],6)
     edges = route['path_edges']
     for (kind, uid), group in itertools.groupby(enumerate(edges), lambda p:(p[1]['kind'],p[1]['uuid'] if p[1]['kind']=='barrel' else None)):
         run=list(group)
@@ -74,7 +74,7 @@ for row in rows:
         point = objects[uid]['pos']
         contact, distance = nearest(*point)
         transitions[uid] = {'net':row['net'],'xy':point,'nearest_ground':contact,'mm':round(distance,6)}
-with (output/'routes_V209_V210.csv').open('w') as file:
+with (output/'routes_V210_V211.csv').open('w') as file:
     writer=csv.DictWriter(file,fieldnames=rows[0]);writer.writeheader();writer.writerows(rows)
 kel = [r for r in rows if r['group']=='KEL-first']
 unique = {(r['net'],*sorted([r['source'],r['receiver']])):r for r in rows}
@@ -84,8 +84,8 @@ report = {'pcb_sha256':data['pcb_sha256'],'pair_records':len(rows),'unique_pairs
           'KEL_first':len(kel),'KEL_shorter_count':sum(r['shorter_by_mm']>.001 for r in kel),
           'KEL_net_reduction_mm':round(sum(r['shorter_by_mm'] for r in kel),6),
           'KEL_over_101_6_before':sum(float(r['mm'])>101.6 for r in kel),
-          'KEL_over_101_6_after':sum(r['V210_mm']>101.6 for r in kel),
-          'KEL_max_mm':max(r['V210_mm'] for r in kel), 'qualified_ground_contacts':len(qualified),
+          'KEL_over_101_6_after':sum(r['V211_mm']>101.6 for r in kel),
+          'KEL_max_mm':max(r['V211_mm'] for r in kel), 'qualified_ground_contacts':len(qualified),
           'reference_change_vias':len(transitions),'worst_return_mm':max(x['mm'] for x in transitions.values()),
           'over_5_mm':[t for t in transitions.values() if t['mm']>5],
           'DA1_return':transitions.get('aee80774-36e2-4f4a-bc24-db3e49bfe8bb')}

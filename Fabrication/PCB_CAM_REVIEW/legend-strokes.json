@@ -1,8 +1,8 @@
 {
   "F": {
     "gerber": "Pistorm4000-F_Silkscreen.gbr",
-    "rendered_text_count": 219,
-    "verified_strokes": 9375,
+    "rendered_text_count": 222,
+    "verified_strokes": 9442,
     "text": {
       "1": [
         {
@@ -15,7 +15,7 @@
         },
         {
           "strokes": 5,
-          "max_endpoint_or_width_difference_mm": 3.8e-05
+          "max_endpoint_or_width_difference_mm": 3.5e-05
         },
         {
           "strokes": 5,
@@ -270,6 +270,24 @@
         {
           "strokes": 48,
           "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "40": [
+        {
+          "strokes": 23,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        }
+      ],
+      "39": [
+        {
+          "strokes": 34,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "2": [
+        {
+          "strokes": 10,
+          "max_endpoint_or_width_difference_mm": 4.4e-05
         }
       ],
       "U22": [

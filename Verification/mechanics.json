@@ -1,7 +1,7 @@
 {
   "result": "PASS",
-  "baseline_sha256": "fa3f8525fa295698113097bc300f9651922e33ac1a5d433867701442dc86e491",
-  "source_pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "baseline_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "source_pcb_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
   "mechanical_outline_exactly_preserved": true,
   "edge_primitives": 12,
   "edge_box_mm": [
@@ -19,12 +19,17 @@
   ],
   "dedicated_ground_layers_no_other_tracks": true,
   "unchanged_existing_footprint_placements": 232,
-  "identical_fixed_footprints": 232,
+  "identical_fixed_footprints": 231,
   "added_footprints": [],
   "relocations": {},
-  "inherited_pad_changes": {},
+  "JGPIO_columns_mirrored": 20,
+  "JGPIO_pad_numbers_at_same_physical_location": 0,
+  "other_pad_geometry_preserved": true,
+  "inherited_pad_changes": {
+    "JGPIO": "40 surface lands change physical pin identity; contact pitch and socket centre unchanged"
+  },
   "all_other_pin_net_assignments_equal": true,
   "fixed_KEL_contacts": 200,
-  "fixed_GPIO_contacts": 40,
+  "GPIO_contacts_compared": 40,
   "physical_enclosure_measurements": "pending"
 }

@@ -1,6 +1,6 @@
-# Pistorm4000 V210 HOLD — przegląd wykonawczy
+# Pistorm4000 V211 HOLD — przegląd wykonawczy
 
-Pliki pochodzą z jednej wersji PCB o sumie SHA-256 `b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f` i dotyczą karty dla Amigi 4000 Desktop Rev.B.
+Pliki pochodzą z jednej wersji PCB o sumie SHA-256 `dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637` i dotyczą karty dla Amigi 4000 Desktop Rev.B.
 
 ## Płytka i montaż
 

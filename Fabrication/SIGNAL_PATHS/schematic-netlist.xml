@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/workspace/scratch/cf1abe4d0e34/p4000-work/PiStorm4000/Hardware/Pistorm4000.kicad_sch</source>
-    <date>2026-12-12T18:25:38</date>
+    <source>/workspace/scratch/cf1abe4d0e34/p4000-work/v211/repo/Hardware/Pistorm4000.kicad_sch</source>
+    <date>2026-12-12T19:25:22</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title>PiStorm4000 V210 - Amiga 4000 Desktop Rev.B</title>
+        <title>PiStorm4000 V211 - Amiga 4000 Desktop Rev.B</title>
         <company>RetroZen.pl</company>
-        <rev>V210 HOLD</rev>
+        <rev>V211 HOLD</rev>
         <date>2026-12-12</date>
         <source>Pistorm4000.kicad_sch</source>
         <comment number="1" value="A3660 mechanics; development only; no functional sign-off"/>

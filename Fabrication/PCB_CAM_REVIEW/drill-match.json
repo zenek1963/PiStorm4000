@@ -1,6 +1,6 @@
 {
   "source_footprint_drills": 230,
-  "excellon_PTH_hits": 2728,
+  "excellon_PTH_hits": 2793,
   "excellon_NPTH_hits": 10,
   "quantization_tolerance_mm_each_axis": 0.00051,
   "footprint_holes": [

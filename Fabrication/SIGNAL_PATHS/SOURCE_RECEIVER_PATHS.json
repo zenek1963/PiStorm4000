@@ -24197,8 +24197,8 @@
     ]
   },
   "pcb": "KiCad/Pistorm4000.kicad_pcb",
-  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
-  "native_export_sha256": "5a287611cbae7a4782cb4237d45ed6c1c85c674c20a937a8fc4329f4fef3f897",
+  "pcb_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
+  "native_export_sha256": "e7cad5ab938c711319c0698e19feec0f323fda7688b19150032a398e570aa613",
   "stackup_code": "JLC06161H-3313E",
   "layer_z_mm": {
     "F.Cu": 0.0175,
@@ -24208,7 +24208,7 @@
     "In4.Cu": 1.5084000000000004,
     "B.Cu": 1.6329000000000005
   },
-  "mapping_netlist_sha256": "f8b9e3beee2c9b07a78a87ad32b18d3dd4a5be697e776875add8775bfd308b72",
+  "mapping_netlist_sha256": "82ff39783b79e7c285805e458a5b490eba4a27f2211201293a8c593450f7aa40",
   "bus_paths": [
     {
       "logical_bus": "A",
@@ -217001,20 +217001,20 @@
         "source": "U2.8",
         "receiver": "J400.141",
         "connected": true,
-        "shortest_route_mm": 117.62593770662221,
-        "planar_mm": 114.33263770662221,
-        "barrel_mm": 3.293300000000002,
-        "route_via_count": 10,
+        "shortest_route_mm": 117.17775687059171,
+        "planar_mm": 114.1241568705917,
+        "barrel_mm": 3.053600000000002,
+        "route_via_count": 9,
         "contact_bridge_mm": 0.25495097567963937,
-        "pad_access_mm": 0.0,
-        "estimated_flight_ns": 0.7709963111966348,
-        "screen_low_ns": 0.6305525031176447,
-        "screen_high_ns": 0.8205744253349182,
+        "pad_access_mm": 0.03107571399018684,
+        "estimated_flight_ns": 0.7640777578701101,
+        "screen_low_ns": 0.6173851578050383,
+        "screen_high_ns": 0.8162657704290083,
         "layer_planar_mm": {
           "F.Cu": 0.25495097567963937,
           "In2.Cu": 2.4534312706901007,
-          "In3.Cu": 59.52973743420982,
-          "B.Cu": 52.094518026042635
+          "In3.Cu": 56.56546810476188,
+          "B.Cu": 54.850306519460084
         },
         "path_edges": [
           {
@@ -218616,7 +218616,7 @@
           {
             "a": [
               "track",
-              "b6fa0d94-5d66-514d-a515-6287873f0c83",
+              "b78e0700-cace-584a-afa5-628326fbb4f2",
               0.0
             ],
             "b": [
@@ -218624,86 +218624,48 @@
               "aecd0313-3a18-5832-a32a-89db3f00ee1a",
               "B.Cu"
             ],
-            "length_mm": 0.0,
+            "length_mm": 0.23194827009486813,
             "kind": "via_access",
             "layer": "B.Cu",
-            "uuid": "b6fa0d94-5d66-514d-a515-6287873f0c83|aecd0313-3a18-5832-a32a-89db3f00ee1a",
-            "estimated_ns": 0.0,
-            "screen_low_ns": 0.0,
-            "screen_high_ns": 0.0
+            "uuid": "b78e0700-cace-584a-afa5-628326fbb4f2|aecd0313-3a18-5832-a32a-89db3f00ee1a",
+            "estimated_ns": 0.0013469462545585148,
+            "screen_low_ns": 0.0007736961484697128,
+            "screen_high_ns": 0.001566615298547527
           },
           {
             "a": [
               "track",
-              "b6fa0d94-5d66-514d-a515-6287873f0c83",
+              "b78e0700-cace-584a-afa5-628326fbb4f2",
               0.0
             ],
             "b": [
               "track",
-              "b6fa0d94-5d66-514d-a515-6287873f0c83",
+              "b78e0700-cace-584a-afa5-628326fbb4f2",
               1.0
             ],
-            "length_mm": 0.7919595949289364,
+            "length_mm": 0.848528137423849,
             "kind": "track",
             "layer": "B.Cu",
-            "uuid": "b6fa0d94-5d66-514d-a515-6287873f0c83",
-            "estimated_ns": 0.004598986703866824,
-            "screen_low_ns": 0.002641692857159657,
-            "screen_high_ns": 0.005349020351562539
+            "uuid": "b78e0700-cace-584a-afa5-628326fbb4f2",
+            "estimated_ns": 0.0049274857541429596,
+            "screen_low_ns": 0.0028303852040995944,
+            "screen_high_ns": 0.005731093233816929
           },
           {
             "a": [
               "track",
-              "1c132619-a0a1-561e-96c9-1bf09c870602",
-              0.0
-            ],
-            "b": [
-              "track",
-              "b6fa0d94-5d66-514d-a515-6287873f0c83",
-              1.0
-            ],
-            "length_mm": 0.0,
-            "kind": "contact_bridge",
-            "layer": "B.Cu",
-            "uuid": "1c132619-a0a1-561e-96c9-1bf09c870602|b6fa0d94-5d66-514d-a515-6287873f0c83",
-            "estimated_ns": 0.0,
-            "screen_low_ns": 0.0,
-            "screen_high_ns": 0.0
-          },
-          {
-            "a": [
-              "track",
-              "1c132619-a0a1-561e-96c9-1bf09c870602",
-              0.0
-            ],
-            "b": [
-              "track",
-              "1c132619-a0a1-561e-96c9-1bf09c870602",
-              1.0
-            ],
-            "length_mm": 0.17888543819997302,
-            "kind": "track",
-            "layer": "B.Cu",
-            "uuid": "1c132619-a0a1-561e-96c9-1bf09c870602",
-            "estimated_ns": 0.001038805208074899,
-            "screen_low_ns": 0.0005966975933729894,
-            "screen_high_ns": 0.0012082205401093714
-          },
-          {
-            "a": [
-              "track",
-              "1c132619-a0a1-561e-96c9-1bf09c870602",
+              "b78e0700-cace-584a-afa5-628326fbb4f2",
               1.0
             ],
             "b": [
               "track",
-              "23016510-3cce-56fd-bec3-f468aa062103",
+              "cf2a7466-1a5d-580d-86ee-96b55371642e",
               0.0
             ],
             "length_mm": 0.0,
             "kind": "contact_bridge",
             "layer": "B.Cu",
-            "uuid": "1c132619-a0a1-561e-96c9-1bf09c870602|23016510-3cce-56fd-bec3-f468aa062103",
+            "uuid": "b78e0700-cace-584a-afa5-628326fbb4f2|cf2a7466-1a5d-580d-86ee-96b55371642e",
             "estimated_ns": 0.0,
             "screen_low_ns": 0.0,
             "screen_high_ns": 0.0
@@ -218711,132 +218673,37 @@
           {
             "a": [
               "track",
-              "23016510-3cce-56fd-bec3-f468aa062103",
+              "cf2a7466-1a5d-580d-86ee-96b55371642e",
               0.0
             ],
             "b": [
               "track",
-              "23016510-3cce-56fd-bec3-f468aa062103",
+              "cf2a7466-1a5d-580d-86ee-96b55371642e",
               1.0
             ],
-            "length_mm": 1.1648175822848932,
+            "length_mm": 0.9000000000000057,
             "kind": "track",
             "layer": "B.Cu",
-            "uuid": "23016510-3cce-56fd-bec3-f468aa062103",
-            "estimated_ns": 0.006764209446618566,
-            "screen_low_ns": 0.003885413229057594,
-            "screen_high_ns": 0.007867362165185774
+            "uuid": "cf2a7466-1a5d-580d-86ee-96b55371642e",
+            "estimated_ns": 0.005226387886431976,
+            "screen_low_ns": 0.0030020768567833875,
+            "screen_high_ns": 0.006078742333866531
           },
           {
             "a": [
               "track",
-              "23016510-3cce-56fd-bec3-f468aa062103",
-              1.0
-            ],
-            "b": [
-              "body",
-              "daa27ade-1501-5edb-b233-11b5d646c330",
-              "B.Cu"
-            ],
-            "length_mm": 0.0,
-            "kind": "via_access",
-            "layer": "B.Cu",
-            "uuid": "23016510-3cce-56fd-bec3-f468aa062103|daa27ade-1501-5edb-b233-11b5d646c330",
-            "estimated_ns": 0.0,
-            "screen_low_ns": 0.0,
-            "screen_high_ns": 0.0
-          },
-          {
-            "a": [
-              "body",
-              "daa27ade-1501-5edb-b233-11b5d646c330",
-              "In4.Cu"
-            ],
-            "b": [
-              "body",
-              "daa27ade-1501-5edb-b233-11b5d646c330",
-              "B.Cu"
-            ],
-            "length_mm": 0.12450000000000006,
-            "kind": "barrel",
-            "layer": null,
-            "uuid": "daa27ade-1501-5edb-b233-11b5d646c330",
-            "estimated_ns": 0.0008906920261470152,
-            "screen_low_ns": 0.0008408926895181985,
-            "screen_high_ns": 0.0008906920261470152
-          },
-          {
-            "a": [
-              "body",
-              "daa27ade-1501-5edb-b233-11b5d646c330",
-              "In3.Cu"
-            ],
-            "b": [
-              "body",
-              "daa27ade-1501-5edb-b233-11b5d646c330",
-              "In4.Cu"
-            ],
-            "length_mm": 0.11520000000000019,
-            "kind": "barrel",
-            "layer": null,
-            "uuid": "daa27ade-1501-5edb-b233-11b5d646c330",
-            "estimated_ns": 0.0008241584049167572,
-            "screen_low_ns": 0.0007780790187349124,
-            "screen_high_ns": 0.0008241584049167572
-          },
-          {
-            "a": [
-              "track",
-              "5fd144d6-179c-51bb-a0ed-06031d6dcb7b",
-              0.0
-            ],
-            "b": [
-              "body",
-              "daa27ade-1501-5edb-b233-11b5d646c330",
-              "In3.Cu"
-            ],
-            "length_mm": 0.0,
-            "kind": "via_access",
-            "layer": "In3.Cu",
-            "uuid": "5fd144d6-179c-51bb-a0ed-06031d6dcb7b|daa27ade-1501-5edb-b233-11b5d646c330",
-            "estimated_ns": 0.0,
-            "screen_low_ns": 0.0,
-            "screen_high_ns": 0.0
-          },
-          {
-            "a": [
-              "track",
-              "5fd144d6-179c-51bb-a0ed-06031d6dcb7b",
-              0.0
-            ],
-            "b": [
-              "track",
-              "5fd144d6-179c-51bb-a0ed-06031d6dcb7b",
-              1.0
-            ],
-            "length_mm": 1.0430723848324452,
-            "kind": "track",
-            "layer": "In3.Cu",
-            "uuid": "5fd144d6-179c-51bb-a0ed-06031d6dcb7b",
-            "estimated_ns": 0.0074622992438908384,
-            "screen_low_ns": 0.007298272636960134,
-            "screen_high_ns": 0.0074622992438908384
-          },
-          {
-            "a": [
-              "track",
-              "5fd144d6-179c-51bb-a0ed-06031d6dcb7b",
+              "cf2a7466-1a5d-580d-86ee-96b55371642e",
               1.0
             ],
             "b": [
               "track",
-              "ab7bfd89-0f67-5dc1-bfff-930386976207",
+              "d6e35203-ed2d-5737-af27-baba042acdb5",
               0.0
             ],
             "length_mm": 0.0,
             "kind": "contact_bridge",
-            "layer": "In3.Cu",
-            "uuid": "5fd144d6-179c-51bb-a0ed-06031d6dcb7b|ab7bfd89-0f67-5dc1-bfff-930386976207",
+            "layer": "B.Cu",
+            "uuid": "cf2a7466-1a5d-580d-86ee-96b55371642e|d6e35203-ed2d-5737-af27-baba042acdb5",
             "estimated_ns": 0.0,
             "screen_low_ns": 0.0,
             "screen_high_ns": 0.0
@@ -218844,40 +218711,78 @@
           {
             "a": [
               "track",
-              "ab7bfd89-0f67-5dc1-bfff-930386976207",
+              "d6e35203-ed2d-5737-af27-baba042acdb5",
               0.0
             ],
             "b": [
               "track",
-              "ab7bfd89-0f67-5dc1-bfff-930386976207",
+              "d6e35203-ed2d-5737-af27-baba042acdb5",
               1.0
             ],
-            "length_mm": 1.9211969446155044,
+            "length_mm": 1.9798989873223312,
             "kind": "track",
-            "layer": "In3.Cu",
-            "uuid": "ab7bfd89-0f67-5dc1-bfff-930386976207",
-            "estimated_ns": 0.013744536539976208,
-            "screen_low_ns": 0.013442421921035798,
-            "screen_high_ns": 0.013744536539976208
+            "layer": "B.Cu",
+            "uuid": "d6e35203-ed2d-5737-af27-baba042acdb5",
+            "estimated_ns": 0.011497466759667004,
+            "screen_low_ns": 0.006604232142899109,
+            "screen_high_ns": 0.013372550878906281
           },
           {
             "a": [
               "track",
-              "ab7bfd89-0f67-5dc1-bfff-930386976207",
+              "39f4f653-14a5-5090-822c-0cfdc458443c",
+              0.0
+            ],
+            "b": [
+              "track",
+              "d6e35203-ed2d-5737-af27-baba042acdb5",
+              1.0
+            ],
+            "length_mm": 0.0,
+            "kind": "contact_bridge",
+            "layer": "B.Cu",
+            "uuid": "39f4f653-14a5-5090-822c-0cfdc458443c|d6e35203-ed2d-5737-af27-baba042acdb5",
+            "estimated_ns": 0.0,
+            "screen_low_ns": 0.0,
+            "screen_high_ns": 0.0
+          },
+          {
+            "a": [
+              "track",
+              "39f4f653-14a5-5090-822c-0cfdc458443c",
+              0.0
+            ],
+            "b": [
+              "track",
+              "39f4f653-14a5-5090-822c-0cfdc458443c",
+              1.0
+            ],
+            "length_mm": 0.9000000000000057,
+            "kind": "track",
+            "layer": "B.Cu",
+            "uuid": "39f4f653-14a5-5090-822c-0cfdc458443c",
+            "estimated_ns": 0.005226387886431976,
+            "screen_low_ns": 0.0030020768567833875,
+            "screen_high_ns": 0.006078742333866531
+          },
+          {
+            "a": [
+              "track",
+              "39f4f653-14a5-5090-822c-0cfdc458443c",
               1.0
             ],
             "b": [
               "body",
               "2a6bf3de-ab8d-4531-ae1a-62da881e4b24",
-              "In3.Cu"
+              "B.Cu"
             ],
-            "length_mm": 0.0,
+            "length_mm": 0.03107571399018684,
             "kind": "pad_access",
-            "layer": "In3.Cu",
-            "uuid": "ab7bfd89-0f67-5dc1-bfff-930386976207|2a6bf3de-ab8d-4531-ae1a-62da881e4b24",
-            "estimated_ns": 0.0,
-            "screen_low_ns": 0.0,
-            "screen_high_ns": 0.0
+            "layer": "B.Cu",
+            "uuid": "39f4f653-14a5-5090-822c-0cfdc458443c|2a6bf3de-ab8d-4531-ae1a-62da881e4b24",
+            "estimated_ns": 0.0001804597057339291,
+            "screen_low_ns": 0.00010365742419773228,
+            "screen_high_ns": 0.00020989028687475107
           }
         ]
       },
@@ -403935,14 +403840,6 @@
         "top_unused_barrel_mm": 1.3757000000000001,
         "bottom_unused_barrel_mm": 0
       },
-      "daa27ade-1501-5edb-b233-11b5d646c330": {
-        "contact_layers": [
-          "In3.Cu",
-          "B.Cu"
-        ],
-        "top_unused_barrel_mm": 1.3757000000000001,
-        "bottom_unused_barrel_mm": 0
-      },
       "dc6922ee-7295-41c1-a462-ed5403b7f683": {
         "contact_layers": [
           "F.Cu",
@@ -404668,13 +404565,13 @@
       }
     },
     "P32SRC_P104": {
-      "2b40edf6-6325-5028-ab95-253f81013f83": {
+      "1b4de94f-4f20-5092-8bbb-4802c4a411e6": {
         "contact_layers": [
-          "In3.Cu",
-          "B.Cu"
+          "In2.Cu",
+          "In3.Cu"
         ],
-        "top_unused_barrel_mm": 1.3757000000000001,
-        "bottom_unused_barrel_mm": 0
+        "top_unused_barrel_mm": 0.23970000000000002,
+        "bottom_unused_barrel_mm": 0.23970000000000025
       },
       "3d3926e9-7375-5d72-9b66-934f6080210e": {
         "contact_layers": [
@@ -404684,14 +404581,6 @@
         "top_unused_barrel_mm": 0.23970000000000002,
         "bottom_unused_barrel_mm": 0
       },
-      "3fddd962-fb6c-58d4-84fb-090ebf1dfafb": {
-        "contact_layers": [
-          "In2.Cu",
-          "In3.Cu"
-        ],
-        "top_unused_barrel_mm": 0.23970000000000002,
-        "bottom_unused_barrel_mm": 0.23970000000000025
-      },
       "408f6f4b-6963-50ba-a4ef-120e707774d4": {
         "contact_layers": [
           "F.Cu",
@@ -404700,7 +404589,7 @@
         "top_unused_barrel_mm": 0,
         "bottom_unused_barrel_mm": 0.23970000000000025
       },
-      "6dd5e08e-2df4-5e58-ab42-9ca89ea08fd8": {
+      "a16e05da-a4ce-5f2c-915e-c1ba0bf3ed79": {
         "contact_layers": [
           "In2.Cu",
           "In3.Cu"
@@ -404708,29 +404597,21 @@
         "top_unused_barrel_mm": 0.23970000000000002,
         "bottom_unused_barrel_mm": 0.23970000000000025
       },
-      "9bbe8e81-680b-57a6-8dfa-a613c2b3995b": {
+      "adfbecc4-33c4-56d4-bd90-0fc2e2360599": {
+        "contact_layers": [
+          "In3.Cu",
+          "B.Cu"
+        ],
+        "top_unused_barrel_mm": 1.3757000000000001,
+        "bottom_unused_barrel_mm": 0
+      },
+      "be100a42-cbc6-53e8-9fc9-c7bc61356f99": {
         "contact_layers": [
           "In2.Cu",
           "B.Cu"
         ],
         "top_unused_barrel_mm": 0.23970000000000002,
         "bottom_unused_barrel_mm": 0
-      },
-      "c9e99213-9f58-52ff-b810-4ab3398149c9": {
-        "contact_layers": [
-          "F.Cu",
-          "In2.Cu"
-        ],
-        "top_unused_barrel_mm": 0,
-        "bottom_unused_barrel_mm": 1.3757000000000004
-      },
-      "f6b407bd-d28f-50ff-80c8-9d7101edb78d": {
-        "contact_layers": [
-          "F.Cu",
-          "In2.Cu"
-        ],
-        "top_unused_barrel_mm": 0,
-        "bottom_unused_barrel_mm": 1.3757000000000004
       }
     },
     "P32SRC_P103": {

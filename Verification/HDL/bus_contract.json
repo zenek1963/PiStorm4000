@@ -30,8 +30,8 @@
         "gcc",
         "--version"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:28.635737+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:43.247466+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -43,8 +43,8 @@
         "gcc",
         "-dumpmachine"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:28.644072+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:43.254251+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -65,10 +65,10 @@
         "Design/tests/bus_contract/fixtures/v149_host/p4000_transport.c",
         "Design/tests/bus_contract/test_transport_fc_contract.c",
         "-o",
-        "WIP/bus_tests/v149_negative_control"
+        "build/bus211/v149_negative_control"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:28.646345+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:43.257186+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -77,10 +77,10 @@
     {
       "label": "v149_negative_control_execute",
       "argv": [
-        "WIP/bus_tests/v149_negative_control"
+        "build/bus211/v149_negative_control"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:29.240791+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:43.924380+00:00",
       "returncode": 1,
       "expected_returncode": 1,
       "expected_text": "FC_OBSERVATION|fc=7|atomic=0|slot=0|read=0|size=0|result=0|io_delta=20|commit_delta=1|pending=1",
@@ -101,10 +101,10 @@
         "Design/host/p4000_transport.c",
         "Design/tests/bus_contract/test_transport_fc_contract.c",
         "-o",
-        "WIP/bus_tests/current_stage"
+        "build/bus211/current_stage"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:29.242003+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:43.925715+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -113,10 +113,10 @@
     {
       "label": "current_stage_execute",
       "argv": [
-        "WIP/bus_tests/current_stage"
+        "build/bus211/current_stage"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:29.762882+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:44.517619+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": "FC_CONTRACT_PASS|scenarios=4|",
@@ -136,10 +136,10 @@
         "-c",
         "Design/host/p4000_transport.c",
         "-o",
-        "WIP/bus_tests/p4000_transport.o"
+        "build/bus211/p4000_transport.o"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:29.764637+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:44.520374+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -161,10 +161,10 @@
         "Design/host/p4000_emu_boundary.c",
         "Design/tests/bus_contract/test_emu_boundary.c",
         "-o",
-        "WIP/bus_tests/boundary"
+        "build/bus211/boundary"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:30.055642+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:44.828386+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -173,11 +173,11 @@
     {
       "label": "boundary_execute",
       "argv": [
-        "WIP/bus_tests/boundary",
-        "WIP/bus_tests/BOUNDARY_RESULTS.json"
+        "build/bus211/boundary",
+        "build/bus211/BOUNDARY_RESULTS.json"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:31.063945+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:45.807348+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": "PASS boundary scenarios=16",
@@ -198,10 +198,10 @@
         "Design/host/p4000_transport.c",
         "Design/tests/fpga_da_adapter/test_host_pg_snapshot.c",
         "-o",
-        "WIP/bus_tests/pg_snapshot"
+        "build/bus211/pg_snapshot"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:31.066476+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:45.809616+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -210,11 +210,11 @@
     {
       "label": "pg_snapshot_execute",
       "argv": [
-        "WIP/bus_tests/pg_snapshot",
+        "build/bus211/pg_snapshot",
         "Design/tests/bus_contract/fixtures/V149_host_pg_snapshots.csv"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:31.448240+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:46.285645+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": "HOST_PG_PASS|scenarios=5|",
@@ -223,18 +223,18 @@
     {
       "label": "engine_compile",
       "argv": [
-        "/tmp/p4000-sim/bin/iverilog",
+        "runtime/bin/iverilog",
         "-g2012",
         "-Wall",
         "-s",
         "tb_engine_fc_contract",
         "-o",
-        "WIP/bus_tests/engine.vvp",
+        "build/bus211/engine.vvp",
         "Design/tests/bus_contract/tb_engine_fc_contract.sv",
         "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:31.449705+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:46.287496+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": null,
@@ -243,20 +243,20 @@
     {
       "label": "engine_execute",
       "argv": [
-        "/tmp/p4000-sim/bin/vvp",
-        "WIP/bus_tests/engine.vvp"
+        "runtime/bin/vvp",
+        "build/bus211/engine.vvp"
       ],
-      "cwd": "WIP/bus_tests",
-      "started_utc": "2026-12-12T17:24:31.466877+00:00",
+      "cwd": "build/bus211",
+      "started_utc": "2026-12-12T18:25:46.308762+00:00",
       "returncode": 0,
       "expected_returncode": 0,
       "expected_text": "ENGINE_FC_PASS|scenarios=24|",
       "passed": true
     }
   ],
-  "started_utc": "2026-12-12T17:24:28.635723+00:00",
+  "started_utc": "2026-12-12T18:25:43.247452+00:00",
   "stage": "Design",
   "scope": "Native production C plus live-stage RTL engine simulation. Register backend is a test double. PG snapshot fixture is historical V149 HDL output, replayed now through current C. No GPIO timing, Emu68 build, fit, STA, hardware boot, JED or bitstream.",
   "input_hashes_unchanged": true,
-  "finished_utc": "2026-12-12T17:24:31.479646+00:00"
+  "finished_utc": "2026-12-12T18:25:46.326593+00:00"
 }

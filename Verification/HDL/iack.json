@@ -27,7 +27,7 @@
     "Design/rtl/fpga_pad_adapter/p4000_v149_power_guard.v": "dffc8e4e7e784171e5c14b27505b02d65a96e5e239b6375ff40e71dc93fb95ef",
     "Design/rtl/board_v198/p4000_v198_response_capture.v": "71cb027f9a6c077f9186ac459b9fef94914a8a5cc8ce3650bf4aa2c2b1c7b1a3",
     "Design/tests/fpga_da_adapter/derive_mapping.py": "f6ecf8f920659fe25262e14b8739603cf4492e4868ccd9c47f31dc9ffe2d21df",
-    "WIP/netlist.xml": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+    "build/netlist.xml": "d106d131bfdd52472eb82703f0f8c6396d4d3bdf58c4c3a70f697b4b068d6e31",
     "Design/tools/v198/validation/tb_iack_acceptance.sv": "89944291e20c42c2bc4b38d7c5683b38a194eeedcdf07ddbb4545458491e02dd",
     "Design/tools/v198/validation/tb_top_iack_acceptance.sv": "d5dd76560ec41b8f44abed697b4053521ade598d42fe63cb0d77ae98d42f5c7b"
   },
@@ -37,13 +37,13 @@
       "name": "engine",
       "phase": "compile",
       "argv": [
-        "/tmp/p4000-sim/bin/iverilog",
+        "runtime/bin/iverilog",
         "-g2012",
         "-Wall",
         "-s",
         "tb_iack_acceptance",
         "-o",
-        "WIP/logic/iack/engine.vvp",
+        "build/logic211/iack/engine.vvp",
         "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v",
         "Design/tools/v198/validation/tb_iack_acceptance.sv"
       ],
@@ -53,8 +53,8 @@
       "name": "engine",
       "phase": "simulate",
       "argv": [
-        "/tmp/p4000-sim/bin/vvp",
-        "WIP/logic/iack/engine.vvp"
+        "runtime/bin/vvp",
+        "build/logic211/iack/engine.vvp"
       ],
       "returncode": 0
     },
@@ -62,13 +62,13 @@
       "name": "top",
       "phase": "compile",
       "argv": [
-        "/tmp/p4000-sim/bin/iverilog",
+        "runtime/bin/iverilog",
         "-g2012",
         "-Wall",
         "-s",
         "tb_top_iack_acceptance",
         "-o",
-        "WIP/logic/iack/top.vvp",
+        "build/logic211/iack/top.vvp",
         "Design/rtl/board_v198/p4000_v198_fpga_top.v",
         "Design/rtl/board_v198/p4000_v198_clock_reset.v",
         "Design/rtl/board_v198/p4000_v198_reset_request.v",
@@ -82,7 +82,7 @@
         "Design/rtl/fpga_pad_adapter/p4000_v149_power_guard.v",
         "Design/rtl/board_v198/p4000_v198_response_capture.v",
         "Design/tools/v198/validation/tb_top_iack_acceptance.sv",
-        "WIP/logic/iack/board_from_netlist.sv"
+        "build/logic211/iack/board_from_netlist.sv"
       ],
       "returncode": 0
     },
@@ -90,8 +90,8 @@
       "name": "top",
       "phase": "simulate",
       "argv": [
-        "/tmp/p4000-sim/bin/vvp",
-        "WIP/logic/iack/top.vvp"
+        "runtime/bin/vvp",
+        "build/logic211/iack/top.vvp"
       ],
       "returncode": 0
     }

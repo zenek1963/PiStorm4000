@@ -21,13 +21,13 @@
     {
       "label": "compile",
       "argv": [
-        "/tmp/p4000-sim/bin/iverilog",
+        "runtime/bin/iverilog",
         "-g2012",
         "-Wall",
         "-s",
         "tb_board_reset_acceptance",
         "-o",
-        "WIP/logic/board_reset/test.vvp",
+        "build/logic211/board_reset/test.vvp",
         "Design/rtl/board_v198/p4000_v198_fpga_top.v",
         "Design/rtl/board_v198/p4000_v198_clock_reset.v",
         "Design/rtl/board_v198/p4000_v198_reset_request.v",
@@ -47,8 +47,8 @@
     {
       "label": "simulate",
       "argv": [
-        "/tmp/p4000-sim/bin/vvp",
-        "WIP/logic/board_reset/test.vvp"
+        "runtime/bin/vvp",
+        "build/logic211/board_reset/test.vvp"
       ],
       "returncode": 0
     }

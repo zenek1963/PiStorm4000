@@ -1,7 +1,7 @@
 {
   "pass": true,
-  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
-  "netlist_sha256": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+  "pcb_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
+  "netlist_sha256": "d106d131bfdd52472eb82703f0f8c6396d4d3bdf58c4c3a70f697b4b068d6e31",
   "IMG_sha256": "38bfbf8ae2bbe042db8c2b07abec45a2d9e06f37370afb57f4ea62fdcf8a59f3",
   "GPIO_checked": 26,
   "KEL_pin_paths": {
@@ -928,7 +928,7 @@
     "rtl/board_v198/p4000_v198_cpld.prj": "379108464464b0e08ff25248a7903cfa9168df1fb4cb06ec91bd7fd1208e92c0",
     "production/SD_BOOT_REVIEW/Emu68.img": "38bfbf8ae2bbe042db8c2b07abec45a2d9e06f37370afb57f4ea62fdcf8a59f3",
     "host/integration/experimental_build/BUILD_MANIFEST.json": "0e4f16a549ffb29167563428b9c5e48cadb4486430cb8fca142ef48217583483",
-    "evidence/v198/firmware/PIN_MANIFEST.json": "f7459c0c87f16168a0c11a47829a964acb6be44c905a972935dd75de642ff567",
+    "evidence/v198/firmware/PIN_MANIFEST.json": "cdcc010fe8923709cca39c1cf97b2629ac89b1596927bdd6530cf54c5847e6c1",
     "tests/fpga_da_adapter/derive_mapping.py": "f6ecf8f920659fe25262e14b8739603cf4492e4868ccd9c47f31dc9ffe2d21df",
     "tools/v203/gpio_kel/run.py": "db0c3ba40ccedc68a84cc057b980ee3603be0a267414a53c2dcc0bfbe12e59d4",
     "tools/v203/gpio_kel/host.c": "9456989e32ffb61f0b5a06a78645e3fd009b8429c11aa5538d88ac7494f60730",

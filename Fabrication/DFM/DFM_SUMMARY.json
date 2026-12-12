@@ -1,5 +1,5 @@
 {
-  "board_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "board_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
   "source": "KiCad/Pistorm4000.kicad_pcb",
   "outline_valid": true,
   "layers": [
@@ -23,7 +23,7 @@
     "via_to_foreign_copper_In4.Cu": 0.24969655230929014,
     "via_to_foreign_copper_B.Cu": 0.24969655230929014,
     "npth_to_copper_In1.Cu": 0.2504993897038783,
-    "npth_to_copper_In3.Cu": 0.25049938170878616,
+    "npth_to_copper_In3.Cu": 0.250499387761953,
     "npth_to_copper_In4.Cu": 0.2504993897038783,
     "npth_to_copper_In2.Cu": 0.2723162131115353,
     "npth_to_copper_B.Cu": 0.3204264931864709,
@@ -39,7 +39,7 @@
     "mask_to_foreign_trace_B": 0.10177670744329559
   },
   "stats": {
-    "vias": 2508,
+    "vias": 2573,
     "npth_holes": 10
   },
   "issues_total": 11,

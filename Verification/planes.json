@@ -1,12 +1,12 @@
 {
-  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "pcb_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
   "kicad": "10.0.8",
   "zones": {
     "GND_L2_CONTINUOUS": {
       "layer": "In1.Cu",
       "net": "P32SRC_GND",
       "filled_polygon_count": 1,
-      "filled_area_mm2": 18052.25029382169,
+      "filled_area_mm2": 18028.020015272057,
       "kel_pins": 45,
       "annulus_sample_hits_of_16": {
         "2": 16,
@@ -60,13 +60,13 @@
     "KEL_5V_PI_L4": {
       "layer": "In3.Cu",
       "net": "P32SRC_+5",
-      "filled_polygon_count": 18,
-      "filled_area_mm2": 11646.86739417104,
+      "filled_polygon_count": 19,
+      "filled_area_mm2": 11488.544976858071,
       "kel_pins": 0,
       "annulus_sample_hits_of_16": {},
       "gpio_positive_via_annulus_hits_of_16": {
-        "127.5,3.3": 16,
-        "129.91,3.3": 16
+        "177.38,6.895": 16,
+        "173.09,4.145": 16
       },
       "isolated_incoming_contacts_checked_on_barrel_annulus": [
         14,
@@ -99,7 +99,7 @@
       "layer": "In4.Cu",
       "net": "P32SRC_GND",
       "filled_polygon_count": 1,
-      "filled_area_mm2": 18052.25029382169,
+      "filled_area_mm2": 18028.020015272057,
       "kel_pins": 45,
       "annulus_sample_hits_of_16": {
         "2": 16,

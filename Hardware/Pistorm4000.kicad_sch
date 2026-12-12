@@ -4,9 +4,9 @@
 (uuid "c5aeff10-9cb8-56ff-80b7-697db6fa8829")
 (paper "User" 1700 1600)
 (title_block
-    (title "PiStorm4000 V210 - Amiga 4000 Desktop Rev.B")
+    (title "PiStorm4000 V211 - Amiga 4000 Desktop Rev.B")
     (date "2026-12-12")
-    (rev "V210 HOLD")
+    (rev "V211 HOLD")
     (company "RetroZen.pl")
     (comment 1 "A3660 mechanics; development only; no functional sign-off")
   )

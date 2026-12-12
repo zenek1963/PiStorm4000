@@ -1,6 +1,6 @@
 {
   "pcb": "Pistorm4000.kicad_pcb",
-  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "pcb_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
   "fpga_part": "T8Q144C4",
   "cpld_part": "XC95144XL-10TQG100C",
   "pin_table_sha256": "48f977dd2c34d8735b522cdb38b98d5b2ce9815b9009b1fd41810dfc8a6018e5",

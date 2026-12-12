@@ -1,0 +1,30 @@
+{
+  "board_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
+  "configuration": "Unmodified Raspberry Pi 3 Model A+, factory J8 pins pointing down into the top SMT socket on HPI1\u2013HPI4; USB-A left, viewed from the top of the carrier.",
+  "matches": 40,
+  "contacts": 40,
+  "standoffs_mm": [
+    [
+      122.5,
+      9.5
+    ],
+    [
+      122.5,
+      58.5
+    ],
+    [
+      180.5,
+      9.5
+    ],
+    [
+      180.5,
+      58.5
+    ]
+  ],
+  "land_pin_1_mm": [
+    175.63,
+    12.105
+  ],
+  "fully_mapped": true,
+  "physical_fit_measured": false
+}

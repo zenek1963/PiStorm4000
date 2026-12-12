@@ -1,4 +1,14 @@
-# JGPIO V210 · wstrzymanie montażu
+# JGPIO w PiStorm4000
+
+## V211 · położenie po poprawce
+
+Patrząc na wierzch karty ze złączem JGPIO przy górnej krawędzi, pin **1 jest na dole po prawej**. Pin 2 leży nad nim. Po lewej są piny 39 na dole i 40 na górze. Dotyczy to fabrycznej maliny 3A+ wpiętej pinami w dół na czterech dystansach HPI1–HPI4, z USB-A po lewej. Pin 1 jest na malinie wyjściem 3,3 V i w V211 ma pole NC. Zasilanie +5 V doprowadzają piny 2 i 4.
+
+![Numeracja styków w widoku z góry na kartę](JGPIO_V211_widok_z_gory.png)
+
+[40 styków V211 ze współrzędnymi pól lutowniczych](../../Verification/JGPIO/JGPIO_40.csv) · [Kontrola miedzi w Gerberze](../../Verification/JGPIO/Gerber.json)
+
+## V210 · wstrzymanie montażu
 
 **Nie podłączaj fabrycznego Raspberry Pi 3A+ do V210 i nie zasilaj takiego zestawu.** Błąd dotyczy bezpośredniego montażu fabrycznymi pinami w dół na czterech dystansach HPI1–HPI4. Gerbery i źródła z wydania V210 zawierają ten układ.
 

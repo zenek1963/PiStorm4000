@@ -31,7 +31,7 @@
     "Design/rtl/p4000_cpld_bridge_candidate.v": "6ba918b2b7b525dcd6d39c8e27da98b98bf17a973211a05fcd10cd4f5ed7f340",
     "Design/rtl/p4000_arbiter_sop_candidate.v": "d9836501ccfd2e5dde238b201ca4c31b6e5c0aeb12c2803c5a9b8fc03b8addee",
     "Design/tests/fpga_da_adapter/derive_mapping.py": "f6ecf8f920659fe25262e14b8739603cf4492e4868ccd9c47f31dc9ffe2d21df",
-    "WIP/netlist.xml": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+    "build/netlist.xml": "d106d131bfdd52472eb82703f0f8c6396d4d3bdf58c4c3a70f697b4b068d6e31",
     "Design/tools/v198/validation/tb_tas_acceptance.sv": "5e2b50b5d8b2a1c8d3502a0f175ec6fcbb4f22df5f33b2b6523c8ea85480fd7c",
     "Design/tools/v198/validation/tb_top_tas_acceptance.sv": "8647e7f61c04be22fddfafc0c23d5f942549062ec51ea6c0e135fef6d43a367d"
   },
@@ -41,13 +41,13 @@
       "name": "engine",
       "phase": "compile",
       "argv": [
-        "/tmp/p4000-sim/bin/iverilog",
+        "runtime/bin/iverilog",
         "-g2012",
         "-Wall",
         "-s",
         "tb_tas_acceptance",
         "-o",
-        "WIP/logic/tas/engine.vvp",
+        "build/logic211/tas/engine.vvp",
         "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v",
         "Design/tools/v198/validation/tb_tas_acceptance.sv"
       ],
@@ -57,8 +57,8 @@
       "name": "engine",
       "phase": "simulate",
       "argv": [
-        "/tmp/p4000-sim/bin/vvp",
-        "WIP/logic/tas/engine.vvp"
+        "runtime/bin/vvp",
+        "build/logic211/tas/engine.vvp"
       ],
       "returncode": 0
     },
@@ -66,13 +66,13 @@
       "name": "top",
       "phase": "compile",
       "argv": [
-        "/tmp/p4000-sim/bin/iverilog",
+        "runtime/bin/iverilog",
         "-g2012",
         "-Wall",
         "-s",
         "tb_top_tas_acceptance",
         "-o",
-        "WIP/logic/tas/top.vvp",
+        "build/logic211/tas/top.vvp",
         "Design/rtl/board_v198/p4000_v198_fpga_top.v",
         "Design/rtl/board_v198/p4000_v198_clock_reset.v",
         "Design/rtl/board_v198/p4000_v198_reset_request.v",
@@ -90,7 +90,7 @@
         "Design/rtl/p4000_cpld_bridge_candidate.v",
         "Design/rtl/p4000_arbiter_sop_candidate.v",
         "Design/tools/v198/validation/tb_top_tas_acceptance.sv",
-        "WIP/logic/tas/board_from_netlist.sv"
+        "build/logic211/tas/board_from_netlist.sv"
       ],
       "returncode": 0
     },
@@ -98,8 +98,8 @@
       "name": "top",
       "phase": "simulate",
       "argv": [
-        "/tmp/p4000-sim/bin/vvp",
-        "WIP/logic/tas/top.vvp"
+        "runtime/bin/vvp",
+        "build/logic211/tas/top.vvp"
       ],
       "returncode": 0
     }

@@ -1,5 +1,5 @@
 Pistorm4000 — rzeczywiste drogi źródło–odbiornik
-PCB SHA256: b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f
+PCB SHA256: dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637
 
 Połączone odcinki A/D: 128/128. Pary padów porównane z niezależnym grafem natywnych kontaktów: 347; różnice: 0.
 

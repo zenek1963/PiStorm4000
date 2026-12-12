@@ -1,6 +1,6 @@
 {
-  "source_pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
-  "netlist_sha256": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+  "source_pcb_sha256": "dfca7842219a2431d3f76076677feba39528cccf43f88523a05a3ac2910f1637",
+  "netlist_sha256": "d106d131bfdd52472eb82703f0f8c6396d4d3bdf58c4c3a70f697b4b068d6e31",
   "kicad": "10.0.8",
   "net_count": 423,
   "pad_count": 1334,

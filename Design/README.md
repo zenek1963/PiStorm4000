@@ -1,6 +1,6 @@
 # Logika PiStorm4000 i Emu68
 
-Wersja PCB V210 korzysta z implementacji dla Trion T8Q144C4 (U1) i XC95144XL-10TQG100C (U20). Numery V198–V209 w nazwach modułów wskazują pochodzenie interfejsów i testów. Aktualne przypisania 116 pinów pochodzą z płytki V210. [Tabela pinów](evidence/v198/firmware/PIN_MANIFEST.csv) · [Źródła RTL](rtl/board_v198) · [Wyniki testów](../Verification/HDL)
+Wersja PCB V211 korzysta z implementacji dla Trion T8Q144C4 (U1) i XC95144XL-10TQG100C (U20). Numery V198–V209 w nazwach modułów wskazują pochodzenie interfejsów i testów. Aktualne przypisania 116 pinów pochodzą z płytki V211. [Tabela pinów](evidence/v198/firmware/PIN_MANIFEST.csv) · [Źródła RTL](rtl/board_v198) · [Wyniki testów](../Verification/HDL)
 
 ## Odtworzenie źródeł
 

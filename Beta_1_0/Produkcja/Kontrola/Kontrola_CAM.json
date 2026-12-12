@@ -1,0 +1,60 @@
+{
+  "board_sha256": "1ca2fc3c89e1b3557404ee3fce52e3318a20b1ab051ed32634775bc9be04a196",
+  "kicad": "10.0.8",
+  "board_revision": "BETA 1.0 / PROTOTYPE",
+  "gerber_file_functions": {
+    "Copper,L2,Inr": "Pistorm4000-In1_Cu.gbr",
+    "Legend,Bot": "Pistorm4000-B_Silkscreen.gbr",
+    "Soldermask,Top": "Pistorm4000-F_Mask.gbr",
+    "Legend,Top": "Pistorm4000-F_Silkscreen.gbr",
+    "Copper,L3,Inr": "Pistorm4000-In2_Cu.gbr",
+    "Copper,L6,Bot": "Pistorm4000-B_Cu.gbr",
+    "Copper,L1,Top": "Pistorm4000-F_Cu.gbr",
+    "Copper,L4,Inr": "Pistorm4000-In3_Cu.gbr",
+    "Profile,NP": "Pistorm4000-Edge_Cuts.gbr",
+    "Copper,L5,Inr": "Pistorm4000-In4_Cu.gbr",
+    "Soldermask,Bot": "Pistorm4000-B_Mask.gbr"
+  },
+  "outline_single_closed_loop_mm": [
+    206.8909,
+    97.9934
+  ],
+  "nominal_thickness_mm": 1.6,
+  "finish": "ENIG",
+  "checked_drill_hits": 2288,
+  "drill_PTH_hits": 2278,
+  "drill_NPTH_hits": 10,
+  "checked_feature_counts": {
+    "NPTH_pads": 10,
+    "PTH_pads": 220,
+    "J400_contacts": 200,
+    "through_vias": 2058
+  },
+  "max_excellon_position_rounding_mm": 0.0005,
+  "minimum_routed_trace_width_mm": 0.142,
+  "minimum_via_drill_mm": 0.2,
+  "minimum_via_annular_ring_mm": 0.125,
+  "copper_gpio_pads_checked": 40,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "dfm_profile_findings": 0,
+  "via_drill_intersections_with_pad_mask": 0,
+  "assembly": {
+    "smt": 220,
+    "by_side": {
+      "top": 174,
+      "bottom": 46
+    },
+    "tht": [
+      "EXT",
+      "J400",
+      "JTAG1"
+    ],
+    "do_not_populate": [
+      "R345"
+    ],
+    "smt_bom_references_equal_cpl": true,
+    "beta_schematic_and_pcb_bom_checked": 224
+  }
+}

@@ -1,0 +1,4 @@
+(fp_lib_table
+ (lib (name "Pistorm4000")(type "KiCad")(uri "${KIPRJMOD}/Pistorm4000.pretty")(options "")(descr "Pistorm4000 PRELIMINARY HOLD"))
+ (lib (name "MountingHole")(type "KiCad")(uri "${KIPRJMOD}/MountingHole.pretty")(options "")(descr "Pistorm4000 local 2.75/4.00 mm NPTH V119 HOLD"))
+)

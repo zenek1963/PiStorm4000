@@ -1,5 +1,17 @@
 # PiStorm4000 · Amiga 4000 Desktop Rev.B
 
+Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Wybierz wersję płytki, żeby otworzyć jej projekt i pliki wykonawcze.
+
+| Wersja | Projekt KiCad | Pliki do pobrania |
+| --- | --- | --- |
+| **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
+| **[Beta 1.0](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [Pliki produkcyjne Bety](Beta_1_0/Produkcja) · [ZIP Bety do przeglądu CAM w JLCPCB](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_JLCPCB.zip) |
+
+Obie wersje mają status prototypu. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+
+<details>
+<summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>
+
 **V211.1 · prototyp w opracowaniu · płytka V211.** Jednopłytowa karta procesorowa RetroZen do Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Płytka ma sześć warstw, obrys A3660 i złącze procesorowe KEL 200 od spodu. Zasilanie +5 V pobiera ze złącza KEL. Projekt obejmuje logikę Efinix Trion T8 oraz Xilinx XC95144XL.
 
 [Pełny pakiet MASTER V211.1](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki KiCad](Hardware) · [Schemat PDF](Docs/Pistorm4000_V211_schemat.pdf) · [Nadruki obu stron 1:1](Docs/Pistorm4000_V211_Nadruk_1do1.pdf)
@@ -47,3 +59,5 @@ Przeniesienie styków JGPIO wydłużyło część tras. W porównaniu 334 różn
 Podziękowania dla Claude’a Schwarza za PiStorm, dla Michała Schulza za Emu68 i dla Wiretap – Retro za inspirację.
 
 [RetroZen](https://www.retrozen.pl) · [PiStorm](https://github.com/captain-amygdala/pistorm) · [Emu68](https://github.com/michalsc/Emu68)
+
+</details>

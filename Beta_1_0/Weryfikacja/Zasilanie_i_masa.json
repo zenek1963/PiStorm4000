@@ -1,0 +1,39 @@
+{
+  "rails_connected_pads": {
+    "GND": [
+      240,
+      240
+    ],
+    "+5 V": [
+      104,
+      104
+    ],
+    "3,3 V": [
+      85,
+      85
+    ],
+    "1,2 V": [
+      35,
+      35
+    ]
+  },
+  "signal_via_distance_to_nearest_ground_PTH_or_via_mm": {
+    "median": 2.116,
+    "maximum": 6.478,
+    "over_5mm": 15
+  },
+  "layer4_segments": 946,
+  "layer4_length_mm": 1631.875,
+  "ground_primary_polygon_count": 1,
+  "ground_secondary_polygon_count": 21,
+  "signals_on_primary_ground_layer": {
+    "P32SRC_GPIO3": {
+      "length_mm": 19.5322,
+      "distance_to_nearest_ground_contact_max_mm": 3.665
+    },
+    "P32SRC_GPIO14": {
+      "length_mm": 19.1912,
+      "distance_to_nearest_ground_contact_max_mm": 4.484
+    }
+  }
+}

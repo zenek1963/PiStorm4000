@@ -4,6 +4,8 @@
 
 [Pełny pakiet MASTER V211.1](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki KiCad](Hardware) · [Schemat PDF](Docs/Pistorm4000_V211_schemat.pdf) · [Nadruki obu stron 1:1](Docs/Pistorm4000_V211_Nadruk_1do1.pdf)
 
+**Dla testerów z Xilinx ISE 14.7** · [Jak wygenerować i sprawdzić plik JED dla U20 w wersji V211.1](Docs/JED_U20_V211_1.md)
+
 ## Magistrala Amigi i podgląd montażu
 
 V211.1 koryguje przypisania sygnałów FPGA do fizycznych styków CN651. Symulacja przeszła 96 z 96 prób pojedynczego bitu. Do uruchomienia sprzętu potrzebne są jeszcze końcowe wsady obu układów. Na aktualnej PCB 17 tras od KEL przekracza 101,6 mm. [Pomiary i fizyczne nazwy sygnałów](Verification/KEL/README.md)

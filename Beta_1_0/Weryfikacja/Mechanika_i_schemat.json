@@ -9,13 +9,18 @@
   "fixed_parts_geometry": {
     "J400": true,
     "JGPIO": true,
+    "HA3": true,
     "HPI3": true,
     "HPI4": true,
+    "HA2": true,
+    "HA1": true,
     "HPI2": true,
+    "HA4": true,
     "HPI1": true
   },
   "outline_identical": true,
   "moved": [
+    "C23",
     "C401",
     "C402",
     "C403",
@@ -26,6 +31,7 @@
     "C408",
     "C409",
     "C410",
+    "R370",
     "U10",
     "U11",
     "U2",

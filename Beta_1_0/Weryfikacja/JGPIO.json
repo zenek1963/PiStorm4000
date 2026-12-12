@@ -1,5 +1,5 @@
 {
-  "board_sha256": "31586dba777a2c31af05ee882559623ca0ade5e1621f681a3bdcccad83143e3b",
+  "board_sha256": "1ca2fc3c89e1b3557404ee3fce52e3318a20b1ab051ed32634775bc9be04a196",
   "configuration": "Unmodified Raspberry Pi 3 Model A+, factory J8 pins pointing down into the top SMT socket on HPI1\u2013HPI4; USB-A left, viewed from the top of the carrier.",
   "matches": 40,
   "contacts": 40,

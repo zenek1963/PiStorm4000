@@ -1,63 +1,65 @@
 {
-  "file_sha256": "31586dba777a2c31af05ee882559623ca0ade5e1621f681a3bdcccad83143e3b",
+  "file_sha256": "1ca2fc3c89e1b3557404ee3fce52e3318a20b1ab051ed32634775bc9be04a196",
   "footprints": 232,
-  "segments": 9284,
-  "vias": 1883,
+  "segments": 10696,
+  "vias": 2058,
   "segments_per_layer": {
-    "F.Cu": 2543,
-    "B.Cu": 2120,
-    "In2.Cu": 2050,
-    "In3.Cu": 1788,
-    "In4.Cu": 783
+    "F.Cu": 2820,
+    "B.Cu": 2434,
+    "In2.Cu": 2411,
+    "In3.Cu": 2070,
+    "In4.Cu": 946,
+    "In1.Cu": 15
   },
   "length_mm_per_layer": {
-    "F.Cu": 6643.153,
-    "B.Cu": 5227.181,
-    "In2.Cu": 5510.961,
-    "In3.Cu": 4560.12,
-    "In4.Cu": 1535.559
+    "F.Cu": 6814.613,
+    "B.Cu": 5426.966,
+    "In2.Cu": 5760.76,
+    "In3.Cu": 4669.55,
+    "In4.Cu": 1631.875,
+    "In1.Cu": 38.723
   },
   "directions": {
-    "diagonal_45": 4282,
-    "axis": 5002
+    "diagonal_45": 5005,
+    "axis": 5691
   },
   "junction_turns": {
-    "45": 6530,
-    "90": 126,
-    "180": 19,
-    "135": 137,
-    "0": 1
+    "45": 8027,
+    "0": 3,
+    "90": 28,
+    "180": 21,
+    "135": 41
   },
   "zones": [
     {
       "layer": "B.Cu",
       "net": "P32SRC_VCC_1.2",
       "polygons": 2,
-      "area_mm2": 516.31
+      "area_mm2": 479.66
     },
     {
       "layer": "In1.Cu",
       "net": "P32SRC_GND",
       "polygons": 1,
-      "area_mm2": 18012.51
+      "area_mm2": 17999.19
     },
     {
       "layer": "In2.Cu",
       "net": "P32SRC_VCC",
       "polygons": 1,
-      "area_mm2": 13407.28
+      "area_mm2": 12161.75
     },
     {
       "layer": "In3.Cu",
       "net": "P32SRC_+5",
       "polygons": 1,
-      "area_mm2": 14206.99
+      "area_mm2": 14108.3
     },
     {
       "layer": "In4.Cu",
       "net": "P32SRC_GND",
       "polygons": 21,
-      "area_mm2": 17035.18
+      "area_mm2": 16992.68
     }
   ]
 }

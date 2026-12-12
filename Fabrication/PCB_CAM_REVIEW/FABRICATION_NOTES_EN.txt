@@ -1,0 +1,44 @@
+PISTORM4000 V210 HOLD — FABRICATION NOTES / RFQ
+Source PCB SHA256: b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f
+Geometry audit: PASS_GEOMETRY_11_VIPPO_PROCESS_REQUIREMENTS. Job-specific CAM acceptance remains required.
+
+Target Amiga 4000 Desktop Rev.B only. Preserve supplied A3660 outline (206.8909 × 97.9934 mm
+centerline extents), KEL 200 position/orientation/hole pattern and RPi 3A+ placement.
+All 200 KEL copper centers match the user's original A3660 Gerbers. Do not regularize
+the inherited stagger. Original near-duplicate outline closure 0.0397 mm was already
+closed in the approved inherited PCB; extents are preserved. +5 V input only via KEL.
+
+SIX LAYERS: F.Cu / In1.Cu / In2.Cu / In3.Cu / In4.Cu / B.Cu.
+Roles: signal / GND / signal+power / signal+power / GND / signal.
+JLC06161H-3313E, nominal 1.6 mm FR-4; REQUIRED finished thickness 1.50–1.76 mm.
+Outer copper 0.035 mm; four inner copper layers 0.0152 mm each.
+Dielectrics from top: 3313 0.0994 mm(Er4.1); core 0.1000 mm(Er4.6);
+7628 0.2104 mm(Er4.4) + barecore 0.7000 mm(Er4.6) + 7628 0.2104 mm(Er4.4);
+core 0.1000 mm(Er4.6); 3313 0.0994 mm(Er4.1). Named stackup entries sum 1.6504 mm;
+obtain manufacturer confirmation of nominal/finished conventions. No automatic
+change to stackup or unsupported controlled-impedance tolerance is authorized.
+Selected stackup only: no controlled-impedance order or certification is declared.
+ENIG finish. Green solder mask BOTH sides; white silk BOTH sides. Paste/stencil
+files are separate assembly data and are not part of the fabrication-only ZIP.
+
+All 200 J400 contact PTHs: FINISHED DIAMETER>=0.80 mm. CAD nominal 0.80 mm alone does
+not guarantee this with standard negative tolerance. Quote custom CAM acceptance.
+EXT/JTAG1: finished PTH nominal 1.10 mm; design adaptation for JLC +0.13/-0.08 mm.
+Nominal pad rings: EXT 0.35 mm; JTAG1 0.30 mm. Do not modify KEL or mechanical holes.
+
+ELEVEN VIA-IN-PAD LOCATIONS REQUIRE EPOXY FILLING, COPPER CAPPING AND PLANARIZATION.
+Mask tenting/plugging alone is insufficient. Six thermal vias U12/U13, two U29,
+three signal vias U2. See dual-coordinate CSV/JSON with exact UUIDs and coordinates.
+Origin (0,0) is shared: native X right/Y down; Gerber/drill X right/Y up.
+GerberX=NativeX; GerberY=-NativeY. No panel or auxiliary-origin offset applied.
+
+Measured geometry in this source: minimum trace 0.1270 mm;
+minimum via drill 0.2000 mm; minimum via pad 0.4500 mm;
+minimum nominal via annular ring 0.1250 mm.
+Use the SHA-matched final DFM report for actual hole/copper/edge/mask clearances.
+Provide electrical continuity/isolation testing against the supplied netlist.
+Do not fabricate a different revision, mirror copper, or substitute ordinary tented
+vias. This package is an RFQ/manufacturing-data handoff, not an order authorization.
+Primary stackup/capability sources: https://jlcpcb.com/impedance
+https://jlcpcb.com/capabilities/pcb-capabilities/
+KEL drawing: https://www.kel.jp/files/user/product_design/assets/pdf/380_ext_19_en_0.pdf

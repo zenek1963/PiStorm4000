@@ -1,0 +1,871 @@
+{
+  "source_url": "https://www.efinixinc.com/support/docsdl.php?pn=T8-PINOUT&s=ef",
+  "source_description": "Efinix T8 Pinout v3.4, T8Q144 worksheet",
+  "source_sha256": "48f977dd2c34d8735b522cdb38b98d5b2ce9815b9009b1fd41810dfc8a6018e5",
+  "rows": {
+    "34": {
+      "bank": "BANK1A",
+      "resource": "CDONE",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "35": {
+      "bank": "BANK1A",
+      "resource": "CRESET_N",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "31": {
+      "bank": "BANK1A",
+      "resource": "GPIOL_00_SS_N",
+      "configuration_function": "SS_N",
+      "clock_region": "L0"
+    },
+    "30": {
+      "bank": "BANK1A",
+      "resource": "GPIOL_01_CCK",
+      "configuration_function": "CCK",
+      "clock_region": "L0"
+    },
+    "32": {
+      "bank": "BANK1A",
+      "resource": "GPIOL_04_CSI",
+      "configuration_function": "CSI",
+      "clock_region": "L0"
+    },
+    "33": {
+      "bank": "BANK1A",
+      "resource": "GPIOL_05_CSO",
+      "configuration_function": "CSO",
+      "clock_region": "L0"
+    },
+    "29": {
+      "bank": "BANK1A",
+      "resource": "GPIOL_08_CDI0",
+      "configuration_function": "CDI0",
+      "clock_region": "L0"
+    },
+    "28": {
+      "bank": "BANK1A",
+      "resource": "GPIOL_09_CDI1",
+      "configuration_function": "CDI1",
+      "clock_region": "L0"
+    },
+    "26": {
+      "bank": "BANK1A",
+      "resource": "TCK",
+      "configuration_function": "TCK",
+      "clock_region": ""
+    },
+    "27": {
+      "bank": "BANK1A",
+      "resource": "TDI",
+      "configuration_function": "TDI",
+      "clock_region": ""
+    },
+    "24": {
+      "bank": "BANK1A",
+      "resource": "TDO",
+      "configuration_function": "TDO",
+      "clock_region": ""
+    },
+    "25": {
+      "bank": "BANK1A",
+      "resource": "TMS",
+      "configuration_function": "TMS",
+      "clock_region": ""
+    },
+    "20": {
+      "bank": "BANK1B",
+      "resource": "GPIOL_12_CDI2",
+      "configuration_function": "CDI2",
+      "clock_region": "L0"
+    },
+    "19": {
+      "bank": "BANK1B",
+      "resource": "GPIOL_13_CDI3",
+      "configuration_function": "CDI3",
+      "clock_region": "L0"
+    },
+    "18": {
+      "bank": "BANK1B",
+      "resource": "GPIOL_20_CTRL0_CDI4",
+      "configuration_function": "CDI4",
+      "clock_region": "L1"
+    },
+    "17": {
+      "bank": "BANK1B",
+      "resource": "GPIOL_21_CTRL1_CDI5",
+      "configuration_function": "CDI5",
+      "clock_region": "L1"
+    },
+    "16": {
+      "bank": "BANK1B",
+      "resource": "GPIOL_22_CTRL2",
+      "configuration_function": "",
+      "clock_region": "L1"
+    },
+    "15": {
+      "bank": "BANK1B",
+      "resource": "GPIOL_24_CLK0",
+      "configuration_function": "",
+      "clock_region": "L1"
+    },
+    "14": {
+      "bank": "BANK1B",
+      "resource": "GPIOL_25_CLK1",
+      "configuration_function": "",
+      "clock_region": "L1"
+    },
+    "11": {
+      "bank": "BANK1C",
+      "resource": "GPIOL_31_CLK7_CDI6",
+      "configuration_function": "CDI6",
+      "clock_region": "L1"
+    },
+    "10": {
+      "bank": "BANK1C",
+      "resource": "GPIOL_32_CTRL4_CDI7",
+      "configuration_function": "CDI7",
+      "clock_region": "L1"
+    },
+    "8": {
+      "bank": "BANK1C",
+      "resource": "GPIOL_40_CDI8",
+      "configuration_function": "CDI8",
+      "clock_region": "L2"
+    },
+    "7": {
+      "bank": "BANK1C",
+      "resource": "GPIOL_41_CDI9",
+      "configuration_function": "CDI9",
+      "clock_region": "L2"
+    },
+    "6": {
+      "bank": "BANK1D",
+      "resource": "GPIOL_46",
+      "configuration_function": "",
+      "clock_region": "L2"
+    },
+    "3": {
+      "bank": "BANK1D",
+      "resource": "GPIOL_53_CDI10",
+      "configuration_function": "CDI10",
+      "clock_region": "L2"
+    },
+    "4": {
+      "bank": "BANK1D",
+      "resource": "GPIOL_54_CDI11",
+      "configuration_function": "CDI11",
+      "clock_region": "L2"
+    },
+    "144": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_64",
+      "configuration_function": "",
+      "clock_region": "L2"
+    },
+    "141": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_65",
+      "configuration_function": "",
+      "clock_region": "L2"
+    },
+    "142": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_66_CDI12",
+      "configuration_function": "CDI12",
+      "clock_region": "L2"
+    },
+    "140": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_67_CDI13",
+      "configuration_function": "CDI13",
+      "clock_region": "L2"
+    },
+    "139": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_68",
+      "configuration_function": "",
+      "clock_region": "L2"
+    },
+    "138": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_69_CBSEL1",
+      "configuration_function": "CBSEL1",
+      "clock_region": "L2"
+    },
+    "137": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_70_CBSEL0",
+      "configuration_function": "CBSEL0",
+      "clock_region": "T"
+    },
+    "136": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_71_NSTATUS",
+      "configuration_function": "NSTATUS",
+      "clock_region": "T"
+    },
+    "135": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_72_EXTFB0_CDI14",
+      "configuration_function": "CDI14",
+      "clock_region": "T"
+    },
+    "134": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_73_EXTFB1_CDI15",
+      "configuration_function": "CDI15",
+      "clock_region": "T"
+    },
+    "132": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_74_PLLIN0",
+      "configuration_function": "",
+      "clock_region": "T"
+    },
+    "131": {
+      "bank": "BANK1E",
+      "resource": "GPIOL_75_PLLIN1",
+      "configuration_function": "",
+      "clock_region": "T"
+    },
+    "124": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_76_PLLIN0",
+      "configuration_function": "",
+      "clock_region": "T"
+    },
+    "123": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_77_PLLIN1",
+      "configuration_function": "",
+      "clock_region": "T"
+    },
+    "119": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_78_EXTFB0_CDI31",
+      "configuration_function": "CDI31",
+      "clock_region": "T"
+    },
+    "118": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_79_EXTFB1_CDI30",
+      "configuration_function": "CDI30",
+      "clock_region": "T"
+    },
+    "117": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_80",
+      "configuration_function": "",
+      "clock_region": "T"
+    },
+    "116": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_81_MREFCLK",
+      "configuration_function": "",
+      "clock_region": "T"
+    },
+    "115": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_82",
+      "configuration_function": "",
+      "clock_region": "R2"
+    },
+    "114": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_83",
+      "configuration_function": "",
+      "clock_region": "R2"
+    },
+    "113": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_84",
+      "configuration_function": "",
+      "clock_region": "R2"
+    },
+    "111": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_85",
+      "configuration_function": "",
+      "clock_region": "R2"
+    },
+    "112": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_86",
+      "configuration_function": "",
+      "clock_region": "R2"
+    },
+    "110": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_87_CDI29",
+      "configuration_function": "CDI29",
+      "clock_region": "R2"
+    },
+    "109": {
+      "bank": "BANK3A",
+      "resource": "GPIOR_88_CDI28",
+      "configuration_function": "CDI28",
+      "clock_region": "R2"
+    },
+    "103": {
+      "bank": "BANK3B",
+      "resource": "GPIOR_104_CDI25",
+      "configuration_function": "CDI25",
+      "clock_region": "R2"
+    },
+    "102": {
+      "bank": "BANK3B",
+      "resource": "GPIOR_105_CDI24",
+      "configuration_function": "CDI24",
+      "clock_region": "R2"
+    },
+    "106": {
+      "bank": "BANK3B",
+      "resource": "GPIOR_94_CDI27",
+      "configuration_function": "CDI27",
+      "clock_region": "R2"
+    },
+    "105": {
+      "bank": "BANK3B",
+      "resource": "GPIOR_95_CDI26",
+      "configuration_function": "CDI26",
+      "clock_region": "R2"
+    },
+    "101": {
+      "bank": "BANK3C",
+      "resource": "GPIOR_112_CDI23",
+      "configuration_function": "CDI23",
+      "clock_region": "R1"
+    },
+    "100": {
+      "bank": "BANK3C",
+      "resource": "GPIOR_113_CDI22",
+      "configuration_function": "CDI22",
+      "clock_region": "R1"
+    },
+    "99": {
+      "bank": "BANK3C",
+      "resource": "GPIOR_116_CTRL15",
+      "configuration_function": "",
+      "clock_region": "R1"
+    },
+    "98": {
+      "bank": "BANK3C",
+      "resource": "GPIOR_117_CTRL14",
+      "configuration_function": "",
+      "clock_region": "R1"
+    },
+    "97": {
+      "bank": "BANK3C",
+      "resource": "GPIOR_122_CLK13_CDI21",
+      "configuration_function": "CDI21",
+      "clock_region": "R1"
+    },
+    "93": {
+      "bank": "BANK3C",
+      "resource": "GPIOR_123_CLK12_CDI20",
+      "configuration_function": "CDI20",
+      "clock_region": "R1"
+    },
+    "92": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_125_CLK10",
+      "configuration_function": "",
+      "clock_region": "R1"
+    },
+    "90": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_128_CTRL11",
+      "configuration_function": "",
+      "clock_region": "R1"
+    },
+    "89": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_129_CTRL10",
+      "configuration_function": "",
+      "clock_region": "R1"
+    },
+    "87": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_132_CDI19",
+      "configuration_function": "CDI19",
+      "clock_region": "R1"
+    },
+    "86": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_133_CDI18",
+      "configuration_function": "CDI18",
+      "clock_region": "R0"
+    },
+    "84": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_135_CDI17",
+      "configuration_function": "CDI17",
+      "clock_region": "R0"
+    },
+    "83": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_136_CDI16",
+      "configuration_function": "CDI16",
+      "clock_region": "R0"
+    },
+    "82": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_138",
+      "configuration_function": "",
+      "clock_region": "R0"
+    },
+    "81": {
+      "bank": "BANK3D",
+      "resource": "GPIOR_139",
+      "configuration_function": "",
+      "clock_region": "R0"
+    },
+    "80": {
+      "bank": "BANK3E",
+      "resource": "GPIOR_149_CBUS2",
+      "configuration_function": "CBUS2",
+      "clock_region": "R0"
+    },
+    "79": {
+      "bank": "BANK3E",
+      "resource": "GPIOR_150_CBUS1",
+      "configuration_function": "CBUS1",
+      "clock_region": "R0"
+    },
+    "78": {
+      "bank": "BANK3E",
+      "resource": "GPIOR_151_CBUS0",
+      "configuration_function": "CBUS0",
+      "clock_region": "R0"
+    },
+    "77": {
+      "bank": "BANK3E",
+      "resource": "GPIOR_154",
+      "configuration_function": "",
+      "clock_region": "R0"
+    },
+    "76": {
+      "bank": "BANK3E",
+      "resource": "GPIOR_155",
+      "configuration_function": "",
+      "clock_region": "R0"
+    },
+    "75": {
+      "bank": "BANK3E",
+      "resource": "GPIOR_157_PLLIN",
+      "configuration_function": "",
+      "clock_region": "R0"
+    },
+    "74": {
+      "bank": "BANK3E",
+      "resource": "GPIOR_158_TEST_N",
+      "configuration_function": "TEST_N",
+      "clock_region": "R0"
+    },
+    "72": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_CLKN0",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "71": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_CLKP0",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "56": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXN00",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "59": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXN02",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "60": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXN03",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "65": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXN07",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "68": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXN10",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "69": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXN12_EXTFB0",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "55": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXP00",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "58": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXP02",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "61": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXP03",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "66": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXP07",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "67": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXP10",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "70": {
+      "bank": "BANK4A",
+      "resource": "GPIOB_RXP12_EXTFB0",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "39": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXN00",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "41": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXN02",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "43": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXN04",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "46": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXN06",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "48": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXN09",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "54": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXN11",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "38": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXP00",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "40": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXP02",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "42": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXP04",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "45": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXP06",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "47": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXP09",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "53": {
+      "bank": "BANK4B",
+      "resource": "GPIOB_TXP11",
+      "configuration_function": "",
+      "clock_region": "B"
+    },
+    "36": {
+      "bank": "BANK4B",
+      "resource": "REF_RES",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "13": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "22": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "49": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "57": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "85": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "96": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "125": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "128": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "130": {
+      "bank": "-",
+      "resource": "VCC",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "73": {
+      "bank": "-",
+      "resource": "VCCA_BR",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "2": {
+      "bank": "-",
+      "resource": "VCCA_TL",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "107": {
+      "bank": "-",
+      "resource": "VCCA_TR",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "23": {
+      "bank": "-",
+      "resource": "VCCIO1A",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "21": {
+      "bank": "-",
+      "resource": "VCCIO1B",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "12": {
+      "bank": "-",
+      "resource": "VCCIO1C_1D",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "143": {
+      "bank": "-",
+      "resource": "VCCIO1E",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "122": {
+      "bank": "-",
+      "resource": "VCCIO3A",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "95": {
+      "bank": "-",
+      "resource": "VCCIO3B_3C",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "91": {
+      "bank": "-",
+      "resource": "VCCIO3D",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "88": {
+      "bank": "-",
+      "resource": "VCCIO3E",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "62": {
+      "bank": "-",
+      "resource": "VCCIO4A",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "63": {
+      "bank": "-",
+      "resource": "VCCIO4A",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "51": {
+      "bank": "-",
+      "resource": "VCCIO4B",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "52": {
+      "bank": "-",
+      "resource": "VCCIO4B",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "1": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "5": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "9": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "37": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "44": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "50": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "64": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "94": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "104": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "108": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "120": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "121": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "126": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "127": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "129": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    },
+    "133": {
+      "bank": "-",
+      "resource": "GND",
+      "configuration_function": "",
+      "clock_region": ""
+    }
+  }
+}

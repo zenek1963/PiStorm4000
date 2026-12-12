@@ -1,0 +1,12 @@
+check,priority,clearance_mm,required_mm,deficit_mm,a_uuid,a_ref,a_netname,a_x,a_y,b_uuid,b_ref,b_netname,b_x,b_y,b_layer
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,0dbfa0ca-472b-4604-b85e-e8c0574939d7,,P32SRC_GND,80.0,70.0,435077e6-c136-4750-a2e1-8fe7df69b888,U12.11,P32SRC_GND,80.0,70.0,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,144e58db-600c-468a-96f9-899f3b691f4f,,P32SRC_GND,96.0,70.6,c3391616-5c17-4730-8ddb-5b7f9172858e,U13.11,P32SRC_GND,96.0,70.0,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,2e090f54-55b7-5385-bbe4-3144378bb6bb,,P32SRC_GND,90.9,63.8,26b31f36-f8e4-54fc-8df7-5791e90bc385,U29.9,P32SRC_GND,91.0,63.5,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,4255f919-3c3b-43ec-bdea-cdc48890c419,,P32SRC_GND,80.0,69.4,435077e6-c136-4750-a2e1-8fe7df69b888,U12.11,P32SRC_GND,80.0,70.0,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,7e271e0d-16ce-465c-9649-1b2cf9974ba8,,P32SRC_GND,80.0,70.6,435077e6-c136-4750-a2e1-8fe7df69b888,U12.11,P32SRC_GND,80.0,70.0,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,8a7c3d45-ecd1-59b1-ac52-7170bb02ad66,,P32SRC_GND,90.9,63.15,26b31f36-f8e4-54fc-8df7-5791e90bc385,U29.9,P32SRC_GND,91.0,63.5,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,b3c7cbe9-ab42-4a3d-a992-45d97f10a59e,,P32SRC_GND,96.0,69.4,c3391616-5c17-4730-8ddb-5b7f9172858e,U13.11,P32SRC_GND,96.0,70.0,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,ebd3e2f7-b523-49c8-b228-164e73302787,,P32SRC_GND,96.0,70.0,c3391616-5c17-4730-8ddb-5b7f9172858e,U13.11,P32SRC_GND,96.0,70.0,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,fd711f39-651a-47ff-85b4-2ff788c3f228,,P32SRC_PS42,120.1,29.925,9a5bb648-605d-4ec6-a115-871f2a92540c,U2.8,P32SRC_PS42,119.85,29.975,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,936f47de-c592-4769-acfa-00dc8d16aad0,,P32SRC_PS47,126.025,27.375,e5ef27c9-1c21-4737-a75d-3e9352d5d967,U2.21,P32SRC_PS47,126.15,27.375,
+via_hole_intersects_pad_mask_requires_filled_capped,P2,0.0,0,0.0,ecde4e76-039d-4aec-9070-011ccaca51a2,,P32SRC_PS46,126.15,26.725,6c6aa76d-b562-4700-953e-6cbcb8c0ddfb,U2.22,P32SRC_PS46,126.15,26.725,

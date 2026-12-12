@@ -1,0 +1,12 @@
+UUID,AssociatedPad,Net,Native_X_mm,Native_Y_down_mm,Gerber_X_mm,Gerber_Y_up_mm,FinishedDrillNominal_mm,PadDiameter_mm,Process
+4255f919-3c3b-43ec-bdea-cdc48890c419,U12.11,P32SRC_GND,80.0,69.4,80.0,-69.4,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+0dbfa0ca-472b-4604-b85e-e8c0574939d7,U12.11,P32SRC_GND,80.0,70.0,80.0,-70.0,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+7e271e0d-16ce-465c-9649-1b2cf9974ba8,U12.11,P32SRC_GND,80.0,70.6,80.0,-70.6,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+8a7c3d45-ecd1-59b1-ac52-7170bb02ad66,U29.9,P32SRC_GND,90.9,63.15,90.9,-63.15,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+2e090f54-55b7-5385-bbe4-3144378bb6bb,U29.9,P32SRC_GND,90.9,63.8,90.9,-63.8,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+b3c7cbe9-ab42-4a3d-a992-45d97f10a59e,U13.11,P32SRC_GND,96.0,69.4,96.0,-69.4,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+ebd3e2f7-b523-49c8-b228-164e73302787,U13.11,P32SRC_GND,96.0,70.0,96.0,-70.0,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+144e58db-600c-468a-96f9-899f3b691f4f,U13.11,P32SRC_GND,96.0,70.6,96.0,-70.6,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+fd711f39-651a-47ff-85b4-2ff788c3f228,U2.8,P32SRC_PS42,120.1,29.925,120.1,-29.925,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+936f47de-c592-4769-acfa-00dc8d16aad0,U2.21,P32SRC_PS47,126.025,27.375,126.025,-27.375,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish
+ecde4e76-039d-4aec-9070-011ccaca51a2,U2.22,P32SRC_PS46,126.15,26.725,126.15,-26.725,0.2,0.45,Epoxy filled + copper capped + planarized; ENIG solderable finish

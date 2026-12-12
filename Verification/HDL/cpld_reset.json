@@ -1,0 +1,42 @@
+{
+  "schema": "p4000.v198.blackbox_reset_acceptance.v1",
+  "pass": true,
+  "input_sha256": {
+    "Design/rtl/board_v198/p4000_v198_cpld_top.v": "784c428539464af7d7df4c3a7757d40bdc30e7df76505a0ba084dd1ec09da7b3",
+    "Design/rtl/pad_adapter/p4000_v148_cpld_pad_adapter.v": "71078e6402bc719828dfc1c2801188bbb5a7a91b6099614336c61788befd1a3a",
+    "Design/rtl/p4000_cpld_bridge_candidate.v": "6ba918b2b7b525dcd6d39c8e27da98b98bf17a973211a05fcd10cd4f5ed7f340",
+    "Design/rtl/p4000_arbiter_sop_candidate.v": "d9836501ccfd2e5dde238b201ca4c31b6e5c0aeb12c2803c5a9b8fc03b8addee",
+    "Design/tools/v198/validation/tb_cpld_reset_acceptance.sv": "532f2c76c98988c76d90aff8313233576426fe8ecdbf7b269a2988d07cee2a5c"
+  },
+  "inputs_unchanged": true,
+  "commands": [
+    {
+      "label": "compile",
+      "argv": [
+        "/tmp/p4000-sim/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tb_cpld_reset_acceptance",
+        "-o",
+        "WIP/logic/cpld_reset/test.vvp",
+        "Design/rtl/board_v198/p4000_v198_cpld_top.v",
+        "Design/rtl/pad_adapter/p4000_v148_cpld_pad_adapter.v",
+        "Design/rtl/p4000_cpld_bridge_candidate.v",
+        "Design/rtl/p4000_arbiter_sop_candidate.v",
+        "Design/tools/v198/validation/tb_cpld_reset_acceptance.sv"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "simulate",
+      "argv": [
+        "/tmp/p4000-sim/bin/vvp",
+        "WIP/logic/cpld_reset/test.vvp"
+      ],
+      "returncode": 0
+    }
+  ],
+  "target": "cpld",
+  "scope": "Actual new FPGA/CPLD top and inherited real RTL. Related clock inputs / idle FPGA HOLD certificate supplied by simulation. No vendor PLL primitive, fit/STA or hardware test."
+}

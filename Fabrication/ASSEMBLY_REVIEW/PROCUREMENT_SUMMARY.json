@@ -1,0 +1,171 @@
+{
+  "board": "Pistorm4000.kicad_pcb",
+  "board_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "catalog_sha256": "0555cd05bae50010e5f38756b65c930f224c21e7533f6926326c22d93fc796e7",
+  "generated_on": "2026-12-12",
+  "total_footprints": 232,
+  "bom_units": 224,
+  "fitted_units": 223,
+  "dnp_references": [
+    "R345"
+  ],
+  "excluded_mechanical": [
+    {
+      "reference": "HA1",
+      "value": "A3660_REF_HOLE",
+      "footprint": "MountingHole_4.00mm"
+    },
+    {
+      "reference": "HA2",
+      "value": "A3660_REF_HOLE",
+      "footprint": "MountingHole_4.00mm"
+    },
+    {
+      "reference": "HA3",
+      "value": "A3660_REF_HOLE",
+      "footprint": "MountingHole_4.00mm"
+    },
+    {
+      "reference": "HA4",
+      "value": "A3660_REF_HOLE",
+      "footprint": "MountingHole_4.00mm"
+    },
+    {
+      "reference": "HPI1",
+      "value": "Pi3A+_STANDOFF_MECH_HOLD",
+      "footprint": "MountingHole_2.75mm"
+    },
+    {
+      "reference": "HPI2",
+      "value": "Pi3A+_STANDOFF_MECH_HOLD",
+      "footprint": "MountingHole_2.75mm"
+    },
+    {
+      "reference": "HPI3",
+      "value": "Pi3A+_STANDOFF_MECH_HOLD",
+      "footprint": "MountingHole_2.75mm"
+    },
+    {
+      "reference": "HPI4",
+      "value": "Pi3A+_STANDOFF_MECH_HOLD",
+      "footprint": "MountingHole_2.75mm"
+    }
+  ],
+  "fitted_by_side": {
+    "Top": 182,
+    "Bottom": 41
+  },
+  "mapped_references": 224,
+  "unmapped_references": [],
+  "board_mpn_differences": [],
+  "policy_errors": [],
+  "procurement_blockers": [
+    {
+      "reference": "J400",
+      "status": "EXACT_MPN_MECHANICAL_FIT_CONFIRMATION",
+      "mpn": "8817-200-170S-F",
+      "action": "Approved bottom 200-pin connector retained; all pad centers match original A3660 Gerbers. Confirm actual Rev.B mating connector and 17.1 mm straight/straight board spacing. 170 is a contact code, not 17 mm height. Require finished contact holes ≥0.80 mm and board thickness 1.50–1.76 mm."
+    },
+    {
+      "reference": "JGPIO",
+      "status": "MATING_HEIGHT_SELECTION_REQUIRED",
+      "mpn": "",
+      "action": "Verified land-pattern candidate: SSW-120-22-G-D-VS, 8.51 mm socket height. Final MPN remains blank until RPi 3A+ mating-header/standoff/case clearance is selected. Do not buy a through-hole SSW variant."
+    },
+    {
+      "reference": "Q1",
+      "status": "DISCONTINUED_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "IRLML6401TRPBF",
+      "action": "Preserve approved Q1. No replacement qualified here; obtain authentic traceable stock and lot evidence."
+    },
+    {
+      "reference": "Q30",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q31",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q32",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q33",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q34",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q35",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q36",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q37",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q38",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q39",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q40",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q41",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "Q42",
+      "status": "END_OF_LIFE_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "PMV170UN,215",
+      "action": "Preserve approved Q30–Q42. A replacement requires gate-drive, leakage, capacitance and timing requalification."
+    },
+    {
+      "reference": "U20",
+      "status": "DISCONTINUED_TRACEABLE_STOCK_REQUIRED",
+      "mpn": "XC95144XL-10TQG100C",
+      "action": "Exact inherited candidate retained: lead-free TQG100, -10 speed, C grade. No drop-in replacement. Firmware fit and prototype acceptance remain separate."
+    }
+  ],
+  "commercial_RFQ_required_for_all_parts": true,
+  "manufacturing_release": false,
+  "release_reason": "Candidate BOM is generated; lifecycle stock traceability, connector/mating fit and vendor CAM/assembly acceptance remain unresolved. No quote/order/stock reservation was performed.",
+  "vippo_flagged_count": 11,
+  "vippo_all_both_flags": true
+}

@@ -1,0 +1,44 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -15,9 +15,17 @@
+ set(TARGET "raspi64" CACHE STRING "One of target machines: ${SUPPORTED_TARGETS}")
+ set_property(CACHE TARGET PROPERTY STRINGS ${SUPPORTED_TARGETS})
+ 
+-set(SUPPORTED_VARIANTS "none" "pistorm" "pistorm32lite")
++set(SUPPORTED_VARIANTS "none" "pistorm" "pistorm32lite" "pistorm4000")
+ set(VARIANT "none" CACHE STRING "Compilation variant: ${SUPPORTED_VARIANTS}")
+ set_property(CACHE VARIANT PROPERTY STRINGS ${SUPPORTED_VARIANTS})
++
++# Reserved name only: this patch is NOT a working PISTORM4000 target.
++# Keep a hard refusal until the target-specific GPIO backend, physical address
++# map, original-operation FC/RMW context, and runtime error policy are qualified.
++# Do not alias to pistorm32lite and do not accept an "override" cache boolean.
++if("${VARIANT}" STREQUAL "pistorm4000")
++    message(FATAL_ERROR "PISTORM4000 V147 HOLD: runtime integration is not qualified; no image may be built by this patch.")
++endif()
+ 
+ set(ARCH_FILES "")
+ set(TARGET_FILES "")
+--- a/src/aarch64/vectors.c
++++ b/src/aarch64/vectors.c
+@@ -1,3 +1,14 @@
++/* PISTORM4000 V147 review guard, not a runtime implementation.
++ * Source seams requiring qualification:
++ * - SYSReadValFromAddr / SYSWriteValToAddr: high-A32 fallbacks and local maps;
++ * - SYSPageFaultReadHandler / SYSPageFaultWriteHandler: original FC and RMW;
++ * - ST(L)XR/LDXR and CAS_UNSAFE/CAS2: no silent atomic downgrade;
++ * - failure propagation before ARM context updates and ELR advancement.
++ * Do not call the JIT code generator EMIT_Exception as a runtime BERR handler.
++ */
++#if defined(PISTORM4000)
++#error "PISTORM4000 V147 HOLD: GPIO, map, FC/RMW and runtime failure policy remain unqualified"
++#else
+ /*
+     Copyright © 2019 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -2323,3 +2334,5 @@
+         while(1) { asm volatile("wfe"); };
+     }
+ }
++
++#endif /* PISTORM4000 V147 refusal-only review guard */

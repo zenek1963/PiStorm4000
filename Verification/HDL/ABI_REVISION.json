@@ -1,0 +1,25 @@
+{
+  "production_transport_c_sha256": "f0f0d2701ba2f3de768ac0265e8bdc51da32e8c208a34651e30266bc7e683248",
+  "probe": {
+    "V199": {
+      "ID": 20532,
+      "ABI": 1,
+      "CAPS": 895,
+      "ARM_writes": 0,
+      "fabric_armed": 0,
+      "host_result": -3,
+      "rtl_sha256": "2555664599ccc88ea492b50ebef160c70d1bb7b3e3a509ff3afb2dd2b805a5bd"
+    },
+    "V200": {
+      "ID": 20532,
+      "ABI": 1,
+      "CAPS": 1919,
+      "ARM_writes": 1,
+      "fabric_armed": 1,
+      "host_result": 0,
+      "rtl_sha256": "1bb9544552c34374cfda08da4614e6406215cde2c3414aca518b5204c1a15710"
+    }
+  },
+  "pass": true,
+  "scope": "Native production host C and actual RTL exchanging register transactions; PHY, bitstream and CPLD identity not measured."
+}

@@ -1,0 +1,81 @@
+{
+  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "schematic_sha256": "83808e3160df8105e786659e4dfc5b7e2426e8b686e944d3123af36823e00056",
+  "kicad": "10.0.8",
+  "job_general_specs": {
+    "ProjectId": {
+      "Name": "Pistorm4000",
+      "GUID": "50697374-6f72-46d3-9430-30302e6b6963",
+      "Revision": "V210 HOLD"
+    },
+    "Size": {
+      "X": 206.9409,
+      "Y": 98.0434
+    },
+    "LayerNumber": 6,
+    "BoardThickness": 1.6,
+    "Finish": "ENIG"
+  },
+  "gerber_files": {
+    "Pistorm4000-B_Cu.gbr": "Copper,L6,Bot",
+    "Pistorm4000-B_Mask.gbr": "Soldermask,Bot",
+    "Pistorm4000-B_Silkscreen.gbr": "Legend,Bot",
+    "Pistorm4000-Edge_Cuts.gbr": "Profile,NP",
+    "Pistorm4000-F_Cu.gbr": "Copper,L1,Top",
+    "Pistorm4000-F_Mask.gbr": "Soldermask,Top",
+    "Pistorm4000-F_Silkscreen.gbr": "Legend,Top",
+    "Pistorm4000-In1_Cu.gbr": "Copper,L2,Inr",
+    "Pistorm4000-In2_Cu.gbr": "Copper,L3,Inr",
+    "Pistorm4000-In3_Cu.gbr": "Copper,L4,Inr",
+    "Pistorm4000-In4_Cu.gbr": "Copper,L5,Inr"
+  },
+  "gerber_legend_check": {
+    "Legend,Bot": {
+      "file": "Pistorm4000-B_Silkscreen.gbr",
+      "draw_commands": 2100,
+      "sha256": "252d5030a46ec85b96e5053c066c5cad8784bda816550353627efc24b91d1401"
+    },
+    "Legend,Top": {
+      "file": "Pistorm4000-F_Silkscreen.gbr",
+      "draw_commands": 9769,
+      "sha256": "75868c0ba4e943c95799851bac57da53b34e5519f8fd7b0dda697719432d451f"
+    }
+  },
+  "header_and_KEL_nominal_drills_mm": {
+    "EXT": {
+      "1.1": 10
+    },
+    "JTAG1": {
+      "1.1": 10
+    },
+    "J400": {
+      "0.8": 200
+    }
+  },
+  "via_filled_and_capped": 11,
+  "both_via_flags": true,
+  "footprints": 232,
+  "fitted": 223,
+  "DNP": [
+    "R345"
+  ],
+  "SMT_CPL": 220,
+  "manual_THT": [
+    "EXT",
+    "J400",
+    "JTAG1"
+  ],
+  "automatic_placement_catalog_rotation_verified": false,
+  "production_release": false,
+  "filled_capped_mask_openings_checked_by_uuid": true,
+  "unflagged_via_in_pad": [],
+  "flagged_without_exposed_pad_intersection": [],
+  "independent_DFM_counts": {
+    "via_hole_intersects_pad_mask_requires_filled_capped": 11
+  },
+  "source_files": {
+    "pcb": "KiCad/Pistorm4000.kicad_pcb",
+    "schematic": "KiCad/Pistorm4000.kicad_sch"
+  },
+  "real_fab_order_authorized": false
+}

@@ -1,0 +1,1618 @@
+{
+  "source_footprint_drills": 230,
+  "excellon_PTH_hits": 2728,
+  "excellon_NPTH_hits": 10,
+  "quantization_tolerance_mm_each_axis": 0.00051,
+  "footprint_holes": [
+    {
+      "reference": "HA3",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 4.0,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "HPI3",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 2.75,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "HPI4",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 2.75,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "HA2",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 4.0,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "HA1",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 4.0,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "HPI2",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 2.75,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "1",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "2",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "3",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "4",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "5",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "6",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "7",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "8",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "9",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "JTAG1",
+      "pad": "10",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "1",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "2",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "3",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "4",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "5",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "6",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "7",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "8",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "9",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "EXT",
+      "pad": "10",
+      "plating": "PTH",
+      "nominal_mm": 1.1,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "HA4",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 4.0,
+      "max_coordinate_delta_mm": 0.0002
+    },
+    {
+      "reference": "HPI1",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 2.75,
+      "max_coordinate_delta_mm": 0.0
+    },
+    {
+      "reference": "J400",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 2.3,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "",
+      "plating": "NPTH",
+      "nominal_mm": 2.3,
+      "max_coordinate_delta_mm": 0.0005
+    },
+    {
+      "reference": "J400",
+      "pad": "1",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "2",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "3",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "4",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "5",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "6",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "7",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "8",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "9",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "10",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "11",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "12",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "13",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "14",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "15",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "16",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "17",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "18",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "19",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "20",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "21",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "22",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "23",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "24",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "25",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "26",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "27",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "28",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "29",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "30",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "31",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "32",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "33",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "34",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "35",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "36",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "37",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "38",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "39",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "40",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "41",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "42",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "43",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "44",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "45",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "46",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "47",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "48",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "49",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "50",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "51",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "52",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "53",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "54",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "55",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "56",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "57",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "58",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "59",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "60",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "61",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "62",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "63",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "64",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "65",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "66",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "67",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "68",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "69",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "70",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "71",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "72",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "73",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "74",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "75",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "76",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "77",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "78",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "79",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "80",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "81",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "82",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "83",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "84",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "85",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "86",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "87",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "88",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "89",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "90",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "91",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "92",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "93",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "94",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "95",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "96",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "97",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "98",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "99",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "100",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "101",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "102",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "103",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "104",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "105",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "106",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "107",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "108",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "109",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "110",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "111",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "112",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "113",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "114",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "115",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "116",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "117",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "118",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "119",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "120",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "121",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "122",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "123",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "124",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "125",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "126",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "127",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "128",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "129",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "130",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "131",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "132",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "133",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "134",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "135",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "136",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "137",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "138",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "139",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "140",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "141",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "142",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "143",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "144",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0004
+    },
+    {
+      "reference": "J400",
+      "pad": "145",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "146",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "147",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "148",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "149",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "150",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "151",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "152",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "153",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "154",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "155",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "156",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "157",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "158",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "159",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "160",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "161",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "162",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "163",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "164",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "165",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "166",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0002
+    },
+    {
+      "reference": "J400",
+      "pad": "167",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "168",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "169",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "170",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "171",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "172",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "173",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "174",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "175",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "176",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "177",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "178",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "179",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "180",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "181",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "182",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0002
+    },
+    {
+      "reference": "J400",
+      "pad": "183",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "184",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0002
+    },
+    {
+      "reference": "J400",
+      "pad": "185",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "186",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0002
+    },
+    {
+      "reference": "J400",
+      "pad": "187",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "188",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0002
+    },
+    {
+      "reference": "J400",
+      "pad": "189",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "190",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "191",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "192",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "193",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "194",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "195",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "196",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "197",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "198",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    },
+    {
+      "reference": "J400",
+      "pad": "199",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0003
+    },
+    {
+      "reference": "J400",
+      "pad": "200",
+      "plating": "PTH",
+      "nominal_mm": 0.8,
+      "max_coordinate_delta_mm": 0.0001
+    }
+  ]
+}

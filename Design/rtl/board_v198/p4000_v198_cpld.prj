@@ -1,0 +1,4 @@
+verilog work "../p4000_cpld_bridge_candidate.v"
+verilog work "../p4000_arbiter_sop_candidate.v"
+verilog work "../pad_adapter/p4000_v148_cpld_pad_adapter.v"
+verilog work "p4000_v198_cpld_top.v"

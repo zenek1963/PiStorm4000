@@ -1,0 +1,18 @@
+# Pistorm4000 V200 / Raspberry Pi 3A+ -- ENGINEERING HOLD
+# Example only; not a qualified SD image. See ../STARTUP_AND_PROGRAMMING_PL.md.
+# CPLD requires JED. The SD builder adds the initramfs line when a matching T8 implementation is supplied.
+kernel=Emu68.img
+arm_64bit=1
+gpu_mem=32
+disable_splash=1
+enable_uart=0
+force_eeprom_read=0
+disable_poe_fan=1
+dtoverlay=
+dtparam=i2c_arm=off
+dtparam=i2c_vc=off
+dtparam=spi=off
+# Leave shared lines undriven until the Emu68 backend initializes their latches.
+gpio=0-27=ip
+# Do not enable a UART, I2C, SPI, GPCLK or debug overlay on BCM0..27.
+# BCM5 is CPU reset request, not debug serial. BCM4 is reset sense, not GPCLK.

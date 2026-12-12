@@ -1,0 +1,101 @@
+{
+  "schema": "pistorm4000.v198.independent_iack_acceptance.v1",
+  "pass": true,
+  "results": {
+    "engine": {
+      "pass": true,
+      "scenarios": 86,
+      "assertions": 4294
+    },
+    "top": {
+      "pass": true,
+      "scenarios": 45,
+      "assertions": 4279
+    }
+  },
+  "input_sha256": {
+    "Design/rtl/board_v198/p4000_v198_fpga_top.v": "fd7c1dbeefdeb2d0824429479ce4135a7af901693e6b8192bf7cfb8862933805",
+    "Design/rtl/board_v198/p4000_v198_clock_reset.v": "96f24ae7c939fea597cb1241bc726fcc0fd85435279624c0e02d2b7839a088a1",
+    "Design/rtl/board_v198/p4000_v198_reset_request.v": "ec8e180786189a4bcc65231a6edf00f6c21d3d79d292a85ebc1bb92d272c5630",
+    "Design/rtl/p4000_frontend_candidate.v": "6cc1cda63c81b7f89f779aae00bb2d2cb74eda39be7840ac56cf84ad7a4dc7ba",
+    "Design/rtl/p4000_gpio_register_adapter.v": "03ef43dbf451fa6b285dddecd4991ded736d84f38bd7ceee5b40002b549e6628",
+    "Design/rtl/p4000_protocol32_candidate.v": "1bb9544552c34374cfda08da4614e6406215cde2c3414aca518b5204c1a15710",
+    "Design/rtl/p4000_fpga_quiesce_candidate.v": "ddb86460405ec6b54083fae346cd8ec989d0e0b55486c477a7af120d759556ad",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_engine_pad_stack.v": "b2174c0815bb95a920c4e36132e4b5331d6c7c3e8e6a19ff23fd34e7e376fe23",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "32886c1f7e42a14a4f2a26c9624a9a1897f98b61d126ad1f6627f6b4ef6a6253",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_power_guard.v": "dffc8e4e7e784171e5c14b27505b02d65a96e5e239b6375ff40e71dc93fb95ef",
+    "Design/rtl/board_v198/p4000_v198_response_capture.v": "71cb027f9a6c077f9186ac459b9fef94914a8a5cc8ce3650bf4aa2c2b1c7b1a3",
+    "Design/tests/fpga_da_adapter/derive_mapping.py": "f6ecf8f920659fe25262e14b8739603cf4492e4868ccd9c47f31dc9ffe2d21df",
+    "WIP/netlist.xml": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+    "Design/tools/v198/validation/tb_iack_acceptance.sv": "89944291e20c42c2bc4b38d7c5683b38a194eeedcdf07ddbb4545458491e02dd",
+    "Design/tools/v198/validation/tb_top_iack_acceptance.sv": "d5dd76560ec41b8f44abed697b4053521ade598d42fe63cb0d77ae98d42f5c7b"
+  },
+  "inputs_unchanged": true,
+  "commands": [
+    {
+      "name": "engine",
+      "phase": "compile",
+      "argv": [
+        "/tmp/p4000-sim/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tb_iack_acceptance",
+        "-o",
+        "WIP/logic/iack/engine.vvp",
+        "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v",
+        "Design/tools/v198/validation/tb_iack_acceptance.sv"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "engine",
+      "phase": "simulate",
+      "argv": [
+        "/tmp/p4000-sim/bin/vvp",
+        "WIP/logic/iack/engine.vvp"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "top",
+      "phase": "compile",
+      "argv": [
+        "/tmp/p4000-sim/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tb_top_iack_acceptance",
+        "-o",
+        "WIP/logic/iack/top.vvp",
+        "Design/rtl/board_v198/p4000_v198_fpga_top.v",
+        "Design/rtl/board_v198/p4000_v198_clock_reset.v",
+        "Design/rtl/board_v198/p4000_v198_reset_request.v",
+        "Design/rtl/p4000_frontend_candidate.v",
+        "Design/rtl/p4000_gpio_register_adapter.v",
+        "Design/rtl/p4000_protocol32_candidate.v",
+        "Design/rtl/p4000_fpga_quiesce_candidate.v",
+        "Design/rtl/fpga_pad_adapter/p4000_v149_engine_pad_stack.v",
+        "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v",
+        "Design/rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v",
+        "Design/rtl/fpga_pad_adapter/p4000_v149_power_guard.v",
+        "Design/rtl/board_v198/p4000_v198_response_capture.v",
+        "Design/tools/v198/validation/tb_top_iack_acceptance.sv",
+        "WIP/logic/iack/board_from_netlist.sv"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "top",
+      "phase": "simulate",
+      "argv": [
+        "/tmp/p4000-sim/bin/vvp",
+        "WIP/logic/iack/top.vvp"
+      ],
+      "returncode": 0
+    }
+  ],
+  "primary_oracle": "Motorola MC68030UM 7.4.1, Figures7-42..45, https://www.nxp.com/docs/en/reference-manual/MC68030UM-P1.pdf",
+  "scope": "Real actual engine and whole FPGA top through GPIO and independently re-derived netlist latch/data paths. CPLD enable timing is abstracted by requested bank connections here; separate CPLD/PG suites cover safety. No vendor physical placement/PLL/STA or hardware qualification."
+}

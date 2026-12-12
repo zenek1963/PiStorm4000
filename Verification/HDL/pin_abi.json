@@ -1,0 +1,66 @@
+{
+  "pass": true,
+  "inputs_unchanged": true,
+  "input_sha256": {
+    "Hardware/Pistorm4000.kicad_pcb": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+    "Design/rtl/board_v198/p4000_v198_clock_reset.v": "96f24ae7c939fea597cb1241bc726fcc0fd85435279624c0e02d2b7839a088a1",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "32886c1f7e42a14a4f2a26c9624a9a1897f98b61d126ad1f6627f6b4ef6a6253",
+    "Design/rtl/board_v198/p4000_v198_response_capture.v": "71cb027f9a6c077f9186ac459b9fef94914a8a5cc8ce3650bf4aa2c2b1c7b1a3",
+    "Design/rtl/p4000_protocol32_candidate.v": "1bb9544552c34374cfda08da4614e6406215cde2c3414aca518b5204c1a15710",
+    "Design/rtl/board_v198/p4000_v198_cpld_top.v": "784c428539464af7d7df4c3a7757d40bdc30e7df76505a0ba084dd1ec09da7b3",
+    "Design/host/p4000_transport.h": "29414ea1184a525dd01323e3a29701c894a932a2167393943b797a5bd8a4a6ac",
+    "Design/rtl/pad_adapter/p4000_v148_cpld_pad_adapter.v": "71078e6402bc719828dfc1c2801188bbb5a7a91b6099614336c61788befd1a3a",
+    "Design/rtl/p4000_frontend_candidate.v": "6cc1cda63c81b7f89f779aae00bb2d2cb74eda39be7840ac56cf84ad7a4dc7ba",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
+    "Design/rtl/p4000_cpld_bridge_candidate.v": "6ba918b2b7b525dcd6d39c8e27da98b98bf17a973211a05fcd10cd4f5ed7f340",
+    "Design/rtl/p4000_arbiter_sop_candidate.v": "d9836501ccfd2e5dde238b201ca4c31b6e5c0aeb12c2803c5a9b8fc03b8addee",
+    "Design/evidence/v198/firmware/PIN_MANIFEST.json": "f7459c0c87f16168a0c11a47829a964acb6be44c905a972935dd75de642ff567",
+    "Design/rtl/p4000_fpga_quiesce_candidate.v": "ddb86460405ec6b54083fae346cd8ec989d0e0b55486c477a7af120d759556ad",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_power_guard.v": "dffc8e4e7e784171e5c14b27505b02d65a96e5e239b6375ff40e71dc93fb95ef",
+    "Design/rtl/board_v198/p4000_v198_reset_request.v": "ec8e180786189a4bcc65231a6edf00f6c21d3d79d292a85ebc1bb92d272c5630",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_engine_pad_stack.v": "b2174c0815bb95a920c4e36132e4b5331d6c7c3e8e6a19ff23fd34e7e376fe23",
+    "Design/rtl/p4000_gpio_register_adapter.v": "03ef43dbf451fa6b285dddecd4991ded736d84f38bd7ceee5b40002b549e6628",
+    "Design/rtl/board_v198/p4000_v198_fpga_top.v": "fd7c1dbeefdeb2d0824429479ce4135a7af901693e6b8192bf7cfb8862933805"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/tmp/p4000-sim/bin/yosys",
+        "-Q",
+        "-s",
+        "WIP/logic/pin_abi/fpga.ys"
+      ],
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "/tmp/p4000-sim/bin/yosys",
+        "-Q",
+        "-s",
+        "WIP/logic/pin_abi/cpld.ys"
+      ],
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "WIP/app/Native",
+        "python3.11",
+        "Design/tools/v198/validation/audit_pin_abi.py",
+        "--pcb",
+        "Hardware/Pistorm4000.kicad_pcb",
+        "--manifest",
+        "Design/evidence/v198/firmware/PIN_MANIFEST.json",
+        "--fpga-json",
+        "WIP/logic/pin_abi/fpga.json",
+        "--cpld-json",
+        "WIP/logic/pin_abi/cpld.json",
+        "--stage",
+        "WIP/design_checks",
+        "--out",
+        "WIP/logic/pin_abi/PIN_ABI.json"
+      ],
+      "returncode": 0
+    }
+  ],
+  "scope": "Fresh generic RTL synthesis and native PCB wiring/ABI audit, not vendor fitting or firmware image approval."
+}

@@ -1,0 +1,332 @@
+[
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "0dbfa0ca-472b-4604-b85e-e8c0574939d7",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 80.0,
+      "y": 70.0,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "435077e6-c136-4750-a2e1-8fe7df69b888",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U12.11",
+      "x": 80.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "144e58db-600c-468a-96f9-899f3b691f4f",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 96.0,
+      "y": 70.6,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "c3391616-5c17-4730-8ddb-5b7f9172858e",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U13.11",
+      "x": 96.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "2e090f54-55b7-5385-bbe4-3144378bb6bb",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 90.9,
+      "y": 63.8,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "26b31f36-f8e4-54fc-8df7-5791e90bc385",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U29.9",
+      "x": 91.0,
+      "y": 63.5,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "4255f919-3c3b-43ec-bdea-cdc48890c419",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 80.0,
+      "y": 69.4,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "435077e6-c136-4750-a2e1-8fe7df69b888",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U12.11",
+      "x": 80.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "7e271e0d-16ce-465c-9649-1b2cf9974ba8",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 80.0,
+      "y": 70.6,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "435077e6-c136-4750-a2e1-8fe7df69b888",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U12.11",
+      "x": 80.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "8a7c3d45-ecd1-59b1-ac52-7170bb02ad66",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 90.9,
+      "y": 63.15,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "26b31f36-f8e4-54fc-8df7-5791e90bc385",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U29.9",
+      "x": 91.0,
+      "y": 63.5,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "b3c7cbe9-ab42-4a3d-a992-45d97f10a59e",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 96.0,
+      "y": 69.4,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "c3391616-5c17-4730-8ddb-5b7f9172858e",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U13.11",
+      "x": 96.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "ebd3e2f7-b523-49c8-b228-164e73302787",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 96.0,
+      "y": 70.0,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "c3391616-5c17-4730-8ddb-5b7f9172858e",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U13.11",
+      "x": 96.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "fd711f39-651a-47ff-85b4-2ff788c3f228",
+      "kind": "via",
+      "net": 321,
+      "netname": "P32SRC_PS42",
+      "ref": "",
+      "x": 120.1,
+      "y": 29.925,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "9a5bb648-605d-4ec6-a115-871f2a92540c",
+      "kind": "pad",
+      "net": 321,
+      "netname": "P32SRC_PS42",
+      "ref": "U2.8",
+      "x": 119.85,
+      "y": 29.975,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "936f47de-c592-4769-acfa-00dc8d16aad0",
+      "kind": "via",
+      "net": 324,
+      "netname": "P32SRC_PS47",
+      "ref": "",
+      "x": 126.025,
+      "y": 27.375,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "e5ef27c9-1c21-4737-a75d-3e9352d5d967",
+      "kind": "pad",
+      "net": 324,
+      "netname": "P32SRC_PS47",
+      "ref": "U2.21",
+      "x": 126.15,
+      "y": 27.375,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "ecde4e76-039d-4aec-9070-011ccaca51a2",
+      "kind": "via",
+      "net": 325,
+      "netname": "P32SRC_PS46",
+      "ref": "",
+      "x": 126.15,
+      "y": 26.725,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "6c6aa76d-b562-4700-953e-6cbcb8c0ddfb",
+      "kind": "pad",
+      "net": 325,
+      "netname": "P32SRC_PS46",
+      "ref": "U2.22",
+      "x": 126.15,
+      "y": 26.725,
+      "side": "F"
+    }
+  }
+]

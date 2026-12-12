@@ -1,0 +1,25 @@
+{
+  "schema": "pistorm4000.v198.authorized_eco.v1",
+  "authorization": "Parent authorized TPS62161 1.8 V preregulator to reduce core LDO dissipation; no mechanical changes to existing pads or footprints. Fill exact added UUIDs after merge.",
+  "allowed_pad_net_changes": [
+    {
+      "reference": "U13",
+      "pin": "9",
+      "before": "P32SRC_NetC19_1",
+      "after": "P4_CORE_PRE1V8"
+    },
+    {
+      "reference": "U13",
+      "pin": "10",
+      "before": "P32SRC_NetC19_1",
+      "after": "P4_CORE_PRE1V8"
+    },
+    {
+      "reference": "C329",
+      "pin": "1",
+      "before": "P32SRC_NetC19_1",
+      "after": "P4_CORE_PRE1V8"
+    }
+  ],
+  "allowed_added_footprint_uuids": []
+}

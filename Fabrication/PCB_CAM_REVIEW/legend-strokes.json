@@ -1,0 +1,1544 @@
+{
+  "F": {
+    "gerber": "Pistorm4000-F_Silkscreen.gbr",
+    "rendered_text_count": 219,
+    "verified_strokes": 9375,
+    "text": {
+      "1": [
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.5e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.5e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 3.8e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        },
+        {
+          "strokes": 5,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        }
+      ],
+      "3V3 DIAG": [
+        {
+          "strokes": 60,
+          "max_endpoint_or_width_difference_mm": 4.5e-05
+        }
+      ],
+      "CPLD 3V3": [
+        {
+          "strokes": 67,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        }
+      ],
+      "J400 KEL": [
+        {
+          "strokes": 57,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "Claude Schwarz – creator of PiStorm": [
+        {
+          "strokes": 290,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "Michal Schulz – creator of EMU68": [
+        {
+          "strokes": 254,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Inspiration: Wiretap – Retro": [
+        {
+          "strokes": 212,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "Special thanks to:": [
+        {
+          "strokes": 159,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "prototype Alfa": [
+        {
+          "strokes": 113,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "WWW.Retrozen.pl": [
+        {
+          "strokes": 108,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "PISTORM4000": [
+        {
+          "strokes": 126,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "HA3": [
+        {
+          "strokes": 19,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R321": [
+        {
+          "strokes": 39,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U29": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R360": [
+        {
+          "strokes": 65,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C5": [
+        {
+          "strokes": 30,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C601": [
+        {
+          "strokes": 61,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "Q34": [
+        {
+          "strokes": 37,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R363": [
+        {
+          "strokes": 58,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C1": [
+        {
+          "strokes": 20,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C13": [
+        {
+          "strokes": 33,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C8": [
+        {
+          "strokes": 46,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R339": [
+        {
+          "strokes": 58,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q3": [
+        {
+          "strokes": 34,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R18": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R370": [
+        {
+          "strokes": 46,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q30": [
+        {
+          "strokes": 54,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R324": [
+        {
+          "strokes": 37,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U25": [
+        {
+          "strokes": 34,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C11": [
+        {
+          "strokes": 25,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R2": [
+        {
+          "strokes": 21,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R388": [
+        {
+          "strokes": 86,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "R374": [
+        {
+          "strokes": 29,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R364": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R328": [
+        {
+          "strokes": 65,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "JGPIO": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "U22": [
+        {
+          "strokes": 29,
+          "max_endpoint_or_width_difference_mm": 4.3e-05
+        }
+      ],
+      "U27": [
+        {
+          "strokes": 21,
+          "max_endpoint_or_width_difference_mm": 4.3e-05
+        }
+      ],
+      "U9": [
+        {
+          "strokes": 30,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R381": [
+        {
+          "strokes": 60,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "R345": [
+        {
+          "strokes": 42,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R332": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R391": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "U24": [
+        {
+          "strokes": 22,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C602": [
+        {
+          "strokes": 66,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C7": [
+        {
+          "strokes": 17,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C23": [
+        {
+          "strokes": 38,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R371": [
+        {
+          "strokes": 31,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U5": [
+        {
+          "strokes": 24,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "U8": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C22": [
+        {
+          "strokes": 35,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R335": [
+        {
+          "strokes": 52,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q32": [
+        {
+          "strokes": 44,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R372": [
+        {
+          "strokes": 36,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R377": [
+        {
+          "strokes": 28,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "LED_3.3": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R396": [
+        {
+          "strokes": 66,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C302": [
+        {
+          "strokes": 58,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "U6": [
+        {
+          "strokes": 30,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "HPI3": [
+        {
+          "strokes": 27,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C323": [
+        {
+          "strokes": 51,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R5": [
+        {
+          "strokes": 26,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R330": [
+        {
+          "strokes": 57,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C404": [
+        {
+          "strokes": 41,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C301": [
+        {
+          "strokes": 53,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C325": [
+        {
+          "strokes": 53,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "+": [
+        {
+          "strokes": 2,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        },
+        {
+          "strokes": 2,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        },
+        {
+          "strokes": 2,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        },
+        {
+          "strokes": 2,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C21": [
+        {
+          "strokes": 30,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "RN4": [
+        {
+          "strokes": 17,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C307": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "RN3": [
+        {
+          "strokes": 27,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U3": [
+        {
+          "strokes": 22,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "U20": [
+        {
+          "strokes": 39,
+          "max_endpoint_or_width_difference_mm": 4.3e-05
+        }
+      ],
+      "RN7": [
+        {
+          "strokes": 16,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q31": [
+        {
+          "strokes": 39,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C329": [
+        {
+          "strokes": 59,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U10": [
+        {
+          "strokes": 34,
+          "max_endpoint_or_width_difference_mm": 4.3e-05
+        }
+      ],
+      "Q33": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R19": [
+        {
+          "strokes": 37,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R333": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R344": [
+        {
+          "strokes": 30,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R4": [
+        {
+          "strokes": 14,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R376": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C408": [
+        {
+          "strokes": 69,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "L1": [
+        {
+          "strokes": 7,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "RN8": [
+        {
+          "strokes": 45,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R367": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "RN9": [
+        {
+          "strokes": 35,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U28": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C332": [
+        {
+          "strokes": 51,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R338": [
+        {
+          "strokes": 68,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U23": [
+        {
+          "strokes": 32,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C306": [
+        {
+          "strokes": 69,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R16": [
+        {
+          "strokes": 37,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R386": [
+        {
+          "strokes": 76,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "R346": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "HPI4": [
+        {
+          "strokes": 17,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "HA2": [
+        {
+          "strokes": 16,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "HA1": [
+        {
+          "strokes": 11,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R327": [
+        {
+          "strokes": 36,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C24": [
+        {
+          "strokes": 28,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C12": [
+        {
+          "strokes": 30,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R348": [
+        {
+          "strokes": 58,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R385": [
+        {
+          "strokes": 70,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C16": [
+        {
+          "strokes": 41,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "Q4": [
+        {
+          "strokes": 24,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "U11": [
+        {
+          "strokes": 19,
+          "max_endpoint_or_width_difference_mm": 4.3e-05
+        }
+      ],
+      "C6": [
+        {
+          "strokes": 36,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R384": [
+        {
+          "strokes": 58,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C331": [
+        {
+          "strokes": 46,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R369": [
+        {
+          "strokes": 66,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "D1": [
+        {
+          "strokes": 17,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "Q42": [
+        {
+          "strokes": 34,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C18": [
+        {
+          "strokes": 51,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C4": [
+        {
+          "strokes": 18,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "LED_PI": [
+        {
+          "strokes": 30,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q40": [
+        {
+          "strokes": 44,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C407": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C330": [
+        {
+          "strokes": 61,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R380": [
+        {
+          "strokes": 75,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "Q35": [
+        {
+          "strokes": 49,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R323": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R7": [
+        {
+          "strokes": 13,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C328": [
+        {
+          "strokes": 69,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C19": [
+        {
+          "strokes": 41,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "LED_FPGA": [
+        {
+          "strokes": 51,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R362": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R326": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R365": [
+        {
+          "strokes": 60,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q5": [
+        {
+          "strokes": 36,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "Q37": [
+        {
+          "strokes": 36,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C3": [
+        {
+          "strokes": 28,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "Q38": [
+        {
+          "strokes": 65,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C305": [
+        {
+          "strokes": 63,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C523": [
+        {
+          "strokes": 53,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R341": [
+        {
+          "strokes": 32,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C14": [
+        {
+          "strokes": 23,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R17": [
+        {
+          "strokes": 18,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U12": [
+        {
+          "strokes": 24,
+          "max_endpoint_or_width_difference_mm": 4.3e-05
+        }
+      ],
+      "U2": [
+        {
+          "strokes": 19,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C10": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R334": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U1": [
+        {
+          "strokes": 14,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C326": [
+        {
+          "strokes": 59,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R329": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R8": [
+        {
+          "strokes": 42,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R337": [
+        {
+          "strokes": 39,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R398": [
+        {
+          "strokes": 76,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C303": [
+        {
+          "strokes": 61,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R13": [
+        {
+          "strokes": 29,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "Q41": [
+        {
+          "strokes": 29,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R10": [
+        {
+          "strokes": 36,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R394": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C2": [
+        {
+          "strokes": 25,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q6": [
+        {
+          "strokes": 42,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "Q1": [
+        {
+          "strokes": 26,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R361": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "HPI2": [
+        {
+          "strokes": 24,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R322": [
+        {
+          "strokes": 44,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C327": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C405": [
+        {
+          "strokes": 53,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R9": [
+        {
+          "strokes": 32,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "U7": [
+        {
+          "strokes": 11,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "LED_1.2": [
+        {
+          "strokes": 39,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R347": [
+        {
+          "strokes": 29,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C9": [
+        {
+          "strokes": 36,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U13": [
+        {
+          "strokes": 27,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C324": [
+        {
+          "strokes": 41,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C322": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "JTAG1": [
+        {
+          "strokes": 31,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R3": [
+        {
+          "strokes": 24,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C17": [
+        {
+          "strokes": 22,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C20": [
+        {
+          "strokes": 45,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C304": [
+        {
+          "strokes": 51,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R336": [
+        {
+          "strokes": 58,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R320": [
+        {
+          "strokes": 54,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R6": [
+        {
+          "strokes": 32,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C403": [
+        {
+          "strokes": 51,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R331": [
+        {
+          "strokes": 42,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R373": [
+        {
+          "strokes": 39,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U26": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R343": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C15": [
+        {
+          "strokes": 35,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "R342": [
+        {
+          "strokes": 37,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R378": [
+        {
+          "strokes": 57,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "R390": [
+        {
+          "strokes": 65,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "R325": [
+        {
+          "strokes": 49,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "EXT": [
+        {
+          "strokes": 8,
+          "max_endpoint_or_width_difference_mm": 4.3e-05
+        }
+      ],
+      "Q2": [
+        {
+          "strokes": 31,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R366": [
+        {
+          "strokes": 66,
+          "max_endpoint_or_width_difference_mm": 4.6e-05
+        }
+      ],
+      "R382": [
+        {
+          "strokes": 65,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "R395": [
+        {
+          "strokes": 60,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "Q39": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R375": [
+        {
+          "strokes": 41,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "HA4": [
+        {
+          "strokes": 9,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "RN10": [
+        {
+          "strokes": 39,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U4": [
+        {
+          "strokes": 12,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R392": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "R340": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "HPI1": [
+        {
+          "strokes": 19,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R368": [
+        {
+          "strokes": 76,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "Q36": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R397": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ]
+    }
+  },
+  "B": {
+    "gerber": "Pistorm4000-B_Silkscreen.gbr",
+    "rendered_text_count": 41,
+    "verified_strokes": 2082,
+    "text": {
+      "C505": [
+        {
+          "strokes": 65,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C522": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C402": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C508": [
+        {
+          "strokes": 81,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C520": [
+        {
+          "strokes": 60,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C401": [
+        {
+          "strokes": 43,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C509": [
+        {
+          "strokes": 71,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C521": [
+        {
+          "strokes": 45,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C519": [
+        {
+          "strokes": 56,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "RN5": [
+        {
+          "strokes": 29,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R379": [
+        {
+          "strokes": 47,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C513": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C518": [
+        {
+          "strokes": 66,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C517": [
+        {
+          "strokes": 37,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C514": [
+        {
+          "strokes": 38,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C511": [
+        {
+          "strokes": 40,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R389": [
+        {
+          "strokes": 76,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C507": [
+        {
+          "strokes": 52,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C512": [
+        {
+          "strokes": 45,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C515": [
+        {
+          "strokes": 50,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C506": [
+        {
+          "strokes": 71,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "RN1": [
+        {
+          "strokes": 19,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C410": [
+        {
+          "strokes": 43,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C524": [
+        {
+          "strokes": 43,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "RN6": [
+        {
+          "strokes": 35,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R387": [
+        {
+          "strokes": 57,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C321": [
+        {
+          "strokes": 43,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C503": [
+        {
+          "strokes": 63,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "J400": [
+        {
+          "strokes": 48,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "C406": [
+        {
+          "strokes": 59,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "R393": [
+        {
+          "strokes": 58,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "RN2": [
+        {
+          "strokes": 24,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U21": [
+        {
+          "strokes": 24,
+          "max_endpoint_or_width_difference_mm": 4.4e-05
+        }
+      ],
+      "C504": [
+        {
+          "strokes": 53,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C516": [
+        {
+          "strokes": 56,
+          "max_endpoint_or_width_difference_mm": 4.8e-05
+        }
+      ],
+      "R383": [
+        {
+          "strokes": 68,
+          "max_endpoint_or_width_difference_mm": 5e-05
+        }
+      ],
+      "C502": [
+        {
+          "strokes": 60,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C501": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "C510": [
+        {
+          "strokes": 55,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ],
+      "U30": [
+        {
+          "strokes": 42,
+          "max_endpoint_or_width_difference_mm": 4.7e-05
+        }
+      ],
+      "C409": [
+        {
+          "strokes": 59,
+          "max_endpoint_or_width_difference_mm": 4.9e-05
+        }
+      ]
+    }
+  }
+}

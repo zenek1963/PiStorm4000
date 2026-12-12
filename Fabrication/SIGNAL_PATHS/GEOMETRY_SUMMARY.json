@@ -1,0 +1,13 @@
+{
+  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "schematic_sha256": "83808e3160df8105e786659e4dfc5b7e2426e8b686e944d3123af36823e00056",
+  "connected_bus_sections": 128,
+  "total_bus_sections": 128,
+  "all_queried_sections": 155,
+  "open_queried_sections": [],
+  "topology_consistency_checks": 347,
+  "modeled_loaded_DA_branches": 32,
+  "EXT_6_7_8": "Verified separate schematic No Connect pins",
+  "semiconductor_delays_ns": null,
+  "scope": "Copper connectivity and signal path length. FPGA/CPLD timing and assembled hardware behaviour require independent verification."
+}

@@ -1,0 +1,1007 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1,6 +1,10 @@
+ cmake_minimum_required(VERSION 3.14.0)
+ project(Emu68 VERSION 1.0.4)
+ set(PROJECT_VERSION 1.0.4)
++if(P4000_HOST_DIR)
++    include_directories(${P4000_HOST_DIR}/integration/freestanding)
++    add_compile_options(-ffile-prefix-map=${CMAKE_SOURCE_DIR}=Emu68 -ffile-prefix-map=${P4000_HOST_DIR}=P4000host)
++endif()
+ 
+ include(cmake/verstring.cmake)
+ include(cmake/firmware_download.cmake)
+@@ -15,7 +19,7 @@
+ set(TARGET "raspi64" CACHE STRING "One of target machines: ${SUPPORTED_TARGETS}")
+ set_property(CACHE TARGET PROPERTY STRINGS ${SUPPORTED_TARGETS})
+ 
+-set(SUPPORTED_VARIANTS "none" "pistorm" "pistorm32lite")
++set(SUPPORTED_VARIANTS "none" "pistorm" "pistorm32lite" "pistorm4000")
+ set(VARIANT "none" CACHE STRING "Compilation variant: ${SUPPORTED_VARIANTS}")
+ set_property(CACHE VARIANT PROPERTY STRINGS ${SUPPORTED_VARIANTS})
+ 
+@@ -108,8 +112,11 @@
+         list(APPEND TARGET_FILES src/raspi/start_rpi64.c)
+         list(APPEND TARGET_FILES src/raspi/support_rpi.c)
+         list(APPEND TARGET_FILES src/raspi/topaz.c)
+-        download_raspi_firmware()
+-        if(${VARIANT} STREQUAL "pistorm" OR ${VARIANT} STREQUAL "pistorm32lite")
++        option(P4000_DOWNLOAD_BOOT_FILES "Fetch unpinned Pi boot files (not needed to compile)" OFF)
++        if(P4000_DOWNLOAD_BOOT_FILES)
++            download_raspi_firmware()
++        endif()
++        if(${VARIANT} STREQUAL "pistorm" OR ${VARIANT} STREQUAL "pistorm32lite" OR ${VARIANT} STREQUAL "pistorm4000")
+             configure_file(scripts/config_pistorm.txt scripts/config.txt @ONLY)
+             install(FILES ${CMAKE_BINARY_DIR}/Emu68.img DESTINATION . RENAME Emu68-${VARIANT})
+             install(FILES ${CMAKE_BINARY_DIR}/scripts/config.txt DESTINATION .)
+@@ -141,10 +148,29 @@
+ 
+ if (${VARIANT} IN_LIST SUPPORTED_VARIANTS)
+     message("-- Selected variant: ${VARIANT}")
+-    if(${VARIANT} STREQUAL "pistorm" OR ${VARIANT} STREQUAL "pistorm32lite")
++    if(${VARIANT} STREQUAL "pistorm" OR ${VARIANT} STREQUAL "pistorm32lite" OR ${VARIANT} STREQUAL "pistorm4000")
+         if(${TARGET} STREQUAL "raspi64")
+             add_compile_definitions(PISTORM)
+-            if(${VARIANT} STREQUAL "pistorm32lite")
++            if(${VARIANT} STREQUAL "pistorm4000")
++                add_compile_definitions(PISTORM4000 PISTORM32)
++                if(NOT P4000_HOST_DIR)
++                    message(FATAL_ERROR "Set P4000_HOST_DIR to the V198 host directory")
++                endif()
++                include_directories(${P4000_HOST_DIR} ${P4000_HOST_DIR}/integration)
++                list(APPEND BASE_FILES
++                    ${P4000_HOST_DIR}/p4000_transport.c
++                    ${P4000_HOST_DIR}/p4000_emu_boundary.c
++                    ${P4000_HOST_DIR}/p4000_gpio_backend.c
++                    ${P4000_HOST_DIR}/p4000_gpio_bcm2837.c
++                    ${P4000_HOST_DIR}/p4000_gpio_reset.c
++                    ${P4000_HOST_DIR}/p4000_fpga_boot.c
++                    ${P4000_HOST_DIR}/p4000_irq_frame.c
++                    ${P4000_HOST_DIR}/p4000_tas_trap.c
++                    ${P4000_HOST_DIR}/p4000_a4000_profile.c
++                    ${P4000_HOST_DIR}/p4000_mmu_unmap.c
++                    ${P4000_HOST_DIR}/integration/p4000_upstream_protocol.c)
++                set(VERSTRING "$VER: Pistorm4000 V205 ENGINEERING HOLD")
++            elseif(${VARIANT} STREQUAL "pistorm32lite")
+                 add_compile_definitions(PISTORM32LITE)
+                 add_compile_definitions(PISTORM32)
+                 list(APPEND BASE_FILES
+@@ -185,7 +211,7 @@
+ set(CAPSTONE_ARM64_SUPPORT ON CACHE BOOL "CAPSTONE_ARM64_SUPPORT")
+ set(LINKER_SCRIPT ${CMAKE_SOURCE_DIR}/scripts/ldscript-be64.lds)
+ add_link_options(-Wl,-EB -Wl,-Map -Wl,${CMAKE_BINARY_DIR}/Emu68.map -Wl,--format=elf64-bigaarch64 -T ${LINKER_SCRIPT})
+-add_compile_options(-march=armv8-a+crc -mtune=cortex-a72 -fomit-frame-pointer -O3 -ffixed-x12 -ffixed-q31 -ffixed-q30 -ffixed-q29 -ffixed-q28)
++add_compile_options(-march=armv8-a+crc -mtune=cortex-a53 -fomit-frame-pointer -O3 -ffixed-x12 -ffixed-q31 -ffixed-q30 -ffixed-q29 -ffixed-q28)
+ 
+ if (CMAKE_COMPILER_IS_GNUCC AND CMAKE_C_COMPILER_VERSION VERSION_GREATER_EQUAL 10.0)
+     add_compile_options(-mno-outline-atomics)
+--- a/external/tiny-stl/include/tinystl/allocator
++++ b/external/tiny-stl/include/tinystl/allocator
+@@ -14,6 +14,7 @@
+ #include <stdio.h>
+ #include <typeinfo>
+ #include <tinystl/bits/support.h>
++#include <stddef.h>
+ 
+ namespace tinystd {
+ 
+--- a/external/tiny-stl/lib/memory.cpp
++++ b/external/tiny-stl/lib/memory.cpp
+@@ -12,6 +12,9 @@
+ #include <stdio.h>
+ #include <strings.h>
+ #include <tinystl/bits/support.h>
++/* Freestanding allocator is provided by Emu68, not hosted libstdc++. */
++extern "C" void *malloc(size_t);
++extern "C" void free(void *);
+ 
+ #ifdef USE_KPRINTF
+ #define BUG(...) kprintf(__VA_ARGS__)
+--- a/external/tiny-stl/verstring.cmake
++++ b/external/tiny-stl/verstring.cmake
+@@ -2,8 +2,8 @@
+ function(get_verstring OUTPUT)
+     find_package(Git)
+     string(TIMESTAMP PROJECT_DATE "(%d.%m.%Y)")
+-    execute_process(COMMAND ${GIT_EXECUTABLE} rev-parse --short HEAD WORKING_DIRECTORY ${PROJECT_SOURCE_DIR} OUTPUT_VARIABLE GIT_HASH OUTPUT_STRIP_TRAILING_WHITESPACE)
+-    execute_process(COMMAND ${GIT_EXECUTABLE} status --porcelain WORKING_DIRECTORY ${PROJECT_SOURCE_DIR} OUTPUT_VARIABLE GIT_PORCELAIN OUTPUT_STRIP_TRAILING_WHITESPACE)
++    set(GIT_HASH "6772983")
++    set(GIT_PORCELAIN "V198 compiler compatibility")
+     if (NOT GIT_PORCELAIN STREQUAL "")
+         set(GIT_PORCELAIN ",dirty")
+     endif()
+--- a/cmake/verstring.cmake
++++ b/cmake/verstring.cmake
+@@ -2,8 +2,8 @@
+ function(get_verstring OUTPUT)
+     find_package(Git)
+     string(TIMESTAMP PROJECT_DATE "(%d.%m.%Y)")
+-    execute_process(COMMAND ${GIT_EXECUTABLE} rev-parse --short HEAD WORKING_DIRECTORY ${PROJECT_SOURCE_DIR} OUTPUT_VARIABLE GIT_HASH OUTPUT_STRIP_TRAILING_WHITESPACE)
+-    execute_process(COMMAND ${GIT_EXECUTABLE} status --porcelain WORKING_DIRECTORY ${PROJECT_SOURCE_DIR} OUTPUT_VARIABLE GIT_PORCELAIN OUTPUT_STRIP_TRAILING_WHITESPACE)
++    set(GIT_HASH "cf4b8f9+P4000V205")
++    set(GIT_PORCELAIN "V198 overlay")
+     if (NOT GIT_PORCELAIN STREQUAL "")
+         set(GIT_PORCELAIN ",dirty")
+     endif()
+@@ -12,6 +12,6 @@
+ 
+ function(get_git_sha OUTPUT)
+     find_package(Git)
+-    execute_process(COMMAND ${GIT_EXECUTABLE} rev-parse HEAD WORKING_DIRECTORY ${PROJECT_SOURCE_DIR} OUTPUT_VARIABLE GIT_HASH OUTPUT_STRIP_TRAILING_WHITESPACE)
++    set(GIT_HASH "cf4b8f9f4b5349b499abf80d1bec1082139e9bca+P4000V205")
+     set(${OUTPUT} "${GIT_HASH}" PARENT_SCOPE)
+ endfunction(get_git_sha)
+--- a/include/M68k.h
++++ b/include/M68k.h
+@@ -123,6 +123,10 @@
+     uint32_t JIT_SOFTFLUSH_THRESH;
+     uint32_t JIT_CONTROL;
+     uint32_t JIT_CONTROL2;
++#ifdef PISTORM4000
++    uint32_t P4000_pc;
++    uint32_t P4000_kind;
++#endif
+ };
+ 
+ #define JCCB_SOFT               0
+--- a/src/M68k_Translator.c
++++ b/src/M68k_Translator.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ /*
+     Copyright © 2019 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -151,6 +154,20 @@
+     uint32_t *ptr = arm_ptr;
+     uint16_t opcode = cache_read_16(ICACHE, (uint32_t)(uintptr_t)*m68k_ptr);
+     uint8_t group = opcode >> 12;
++#ifdef PISTORM4000
++    /* Publish live SR and the ORIGINAL 68k operation before generated code.
++     * In particular CAS_UNSAFE cannot become an unclassified ordinary store. */
++    RA_FlushCC(&ptr);
++    uint8_t pctx = RA_GetCTX(&ptr);
++    uint8_t ptmp = RA_AllocARMRegister(&ptr);
++    uint32_t ppc = (uint32_t)(uintptr_t)*m68k_ptr;
++    *ptr++ = mov_immed_u16(ptmp, ppc & 0xffffu, 0);
++    *ptr++ = movk_immed_u16(ptmp, ppc >> 16, 1);
++    *ptr++ = str_offset(pctx, ptmp, __builtin_offsetof(struct M68KState, P4000_pc));
++    *ptr++ = mov_immed_u16(ptmp, p4000_classify_m68k(opcode), 0);
++    *ptr++ = str_offset(pctx, ptmp, __builtin_offsetof(struct M68KState, P4000_kind));
++    RA_FreeARMRegister(&ptr, ptmp);
++#endif
+ 
+     if (debug > 2)
+     {
+@@ -922,3 +939,20 @@
+     va_end(v);
+     return ptr;
+ }
++
++#ifdef PISTORM4000
++/* Called only after the RESET JIT unit returned to the dispatcher. */
++void p4000_flush_jit_after_reset(void)
++{
++    struct Node *node;
++    while((node=REMHEAD(&LRU))) {
++        struct M68KTranslationUnit *unit=(void *)((uintptr_t)node-
++            __builtin_offsetof(struct M68KTranslationUnit,mt_LRUNode));
++        REMOVE(&unit->mt_HashNode);tlsf_free(jit_tlsf,unit);
++    }
++    __m68k_state->JIT_UNIT_COUNT=0;
++    __m68k_state->JIT_CACHE_FREE=tlsf_get_free_size(jit_tlsf);
++    cache_invalidate_all(ICACHE);M68K_ResetReturnStack();
++    __asm__ volatile("msr tpidr_el1,%0"::"r"(UINT64_MAX):"memory");
++}
++#endif
+--- a/src/M68k_LINE4.c
++++ b/src/M68k_LINE4.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ /*
+     Copyright © 2019 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -3045,9 +3048,12 @@
+ {
+     void ps_pulse_reset();
+ 
++#ifdef PISTORM4000
++    p4000_request_reset(); /* Return from this JIT unit before freeing code. */
++#else
+     struct Size sz = get_display_size();
+     init_display(sz, NULL, NULL);
+-
+     ps_pulse_reset();
+-}
+ #endif
++}
++#endif
+--- a/src/aarch64/vectors.c
++++ b/src/aarch64/vectors.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ /*
+     Copyright © 2019 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -296,6 +299,11 @@
+ #include <boards.h>
+ 
+ int board_idx;
++#ifdef PISTORM4000
++static uint16_t config_base;
++static bool config_low_seen;
++void p4000_config_reset(void) { config_base=0;config_low_seen=false; }
++#endif
+ struct ExpansionBoard **board;
+ 
+ uint32_t rom_mapped = 0;
+@@ -323,6 +331,21 @@
+ int block_c0;
+ extern int zorro_disable;
+ 
++#ifdef PISTORM4000
++/* Side-effect-free route test. These ranges/options have virtual/shadow
++ * semantics above the physical protocol; TAS must not bypass those effects. */
++int p4000_tas_physical_address(uint32_t far)
++{
++    if(move_slow_to_chip || far==0xdeadbeef) return 0;
++    if(block_c0 && far>=0xc00000 && far<=0xc7ffff) return 0;
++    if(rom_mapped && overlay && far<0x80000) return 0;
++    if(far>=0xe80000 && far<=0xe8ffff) return 0;
++    if(far>=0xff000000u && far<=0xff00ffffu) return 0;
++    if(far>=0xbfd000 && far<=0xbfffff) return 0;
++    if(far>=0xdff000 && far<=0xdfffff) return 0;
++    return 1;
++}
++#endif
+ int SYSWriteValToAddr(uint64_t value, uint64_t value2, int size, uint64_t far)
+ {
+     D(kprintf("[JIT:SYS] SYSWriteValToAddr(0x%x, %d, %p)\n", value, size, far));
+@@ -335,6 +358,9 @@
+         far &= 0xffffffff;
+     }
+ 
++#ifdef PISTORM4000
++    if (far > UINT32_MAX) p4000_unsupported("non-canonical physical address");
++#endif
+     if (far == INTENA) {
+         if (value & 0x8000) {
+             INT_shadow.INTENA |= value & 0x7fff;
+@@ -373,9 +399,11 @@
+         kprintf("Z3 write access with far %08x, size %d, value %08x\n", far, size, value);
+     }
+ 
++#ifndef PISTORM4000
+     if (far >= 0x1000000) {
+         return 1; // Unmapped Z3 address
+     }
++#endif
+ 
+     if (far == CIAAPRA && size == 1) {
+         if ((value & 1) != overlay) {
+@@ -413,8 +441,25 @@
+         }
+     }
+ 
++#ifdef PISTORM4000
++    while(board[board_idx] && !board[board_idx]->enabled) board_idx++;
++    if(!zorro_disable && board[board_idx] &&
++       p4000_a4000_virtual_config((uint32_t)far,board[board_idx]->is_z3))
++#else
+     if (!zorro_disable && far >= 0xe80000 && far <= 0xe8ffff && board[board_idx])
+-    {
++#endif
++    {
++#ifdef PISTORM4000
++        int action=p4000_a4000_config_write((uint32_t)far,(unsigned)size,value,
++                                             &config_base,&config_low_seen);
++        if(action<0) p4000_unsupported("unsupported Z3 configuration write sequence");
++        if(action==P4000_CONFIG_MAP) {
++            struct ExpansionBoard candidate=*board[board_idx];
++            candidate.map_base=(uint32_t)config_base<<16;
++            candidate.map(&candidate);
++            board[board_idx]->map_base=candidate.map_base;board_idx++;
++        } else if(action==P4000_CONFIG_SHUTUP) board_idx++;
++#else
+         if (board[board_idx]->is_z3)
+         {
+             if (far == 0xe80044) {
+@@ -436,6 +481,7 @@
+             board_idx++;
+         }
+  
++#endif
+         return 1;
+     }
+ 
+@@ -493,6 +539,7 @@
+         far &= 0xffffffff;
+     }
+ 
++#ifndef PISTORM4000
+     if (far >= 0x1000000) {
+         // Unmapped Z3 address
+ 
+@@ -525,12 +572,26 @@
+         return 1;
+     }
+ 
++#endif
++#ifdef PISTORM4000
++    if (far > UINT32_MAX) p4000_unsupported("non-canonical physical address");
++#endif
+     if ((far >= 0xc00000 && far <= 0xc7ffff) && block_c0)
+     {
+         *value = 0;
+         return 1;
+     }
+ 
++#ifdef PISTORM4000
++    while(board[board_idx] && !board[board_idx]->enabled) board_idx++;
++    if(!zorro_disable && board[board_idx] &&
++       p4000_a4000_virtual_config((uint32_t)far,board[board_idx]->is_z3)) {
++        if(p4000_a4000_config_read(board[board_idx]->rom_file,board[board_idx]->rom_size,
++            (uint32_t)far,(unsigned)size,value,value2))
++            p4000_unsupported("virtual Z3 config read span");
++        return 1;
++    }
++#else
+     if (!zorro_disable && far >= 0xe80000 && far <= 0xe8ffff && size == 1)
+     {
+         while(board[board_idx] && !board[board_idx]->enabled) {
+@@ -547,6 +608,7 @@
+         }
+     }
+ 
++#endif
+     if (rom_mapped && overlay)
+     {
+         if (far < 0x80000)
+@@ -2171,7 +2233,16 @@
+     {
+         int writeFault = (esr & (1 << 6)) != 0;
+ 
++#ifdef PISTORM4000
++        if(p4000_try_tas_fault(ctx,elr,spsr,esr,far)) handled=1;
++        else {
++        p4000_fault_enter(spsr,elr);
++#endif
+         handled = writeFault ? SYSPageFaultWriteHandler(vector, ctx, elr, spsr, esr, far) : SYSPageFaultReadHandler(vector, ctx, elr, spsr, esr, far);
++#ifdef PISTORM4000
++        p4000_fault_leave();
++        }
++#endif
+     }
+     else if ((vector & 0x1ff) == 0x00 && (esr & 0xf8000000) == 0x80000000)
+     {
+--- a/src/cache.c
++++ b/src/cache.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include "config.h"
+ #include "tlsf.h"
+ #include "support.h"
+@@ -197,7 +200,7 @@
+     }
+ }
+ 
+-uint128_t cache_read_128(enum CacheType type, uint32_t address)
++static uint128_t p4000_impl_cache_read_128(enum CacheType type, uint32_t address)
+ {
+     struct Cache *cache = (type == ICACHE) ? IC : DC;
+     const uint32_t tag = GET_TAG(address);
+@@ -292,7 +295,7 @@
+     return data;
+ }
+ 
+-uint64_t cache_read_64(enum CacheType type, uint32_t address)
++static uint64_t p4000_impl_cache_read_64(enum CacheType type, uint32_t address)
+ {
+     struct Cache *cache = (type == ICACHE) ? IC : DC;
+     const uint32_t tag = GET_TAG(address);
+@@ -423,7 +426,7 @@
+     return data;
+ }
+ 
+-uint32_t cache_read_32(enum CacheType type, uint32_t address)
++static uint32_t p4000_impl_cache_read_32(enum CacheType type, uint32_t address)
+ {
+     struct Cache *cache = (type == ICACHE) ? IC : DC;
+     const uint32_t tag = GET_TAG(address);
+@@ -531,7 +534,7 @@
+     return data;
+ }
+ 
+-uint16_t cache_read_16(enum CacheType type, uint32_t address)
++static uint16_t p4000_impl_cache_read_16(enum CacheType type, uint32_t address)
+ {
+     struct Cache *cache = (type == ICACHE) ? IC : DC;
+     const uint32_t tag = GET_TAG(address);
+@@ -624,7 +627,7 @@
+     return data;
+ }
+ 
+-uint8_t cache_read_8(enum CacheType type, uint32_t address)
++static uint8_t p4000_impl_cache_read_8(enum CacheType type, uint32_t address)
+ {
+     struct Cache *cache = (type == ICACHE) ? IC : DC;
+     const uint32_t tag = GET_TAG(address);
+@@ -1282,3 +1285,63 @@
+     return 1;
+ }
+ 
++
++uint8_t cache_read_8(enum CacheType type, uint32_t address)
++{
++#ifdef PISTORM4000
++    int old=p4000_cache_context_enter(type==ICACHE);
++#endif
++    uint8_t value=p4000_impl_cache_read_8(type,address);
++#ifdef PISTORM4000
++    p4000_cache_context_leave(old);
++#endif
++    return value;
++}
++
++uint16_t cache_read_16(enum CacheType type, uint32_t address)
++{
++#ifdef PISTORM4000
++    int old=p4000_cache_context_enter(type==ICACHE);
++#endif
++    uint16_t value=p4000_impl_cache_read_16(type,address);
++#ifdef PISTORM4000
++    p4000_cache_context_leave(old);
++#endif
++    return value;
++}
++
++uint32_t cache_read_32(enum CacheType type, uint32_t address)
++{
++#ifdef PISTORM4000
++    int old=p4000_cache_context_enter(type==ICACHE);
++#endif
++    uint32_t value=p4000_impl_cache_read_32(type,address);
++#ifdef PISTORM4000
++    p4000_cache_context_leave(old);
++#endif
++    return value;
++}
++
++uint64_t cache_read_64(enum CacheType type, uint32_t address)
++{
++#ifdef PISTORM4000
++    int old=p4000_cache_context_enter(type==ICACHE);
++#endif
++    uint64_t value=p4000_impl_cache_read_64(type,address);
++#ifdef PISTORM4000
++    p4000_cache_context_leave(old);
++#endif
++    return value;
++}
++
++uint128_t cache_read_128(enum CacheType type, uint32_t address)
++{
++#ifdef PISTORM4000
++    int old=p4000_cache_context_enter(type==ICACHE);
++#endif
++    uint128_t value=p4000_impl_cache_read_128(type,address);
++#ifdef PISTORM4000
++    p4000_cache_context_leave(old);
++#endif
++    return value;
++}
+--- a/src/aarch64/start.c
++++ b/src/aarch64/start.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ /*
+     Copyright © 2019 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -541,7 +544,11 @@
+     int recalc_checksum = 0;
+     int buptest = 0;
+     int bupiter = 5;
++#ifdef PISTORM4000
++    vid_memory = 0; /* Guest RTG is unqualified; host HDMI uses a high alias. */
++#else
+     vid_memory = 16;
++#endif
+ #endif
+ 
+     /* Enable caches and cache maintenance instructions from EL0 */
+@@ -586,6 +593,10 @@
+                 extern uint32_t use_2slot;
+                 use_2slot = 0;
+             }
++#endif
++#ifdef PISTORM4000
++            if(!p4000_a4000_bootargs(prop->op_value))
++                p4000_unsupported("A4000 profile rejects legacy RAM/RTG aliases");
+ #endif
+             fast_page0 = !!find_token(prop->op_value, "fast_page_zero");
+ 
+@@ -829,6 +840,30 @@
+         At this place we have local memory manager but no MMU set up yet. 
+         Nevertheless, attempt to copy initrd image to safe location since it is not guarded in RAM
+     */
++#ifdef PISTORM4000
++    e = dt_find_node("/chosen");
++    if (e) {
++        of_property_t *first = dt_find_property(e, "linux,initrd-start");
++        of_property_t *last = dt_find_property(e, "linux,initrd-end");
++        if (first && last && first->op_length == last->op_length &&
++            (first->op_length == 4 || first->op_length == 8)) {
++            unsigned index = first->op_length / 4u - 1u;
++            const uint32_t *a = first->op_value, *b = last->op_value;
++            uintptr_t start = BE32(a[index]), end = BE32(b[index]);
++            if ((!index || (!a[0] && !b[0])) && start && end > start &&
++                end <= 0x20000000u && end - start <= P4000_BOOT_MAX) {
++                initramfs_size = end - start;
++                initramfs_loc = tlsf_malloc(tlsf, initramfs_size);
++                if (initramfs_loc)
++                    memcpy(initramfs_loc, (void *)(0xffffff9000000000ull + start), initramfs_size);
++                else initramfs_size = 0;
++            }
++        }
++    }
++    /* An absent or invalid bundle leaves the descriptor zero. The GPIO
++       binder holds the physical FPGA in reset before reporting the error. */
++    p4000_boot_decode(initramfs_loc, initramfs_size, &p4000_cold_image);
++#else
+     e = dt_find_node("/chosen");
+ 
+     if (e)
+@@ -850,12 +885,25 @@
+         }
+     }
+ 
++#endif
+     /* Prepare MMU */
+     mmu_init();
+ 
+     /* Setup platform (peripherals etc) */
+     platform_init();
+ 
++#ifdef PISTORM4000
++    /* platform_init has already configured and qualified the T8. Preserve
++       only the optional user ROM for the existing upstream Kickstart path. */
++    initramfs_size = p4000_cold_image.rom_bytes;
++    if (initramfs_size)
++        memmove(initramfs_loc, p4000_cold_image.rom, initramfs_size);
++    else if (initramfs_loc) {
++        tlsf_free(tlsf, initramfs_loc);
++        initramfs_loc = NULL;
++    }
++    p4000_cold_image = (struct p4000_boot_image){0};
++#else
+     /* Test if the image begins with gzip header. If yes, then this is the firmware blob */
+     if (initramfs_size != 0 && ((uint8_t *)initramfs_loc)[0] == 0x1f && ((uint8_t *)initramfs_loc)[1] == 0x8b)
+     {
+@@ -924,6 +972,7 @@
+     ps_efinix_load(firmware_file, firmware_size);
+ #endif
+ 
++#endif
+     /* Setup debug console on serial port */
+     setup_serial();
+ 
+@@ -1019,9 +1068,16 @@
+                     }
+                 }
+ 
++#ifdef PISTORM4000
++                p4000_map_cpu_ram(&sys_memory[block]);
++#else
+                 mmu_map(sys_memory[block].mb_Base, sys_memory[block].mb_Base, size,
+                         MMU_ACCESS | MMU_ISHARE | MMU_ATTR_CACHED, 0);
+-
++#endif
++
++#ifdef PISTORM4000
++                size=sys_memory[block].mb_Size;
++#endif
+                 if (sys_memory[block].mb_Base + size > top_of_ram)
+                 {
+                     top_of_ram = sys_memory[block].mb_Base + size;
+@@ -1038,6 +1094,9 @@
+             mmu_map(vid_base, vid_base, vid_memory * 1024*1024, MMU_ACCESS | MMU_OSHARE | MMU_ALLOW_EL0 | MMU_ATTR_WRITETHROUGH, 0);
+         }
+ 
++#ifdef PISTORM4000
++        p4000_require_cpu_ram();
++#endif
+         mmu_map(kernel_new_loc + (KERNEL_SYS_PAGES << 21), 0xffffffe000000000, KERNEL_JIT_PAGES << 21, MMU_ACCESS | MMU_ISHARE | MMU_ATTR_CACHED, 0);
+         mmu_map(kernel_new_loc + (KERNEL_SYS_PAGES << 21), 0xfffffff000000000, KERNEL_JIT_PAGES << 21, MMU_ACCESS | MMU_ISHARE | MMU_ALLOW_EL0 | MMU_READ_ONLY | MMU_ATTR_CACHED, 0);
+ 
+@@ -1750,6 +1809,17 @@
+ "       mrs     x0, TPIDRRO_EL0             \n"
+ "       mrs     x2, TPIDR_EL1               \n"
+ 
++#ifdef PISTORM4000
++"       adrp    x10, p4000_reset_pending     \n"
++"       ldr     w10, [x10, :lo12:p4000_reset_pending] \n"
++"       cbz     w10, 98f                    \n"
++"       bl      M68K_SaveContext            \n"
++"       bl      p4000_finish_reset          \n"
++"       mrs     x0, TPIDRRO_EL0              \n"
++"       bl      M68K_LoadContext            \n"
++"       b       1b                          \n"
++"98:                                        \n"
++#endif
+ "       ldr     w10, [x0, #%[intreq]]       \n"     // Interrupt request (either from ARM, ARM_err or IPL) is pending
+ "       cbnz    w10, 9f                     \n"
+ 
+@@ -1889,6 +1959,15 @@
+ 
+ #ifdef PISTORM
+ "9:                                         \n"
++#ifdef PISTORM4000
++"       bl      M68K_SaveContext             \n"
++"       mrs     x0, TPIDRRO_EL0              \n"
++"       bl      p4000_dispatch_pending      \n"
++"       mrs     x0, TPIDRRO_EL0              \n"
++"       bl      M68K_LoadContext             \n"
++"       mov     x2, #-1                      \n"
++"       b       99b                          \n"
++#endif
+ "       ldrb    w10, [x0, #%[err]]          \n" // If INT.ARM_err is set then it is serror, map it to NMI
+ "       cbz     w10, 991f                   \n"
+ "       strb    wzr, [x0, #%[err]]          \n"
+@@ -2200,6 +2279,9 @@
+     asm volatile("msr TPIDRRO_EL0, %0"::"r"(&__m68k));
+ 
+     /* Start M68k now */
++#ifdef PISTORM4000
++    p4000_guest_start();
++#endif
+     MainLoop();
+ 
+     asm volatile("mrs %0, CNTPCT_EL0":"=r"(t2));
+--- a/src/aarch64/mmu.c
++++ b/src/aarch64/mmu.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ /*
+     Copyright © 2020 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -69,8 +72,12 @@
+             }
+ 
+             /* Decrease the size of memory block by 2MB */
++#ifdef PISTORM4000
++            uintptr_t mmu_ploc=p4000_take_mmu_pool(&sys_memory[block_top]);
++#else
+             sys_memory[block_top].mb_Size -= (1 << 21);
+             uintptr_t mmu_ploc = sys_memory[block_top].mb_Base + sys_memory[block_top].mb_Size;
++#endif
+             
+             /* Update reg property */
+             for (int block=0; block < block_count; block++)
+@@ -234,7 +241,13 @@
+         int block_size = 4 * (size_cells + address_cells);
+         int block_count = p->op_length / block_size;
+ 
++#ifdef PISTORM4000
++        if(block_count!=1) p4000_unsupported("Pi3A+ requires one contiguous RAM bank");
++        sys_memory = tlsf_malloc(tlsf, (1 + block_count) * sizeof(*sys_memory));
++        if(!sys_memory) p4000_unsupported("RAM bank table allocation failed");
++#else
+         sys_memory = tlsf_malloc(tlsf, (1 + block_count) * block_size);
++#endif
+         for (int block=0; block < block_count; block++)
+         {
+             uintptr_t addr = 0;
+--- a/src/ExecutionLoop.c
++++ b/src/ExecutionLoop.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include <M68k.h>
+ #include <support.h>
+ #include <config.h>
+@@ -140,12 +143,24 @@
+     while(1)
+     {   
+         /* Load m68k context and last used PC counter into temporary register */ 
++#ifdef PISTORM4000
++        if(p4000_reset_pending) {
++            M68K_SaveContext(ctx);p4000_finish_reset();
++            M68K_LoadContext(getCTX());continue;
++        }
++#endif
+         LastPC = getLastPC();
+         ctx = getCTX();
+ 
+         /* If (unlikely) there was interrupt pending, check if it needs to be processed */
+         if (unlikely(ctx->INT32 != 0))
+         {
++#ifdef PISTORM4000
++            M68K_SaveContext(ctx);
++            p4000_dispatch_pending(ctx);
++            M68K_LoadContext(getCTX());
++            LastPC=(void *)(uintptr_t)~0u;
++#else
+             uint32_t SR, SRcopy;
+             int level = 0;
+             uint32_t vector;
+@@ -252,6 +267,7 @@
+             }
+ 
+             /* All interrupts masked or new PC loaded and stack swapped, continue with code execution */
++#endif
+         }
+ 
+         /* Check if JIT cache is enabled */
+--- a/src/raspi/start_rpi64.c
++++ b/src/raspi/start_rpi64.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ /*
+     Copyright © 2019 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -313,8 +316,13 @@
+ 
+     if (base_vcmem && size_vcmem)
+     {
++#ifdef PISTORM4000
++        mmu_map((uintptr_t)base_vcmem,P4000_KERNEL_PHYSICAL_ALIAS+(uintptr_t)base_vcmem,
++                size_vcmem,MMU_ACCESS|MMU_OSHARE|MMU_ATTR_WRITETHROUGH,0);
++#else
+         mmu_map((uintptr_t)base_vcmem, (uintptr_t)base_vcmem, size_vcmem,
+                 MMU_ACCESS | MMU_OSHARE | MMU_ALLOW_EL0 | MMU_ATTR_WRITETHROUGH, 0);
++#endif
+     }
+ 
+     display_logo();
+@@ -325,6 +333,7 @@
+ 
+     block_c0 = 0;
+ 
++#ifndef PISTORM4000
+     ps_write_8(0xde1000, 0);
+     if (ps_read_8(0xde1000) & 0x80)
+     {
+@@ -341,6 +350,7 @@
+         }
+     }
+ #endif
++#endif
+ 
+     //*(volatile uint32_t *)0xf3000034 = LE32((7680000) | 0x30000000);
+ }
+--- a/src/raspi/support_rpi.c
++++ b/src/raspi/support_rpi.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ /*
+     Copyright © 2019 Michal Schulz <michal.schulz@gmx.de>
+     https://github.com/michalsc
+@@ -395,7 +398,11 @@
+     _base &= ~0xc0000000;
+ 
+     if (framebuffer)
++#ifdef PISTORM4000
++        *framebuffer=(void *)(P4000_KERNEL_PHYSICAL_ALIAS+(uintptr_t)_base);
++#else
+         *framebuffer = (void*)(intptr_t)_base;
++#endif
+ 
+     if (pitch)
+         *pitch = _pitch;
+--- a/src/boards/z2ram.c
++++ b/src/boards/z2ram.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include <boards.h>
+ #include <mmu.h>
+ #include <A64.h>
+@@ -54,6 +57,9 @@
+ 
+ static void init()
+ {
++#ifdef PISTORM4000
++    board.enabled=0;return; /* Pi-private memory is not ZorroII DMA RAM. */
++#endif
+     of_node_t *e = NULL;
+ 
+     kprintf("[BOOT] Initlializing Z2 RAM expansion\n");
+--- a/src/boards/sdcard.c
++++ b/src/boards/sdcard.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include <boards.h>
+ #include <mmu.h>
+ #include <A64.h>
+@@ -14,6 +17,9 @@
+ static void map(struct ExpansionBoard *board)
+ {
+     kprintf("[BOARD] Mapping ZIII sdcard board at address %08x\n", board->map_base);
++#ifdef PISTORM4000
++    p4000_require_virtual_map(board,board->rom_size);
++#endif
+     mmu_map(mmu_virt2phys((uintptr_t)board->rom_file), board->map_base, board->rom_size, MMU_ACCESS | MMU_ISHARE | MMU_ALLOW_EL0 | MMU_READ_ONLY | MMU_ATTR_CACHED, 0);
+ }
+ 
+--- a/src/boards/emmc.c
++++ b/src/boards/emmc.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include <boards.h>
+ #include <mmu.h>
+ #include <A64.h>
+@@ -14,6 +17,9 @@
+ static void map(struct ExpansionBoard *board)
+ {
+     kprintf("[BOARD] Mapping ZIII emmc board at address %08x\n", board->map_base);
++#ifdef PISTORM4000
++    p4000_require_virtual_map(board,board->rom_size);
++#endif
+     mmu_map(mmu_virt2phys((uintptr_t)board->rom_file), board->map_base, board->rom_size, MMU_ACCESS | MMU_ISHARE | MMU_ALLOW_EL0 | MMU_READ_ONLY | MMU_ATTR_CACHED, 0);
+ }
+ 
+--- a/src/boards/68040.c
++++ b/src/boards/68040.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include <boards.h>
+ #include <mmu.h>
+ #include <A64.h>
+@@ -14,6 +17,9 @@
+ static void map(struct ExpansionBoard *board)
+ {
+     kprintf("[BOARD] Mapping ZIII 68040 support board at address %08x\n", board->map_base);
++#ifdef PISTORM4000
++    p4000_require_virtual_map(board,board->rom_size);
++#endif
+     mmu_map(mmu_virt2phys((uintptr_t)board->rom_file), board->map_base, board->rom_size, MMU_ACCESS | MMU_ISHARE | MMU_ALLOW_EL0 | MMU_READ_ONLY | MMU_ATTR_CACHED, 0);
+ }
+ 
+--- a/src/boards/unicam.c
++++ b/src/boards/unicam.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include <boards.h>
+ #include <mmu.h>
+ #include <A64.h>
+@@ -14,6 +17,9 @@
+ static void map(struct ExpansionBoard *board)
+ {
+     kprintf("[BOARD] Mapping ZIII unicam support board at address %08x\n", board->map_base);
++#ifdef PISTORM4000
++    p4000_require_virtual_map(board,board->rom_size);
++#endif
+     mmu_map(mmu_virt2phys((uintptr_t)board->rom_file), board->map_base, board->rom_size, MMU_ACCESS | MMU_ISHARE | MMU_ALLOW_EL0 | MMU_READ_ONLY | MMU_ATTR_CACHED, 0);
+ }
+ 
+--- a/src/boards/devicetree.c
++++ b/src/boards/devicetree.c
+@@ -1,3 +1,6 @@
++#ifdef PISTORM4000
++#include "p4000_upstream_api.h"
++#endif
+ #include <boards.h>
+ #include <mmu.h>
+ #include <A64.h>
+@@ -15,6 +18,12 @@
+ */
+ 
+ struct fdt_header *fdt_base;
++#ifdef PISTORM4000
++void p4000_release_fdt_after_reset(void)
++{
++    if(fdt_base) { tlsf_free(tlsf,fdt_base);fdt_base=NULL; }
++}
++#endif
+ static char *strings;
+ static uint32_t strings_len;
+ static uint32_t *data;
+@@ -26,6 +35,9 @@
+     while ((sizeof(uint32_t) * (data_len + 1)) > allocated_len)
+     {
+         uint32_t *new_data = tlsf_malloc(tlsf, allocated_len + 4096);
++#ifdef PISTORM4000
++        if(!new_data) p4000_unsupported("FDT growth allocation failed");
++#endif
+         memcpy(new_data, data, allocated_len);
+         tlsf_free(tlsf, data);
+         data = new_data;
+@@ -40,6 +52,9 @@
+     while ((sizeof(uint32_t) * (data_len + count)) > allocated_len)
+     {
+         uint32_t *new_data = tlsf_malloc(tlsf, allocated_len + 4096);
++#ifdef PISTORM4000
++        if(!new_data) p4000_unsupported("FDT growth allocation failed");
++#endif
+         memcpy(new_data, data, allocated_len);
+         tlsf_free(tlsf, data);
+         data = new_data;
+@@ -82,6 +97,9 @@
+         int str_len = strlen(str) + 1;
+         strings = tlsf_realloc(tlsf, strings, str_len + strings_len);
+         idx = strings_len;
++#ifdef PISTORM4000
++        if(!strings) p4000_unsupported("FDT strings allocation failed");
++#endif
+         memcpy(&strings[strings_len], str, str_len);
+         strings_len = strings_len + str_len;
+     }
+@@ -104,10 +122,23 @@
+         if (idx == -1)
+             idx = add_string(prop->op_name);
+ 
++#ifdef PISTORM4000
++        if(node==dt_find_node("/memory") && !strcmp(prop->op_name,"reg")) {
++            uint32_t cells[4];unsigned count;
++            unsigned ac=dt_get_property_value_u32(node,"#address-cells",1,TRUE);
++            unsigned sc=dt_get_property_value_u32(node,"#size-cells",1,TRUE);
++            if(p4000_a4000_fdt_ram(ac,sc,cells,&count))
++                p4000_unsupported("unsupported FDT memory cell format");
++            for(unsigned i=0;i<count;i++) cells[i]=BE32(cells[i]);
++            put_word(FDT_PROP);put_word(count*4);put_word(idx);put_words(cells,count);
++        } else
++#endif
++        {
+         put_word(FDT_PROP);
+         put_word(prop->op_length);
+         put_word(idx);
+         put_words((uint32_t *)prop->op_value, (prop->op_length + 3) >> 2);
++        }
+ 
+         prop = prop->op_next;
+     }
+@@ -128,6 +159,9 @@
+     struct fdt_header fdt = *fdt_orig;
+ 
+     data = tlsf_malloc(tlsf, 262144);
++#ifdef PISTORM4000
++    if(!data) p4000_unsupported("FDT initial allocation failed");
++#endif
+     allocated_len = 262144;
+     data_len = 0;
+     strings_len = 0;
+@@ -145,6 +179,9 @@
+     fdt.totalsize += strings_len + data_len * sizeof(uint32_t);
+ 
+     fdt_base = tlsf_malloc_aligned(tlsf, (fdt.totalsize + 4095) & ~4095, 4096);
++#ifdef PISTORM4000
++    if(!fdt_base) p4000_unsupported("FDT aligned allocation failed");
++#endif
+     *fdt_base = fdt;
+     fdt_base->off_mem_rsvmap = sizeof(struct fdt_header);
+ 
+@@ -171,6 +208,9 @@
+     build_fdt();
+ 
+     kprintf("[BOARD] Mapping ZIII devicetree board at address %08x\n", board->map_base);
++#ifdef PISTORM4000
++    p4000_require_virtual_map(board,board->rom_size+((fdt_base->totalsize+4095)&~4095u));
++#endif
+     mmu_map(mmu_virt2phys((uintptr_t)board->rom_file), board->map_base, board->rom_size, MMU_ACCESS | MMU_ISHARE | MMU_ALLOW_EL0 | MMU_READ_ONLY | MMU_ATTR_CACHED, 0);
+     mmu_map(mmu_virt2phys((uintptr_t)fdt_base), board->map_base + board->rom_size, (fdt_base->totalsize + 4095) & ~4095, MMU_ACCESS | MMU_ISHARE | MMU_ALLOW_EL0 | MMU_READ_ONLY | MMU_ATTR_CACHED, 0);
+ }

@@ -1,0 +1,47 @@
+PISTORM4000 V210 HOLD — UWAGI PRODUKCYJNE / ZAPYTANIE OFERTOWE
+SHA256 źródłowej PCB: b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f
+Audyt geometrii: PASS_GEOMETRY_11_VIPPO_PROCESS_REQUIREMENTS. Wymagana akceptacja CAM dla konkretnego zamówienia.
+
+Wyłącznie Amiga 4000 Desktop Rev.B. Zachować dostarczony obrys A3660 (206.8909 × 97.9934 mm
+po osi konturu), pozycję/orientację/otwory KEL 200 i pozycję RPi 3A+.
+Wszystkie 200 środki padów KEL są identyczne z oryginalnymi Gerberami A3660 użytkownika.
+Nie wyrównywać odziedziczonego nieregularnego rastra. Szczelina domknięcia oryginalnego
+konturu 0.0397 mm była już zamknięta w zatwierdzonej PCB; gabaryty są zachowane.
+Zasilanie+5 V wyłącznie przez KEL.
+
+SZEŚĆ WARSTW: F.Cu / In1.Cu / In2.Cu / In3.Cu / In4.Cu / B.Cu.
+Funkcje: sygnały / GND / sygnały+zasilanie / sygnały+zasilanie / GND / sygnały.
+JLC06161H-3313E, FR-4 nominalnie 1.6 mm; WYMAGANA grubość gotowa 1.50–1.76 mm.
+Miedź zewnętrzna 0.035 mm; cztery warstwy wewnętrzne po 0.0152 mm.
+Dielektryki od góry:3313 0.0994 mm(Er4.1); rdzeń 0.1000 mm(Er4.6);
+7628 0.2104 mm(Er4.4) + rdzeń bez miedzi 0.7000 mm(Er4.6) + 7628 0.2104 mm(Er4.4);
+rdzeń 0.1000 mm(Er4.6);3313 0.0994 mm(Er4.1). Suma wpisów producenta 1.6504 mm;
+potwierdzić konwencję grubości nominalnej/gotowej. Nie zmieniać stosu warstw ani nie
+deklarować niezatwierdzonych tolerancji impedancji. Wybrano stos warstw; nie deklaruje
+się zamówienia ani certyfikacji impedancji kontrolowanej. Wykończenie ENIG.
+Zielona soldermaska OBU stron; biały opis OBU stron. Pasta/szablon to osobne dane
+montażowe, niewłączone do ZIP przeznaczonego wyłącznie do produkcji gołej PCB.
+
+Wszystkie 200 otwory kontaktowe J400: ŚREDNICA GOTOWA>=0.80 mm. Nominalne 0.80 mm
+w CAD nie gwarantuje minimum przy standardowej ujemnej tolerancji JLC.
+Wymagana indywidualna akceptacja CAM. EXT/JTAG1: gotowy PTH nominalnie 1.10 mm;
+adaptacja projektowa do tolerancji JLC+0.13/-0.08 mm. Pierścienie nominalne:
+EXT 0.35 mm; JTAG1 0.30 mm. Nie modyfikować KEL ani otworów mechanicznych.
+
+JEDENAŚCIE PRZELOTEK W PADACH: WYPEŁNIĆ ŻYWICĄ, ZAMKNĄĆ MIEDZIĄ I WYRÓWNAĆ.
+Samo przykrycie/zatkanie soldermaską nie spełnia wymagania. Sześć przelotek
+termicznych U12/U13, dwie U29 i trzy sygnałowe U2. Dokładne UUID/współrzędne
+w manifestach CSV/JSON. Początek (0,0): natywnie X w prawo/Y w dół;
+Gerber/wiertła X w prawo/Y w górę. XGerber=XNative; YGerber=-YNative.
+Bez dodatkowego przesunięcia panelu lub początku pomocniczego.
+
+Pomiar tej PCB: najmniejsza ścieżka 0.1270 mm;
+najmniejsze wiertło przelotki 0.2000 mm; pad przelotki 0.4500 mm;
+najmniejszy nominalny pierścień przelotki 0.1250 mm.
+Rzeczywiste odstępy otworów/miedzi/krawędzi/maski: końcowy raport DFM o zgodnym SHA.
+Wykonać test ciągłości/izolacji względem dostarczonej netlisty. Nie produkować innej
+rewizji, nie odbijać lustrzanie miedzi ani nie zastępować VIPPO zwykłą soldermaską.
+Pakiet jest podstawą wyceny i przeglądu produkcyjnego; nie stanowi zlecenia produkcji.
+Źródła parametrów: https://jlcpcb.com/impedance
+https://jlcpcb.com/capabilities/pcb-capabilities/
+Rysunek KEL: https://www.kel.jp/files/user/product_design/assets/pdf/380_ext_19_en_0.pdf

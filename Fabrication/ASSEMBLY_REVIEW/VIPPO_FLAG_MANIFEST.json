@@ -1,0 +1,112 @@
+[
+  {
+    "uuid": "4255f919-3c3b-43ec-bdea-cdc48890c419",
+    "x_mm": 80.0,
+    "y_mm": 69.4,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "0dbfa0ca-472b-4604-b85e-e8c0574939d7",
+    "x_mm": 80.0,
+    "y_mm": 70.0,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "7e271e0d-16ce-465c-9649-1b2cf9974ba8",
+    "x_mm": 80.0,
+    "y_mm": 70.6,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "8a7c3d45-ecd1-59b1-ac52-7170bb02ad66",
+    "x_mm": 90.9,
+    "y_mm": 63.15,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "2e090f54-55b7-5385-bbe4-3144378bb6bb",
+    "x_mm": 90.9,
+    "y_mm": 63.8,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "b3c7cbe9-ab42-4a3d-a992-45d97f10a59e",
+    "x_mm": 96.0,
+    "y_mm": 69.4,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "ebd3e2f7-b523-49c8-b228-164e73302787",
+    "x_mm": 96.0,
+    "y_mm": 70.0,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "144e58db-600c-468a-96f9-899f3b691f4f",
+    "x_mm": 96.0,
+    "y_mm": 70.6,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_GND",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "fd711f39-651a-47ff-85b4-2ff788c3f228",
+    "x_mm": 120.1,
+    "y_mm": 29.925,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_PS42",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "936f47de-c592-4769-acfa-00dc8d16aad0",
+    "x_mm": 126.025,
+    "y_mm": 27.375,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_PS47",
+    "filled": true,
+    "capped": true
+  },
+  {
+    "uuid": "ecde4e76-039d-4aec-9070-011ccaca51a2",
+    "x_mm": 126.15,
+    "y_mm": 26.725,
+    "pad_mm": 0.45,
+    "drill_mm": 0.2,
+    "net": "P32SRC_PS46",
+    "filled": true,
+    "capped": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "result": "PASS",
+  "baseline_sha256": "fa3f8525fa295698113097bc300f9651922e33ac1a5d433867701442dc86e491",
+  "source_pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "mechanical_outline_exactly_preserved": true,
+  "edge_primitives": 12,
+  "edge_box_mm": [
+    206.8909,
+    97.9934
+  ],
+  "thickness_mm": 1.6,
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "B.Cu"
+  ],
+  "dedicated_ground_layers_no_other_tracks": true,
+  "unchanged_existing_footprint_placements": 232,
+  "identical_fixed_footprints": 232,
+  "added_footprints": [],
+  "relocations": {},
+  "inherited_pad_changes": {},
+  "all_other_pin_net_assignments_equal": true,
+  "fixed_KEL_contacts": 200,
+  "fixed_GPIO_contacts": 40,
+  "physical_enclosure_measurements": "pending"
+}

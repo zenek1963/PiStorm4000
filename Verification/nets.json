@@ -1,0 +1,4730 @@
+{
+  "source_pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "netlist_sha256": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+  "kicad": "10.0.8",
+  "net_count": 423,
+  "pad_count": 1334,
+  "issues": [],
+  "schematic_nets_missing_on_pcb": [],
+  "rows": [
+    {
+      "net": "KEL_5V_PIN014",
+      "native_pads": [
+        "J400.14",
+        "R375.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN015",
+      "native_pads": [
+        "J400.15",
+        "R376.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN018",
+      "native_pads": [
+        "J400.18",
+        "R377.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN019",
+      "native_pads": [
+        "J400.19",
+        "R378.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN022",
+      "native_pads": [
+        "J400.22",
+        "R379.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN023",
+      "native_pads": [
+        "J400.23",
+        "R380.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN026",
+      "native_pads": [
+        "J400.26",
+        "R381.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN027",
+      "native_pads": [
+        "J400.27",
+        "R382.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN094",
+      "native_pads": [
+        "J400.94",
+        "R383.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN095",
+      "native_pads": [
+        "J400.95",
+        "R384.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN098",
+      "native_pads": [
+        "J400.98",
+        "R385.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN099",
+      "native_pads": [
+        "J400.99",
+        "R386.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN102",
+      "native_pads": [
+        "J400.102",
+        "R387.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN103",
+      "native_pads": [
+        "J400.103",
+        "R388.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN106",
+      "native_pads": [
+        "J400.106",
+        "R389.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN107",
+      "native_pads": [
+        "J400.107",
+        "R390.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN174",
+      "native_pads": [
+        "J400.174",
+        "R391.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN175",
+      "native_pads": [
+        "J400.175",
+        "R392.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN178",
+      "native_pads": [
+        "J400.178",
+        "R393.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN179",
+      "native_pads": [
+        "J400.179",
+        "R394.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN182",
+      "native_pads": [
+        "J400.182",
+        "R395.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN183",
+      "native_pads": [
+        "J400.183",
+        "R396.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN186",
+      "native_pads": [
+        "J400.186",
+        "R397.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "KEL_5V_PIN187",
+      "native_pads": [
+        "J400.187",
+        "R398.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_+5",
+      "native_pads": [
+        "C11.2",
+        "C17.1",
+        "C18.1",
+        "C325.1",
+        "C326.1",
+        "C327.1",
+        "C331.1",
+        "C401.1",
+        "C402.1",
+        "C403.1",
+        "C404.1",
+        "C405.1",
+        "C406.1",
+        "C7.2",
+        "C8.2",
+        "C9.2",
+        "JGPIO.2",
+        "JGPIO.4",
+        "Q1.2",
+        "R16.1",
+        "R17.1",
+        "R2.2",
+        "R325.1",
+        "R331.1",
+        "R363.1",
+        "R366.1",
+        "R372.2",
+        "R373.2",
+        "R374.2",
+        "R375.2",
+        "R376.2",
+        "R377.2",
+        "R378.2",
+        "R379.2",
+        "R380.2",
+        "R381.2",
+        "R382.2",
+        "R383.2",
+        "R384.2",
+        "R385.2",
+        "R386.2",
+        "R387.2",
+        "R388.2",
+        "R389.2",
+        "R390.2",
+        "R391.2",
+        "R392.2",
+        "R393.2",
+        "R394.2",
+        "R395.2",
+        "R396.2",
+        "R397.2",
+        "R398.2",
+        "RN1.1",
+        "RN1.2",
+        "RN1.3",
+        "RN1.4",
+        "RN10.1",
+        "RN10.2",
+        "RN10.3",
+        "RN10.4",
+        "RN2.1",
+        "RN2.2",
+        "RN2.3",
+        "RN2.4",
+        "RN3.1",
+        "RN3.2",
+        "RN3.3",
+        "RN3.4",
+        "RN4.1",
+        "RN4.2",
+        "RN4.3",
+        "RN4.4",
+        "RN5.1",
+        "RN5.2",
+        "RN5.3",
+        "RN5.4",
+        "RN6.1",
+        "RN6.2",
+        "RN6.3",
+        "RN6.4",
+        "RN7.1",
+        "RN7.2",
+        "RN7.3",
+        "RN7.4",
+        "RN8.1",
+        "RN8.2",
+        "RN8.3",
+        "RN8.4",
+        "U2.24",
+        "U25.2",
+        "U25.6",
+        "U26.2",
+        "U26.6",
+        "U27.2",
+        "U28.5",
+        "U3.24",
+        "U4.24",
+        "U5.13",
+        "U5.24",
+        "U6.13",
+        "U6.24",
+        "U7.13",
+        "U7.24"
+      ],
+      "physically_connected_count": 104,
+      "schematic_count": 104,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_ADDR_LE",
+      "native_pads": [
+        "U1.89",
+        "U10.11",
+        "U11.11",
+        "U8.11",
+        "U9.11"
+      ],
+      "physically_connected_count": 5,
+      "schematic_count": 5,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_ADDR_OE",
+      "native_pads": [
+        "R346.1",
+        "U1.90",
+        "U20.28"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_AS",
+      "native_pads": [
+        "U1.99",
+        "U6.6"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_AVEC",
+      "native_pads": [
+        "U1.123",
+        "U22.9"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_BERR",
+      "native_pads": [
+        "U1.102",
+        "U20.14",
+        "U22.12"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_BGACK",
+      "native_pads": [
+        "U1.106",
+        "U20.7",
+        "U22.5"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_BR",
+      "native_pads": [
+        "U1.112",
+        "U20.6",
+        "U22.7"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_CDONE",
+      "native_pads": [
+        "R10.2",
+        "R7.1",
+        "U1.34"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_CPU_CLK",
+      "native_pads": [
+        "U1.124",
+        "U20.22",
+        "U30.6"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_CRESET",
+      "native_pads": [
+        "C23.1",
+        "D1.3",
+        "R8.1",
+        "U1.35"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA0",
+      "native_pads": [
+        "U1.69",
+        "U5.5",
+        "U9.8"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA1",
+      "native_pads": [
+        "U1.70",
+        "U5.2",
+        "U9.9"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA10",
+      "native_pads": [
+        "U1.48",
+        "U10.8",
+        "U4.9"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA11",
+      "native_pads": [
+        "U1.47",
+        "U10.9",
+        "U4.10"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA12",
+      "native_pads": [
+        "U1.38",
+        "U11.9",
+        "U3.15"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA13",
+      "native_pads": [
+        "U1.39",
+        "U11.8",
+        "U3.16"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA14",
+      "native_pads": [
+        "U1.72",
+        "U3.19",
+        "U8.8"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA15",
+      "native_pads": [
+        "U1.71",
+        "U3.20",
+        "U8.9"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA16",
+      "native_pads": [
+        "U1.66",
+        "U3.23",
+        "U9.5"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA17",
+      "native_pads": [
+        "U1.65",
+        "U3.2",
+        "U9.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA18",
+      "native_pads": [
+        "U1.81",
+        "U3.5",
+        "U8.7"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA19",
+      "native_pads": [
+        "U1.82",
+        "U3.6",
+        "U8.6"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA2",
+      "native_pads": [
+        "U1.53",
+        "U10.7",
+        "U4.15"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA20",
+      "native_pads": [
+        "U1.41",
+        "U11.6",
+        "U3.9"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA21",
+      "native_pads": [
+        "U1.40",
+        "U11.7",
+        "U3.10"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA22",
+      "native_pads": [
+        "U1.42",
+        "U11.5",
+        "U2.15"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA23",
+      "native_pads": [
+        "U1.43",
+        "U11.4",
+        "U2.16"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA24",
+      "native_pads": [
+        "U1.84",
+        "U2.19",
+        "U8.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA25",
+      "native_pads": [
+        "U1.83",
+        "U2.20",
+        "U8.5"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA26",
+      "native_pads": [
+        "U1.61",
+        "U2.23",
+        "U9.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA27",
+      "native_pads": [
+        "U1.60",
+        "U2.2",
+        "U9.2"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA28",
+      "native_pads": [
+        "U1.86",
+        "U2.5",
+        "U8.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA29",
+      "native_pads": [
+        "U1.87",
+        "U2.6",
+        "U8.2"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA3",
+      "native_pads": [
+        "U1.54",
+        "U10.6",
+        "U4.16"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA30",
+      "native_pads": [
+        "U1.45",
+        "U11.3",
+        "U2.9"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA31",
+      "native_pads": [
+        "U1.46",
+        "U11.2",
+        "U2.10"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA4",
+      "native_pads": [
+        "U1.55",
+        "U10.5",
+        "U4.19"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA5",
+      "native_pads": [
+        "U1.56",
+        "U10.4",
+        "U4.20"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA6",
+      "native_pads": [
+        "U1.68",
+        "U4.23",
+        "U9.7"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA7",
+      "native_pads": [
+        "U1.67",
+        "U4.2",
+        "U9.6"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA8",
+      "native_pads": [
+        "U1.59",
+        "U10.2",
+        "U4.5"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DA9",
+      "native_pads": [
+        "U1.58",
+        "U10.3",
+        "U4.6"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DS",
+      "native_pads": [
+        "U1.98",
+        "U6.5"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DSACK0",
+      "native_pads": [
+        "U1.103",
+        "U20.16",
+        "U22.18"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_DSACK1",
+      "native_pads": [
+        "U1.105",
+        "U20.12",
+        "U22.16"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_FC0",
+      "native_pads": [
+        "U1.113",
+        "U7.6"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_FC1",
+      "native_pads": [
+        "U1.114",
+        "U7.9"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_FC2",
+      "native_pads": [
+        "U1.115",
+        "U7.10"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GND",
+      "native_pads": [
+        "C1.1",
+        "C10.1",
+        "C11.1",
+        "C12.1",
+        "C13.1",
+        "C14.1",
+        "C15.1",
+        "C16.1",
+        "C17.2",
+        "C18.2",
+        "C19.2",
+        "C2.1",
+        "C20.2",
+        "C21.2",
+        "C22.2",
+        "C23.2",
+        "C24.1",
+        "C3.1",
+        "C301.2",
+        "C302.2",
+        "C303.2",
+        "C304.2",
+        "C305.2",
+        "C306.2",
+        "C307.2",
+        "C321.2",
+        "C322.2",
+        "C323.2",
+        "C324.2",
+        "C325.2",
+        "C326.2",
+        "C327.2",
+        "C328.2",
+        "C329.2",
+        "C330.2",
+        "C331.2",
+        "C332.2",
+        "C4.1",
+        "C401.2",
+        "C402.2",
+        "C403.2",
+        "C404.2",
+        "C405.2",
+        "C406.2",
+        "C407.2",
+        "C408.2",
+        "C409.2",
+        "C410.2",
+        "C5.1",
+        "C501.2",
+        "C502.2",
+        "C503.2",
+        "C504.2",
+        "C505.2",
+        "C506.2",
+        "C507.2",
+        "C508.2",
+        "C509.2",
+        "C510.2",
+        "C511.2",
+        "C512.2",
+        "C513.2",
+        "C514.2",
+        "C515.2",
+        "C516.2",
+        "C517.2",
+        "C518.2",
+        "C519.2",
+        "C520.2",
+        "C521.2",
+        "C522.2",
+        "C523.2",
+        "C524.2",
+        "C6.1",
+        "C601.2",
+        "C602.2",
+        "C7.1",
+        "C8.1",
+        "C9.1",
+        "EXT.9",
+        "J400.10",
+        "J400.11",
+        "J400.115",
+        "J400.118",
+        "J400.119",
+        "J400.122",
+        "J400.123",
+        "J400.127",
+        "J400.130",
+        "J400.131",
+        "J400.138",
+        "J400.139",
+        "J400.142",
+        "J400.143",
+        "J400.151",
+        "J400.154",
+        "J400.155",
+        "J400.163",
+        "J400.166",
+        "J400.167",
+        "J400.190",
+        "J400.191",
+        "J400.194",
+        "J400.195",
+        "J400.198",
+        "J400.199",
+        "J400.2",
+        "J400.3",
+        "J400.35",
+        "J400.38",
+        "J400.39",
+        "J400.47",
+        "J400.50",
+        "J400.51",
+        "J400.59",
+        "J400.6",
+        "J400.62",
+        "J400.63",
+        "J400.7",
+        "J400.71",
+        "J400.74",
+        "J400.75",
+        "J400.83",
+        "J400.86",
+        "J400.87",
+        "JGPIO.14",
+        "JGPIO.20",
+        "JGPIO.25",
+        "JGPIO.30",
+        "JGPIO.34",
+        "JGPIO.39",
+        "JGPIO.6",
+        "JGPIO.9",
+        "JTAG1.10",
+        "JTAG1.2",
+        "JTAG1.4",
+        "JTAG1.6",
+        "JTAG1.8",
+        "Q2.2",
+        "Q3.2",
+        "Q30.2",
+        "Q31.2",
+        "Q33.2",
+        "Q35.2",
+        "Q37.2",
+        "Q4.2",
+        "Q40.2",
+        "Q5.2",
+        "Q6.2",
+        "R13.1",
+        "R321.2",
+        "R324.2",
+        "R326.2",
+        "R328.2",
+        "R332.2",
+        "R333.2",
+        "R334.2",
+        "R335.2",
+        "R336.2",
+        "R337.2",
+        "R338.2",
+        "R339.2",
+        "R340.2",
+        "R341.2",
+        "R342.2",
+        "R343.2",
+        "R344.2",
+        "R346.2",
+        "R347.2",
+        "R348.2",
+        "R362.2",
+        "R364.2",
+        "R365.2",
+        "R367.2",
+        "R371.2",
+        "R4.2",
+        "R8.2",
+        "U1.1",
+        "U1.104",
+        "U1.108",
+        "U1.120",
+        "U1.121",
+        "U1.126",
+        "U1.127",
+        "U1.129",
+        "U1.133",
+        "U1.37",
+        "U1.44",
+        "U1.5",
+        "U1.50",
+        "U1.64",
+        "U1.9",
+        "U1.94",
+        "U10.10",
+        "U11.10",
+        "U12.11",
+        "U12.4",
+        "U12.6",
+        "U13.11",
+        "U13.4",
+        "U13.6",
+        "U2.12",
+        "U20.100",
+        "U20.21",
+        "U20.31",
+        "U20.44",
+        "U20.62",
+        "U20.69",
+        "U20.75",
+        "U20.84",
+        "U21.10",
+        "U21.17",
+        "U22.10",
+        "U22.6",
+        "U23.10",
+        "U24.12",
+        "U24.7",
+        "U24.9",
+        "U25.5",
+        "U26.5",
+        "U27.5",
+        "U28.3",
+        "U29.1",
+        "U29.4",
+        "U29.5",
+        "U29.9",
+        "U3.12",
+        "U30.2",
+        "U4.12",
+        "U5.10",
+        "U5.11",
+        "U5.12",
+        "U5.6",
+        "U5.7",
+        "U5.8",
+        "U5.9",
+        "U6.12",
+        "U7.12",
+        "U8.10",
+        "U9.10"
+      ],
+      "physically_connected_count": 240,
+      "schematic_count": 240,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO0",
+      "native_pads": [
+        "JGPIO.27",
+        "U1.16"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO1",
+      "native_pads": [
+        "JGPIO.28",
+        "U1.17"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO10",
+      "native_pads": [
+        "JGPIO.19",
+        "U1.29"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO11",
+      "native_pads": [
+        "JGPIO.23",
+        "U1.18"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO12",
+      "native_pads": [
+        "JGPIO.32",
+        "U1.15"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO13",
+      "native_pads": [
+        "JGPIO.33",
+        "U1.10"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO14",
+      "native_pads": [
+        "JGPIO.8",
+        "U1.78"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO15",
+      "native_pads": [
+        "JGPIO.10",
+        "U1.79"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO16",
+      "native_pads": [
+        "JGPIO.36",
+        "U1.11"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO17",
+      "native_pads": [
+        "JGPIO.11",
+        "R3.1",
+        "U1.74"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO18",
+      "native_pads": [
+        "JGPIO.12",
+        "U1.80"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO19",
+      "native_pads": [
+        "JGPIO.35",
+        "U1.7"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO2",
+      "native_pads": [
+        "JGPIO.3",
+        "U1.76"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO20",
+      "native_pads": [
+        "JGPIO.38",
+        "U1.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO21",
+      "native_pads": [
+        "JGPIO.40",
+        "U1.6"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO22",
+      "native_pads": [
+        "JGPIO.15",
+        "U1.30"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO23",
+      "native_pads": [
+        "JGPIO.16",
+        "U1.32"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO24",
+      "native_pads": [
+        "JGPIO.18",
+        "R13.2",
+        "U1.31"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO25",
+      "native_pads": [
+        "JGPIO.22",
+        "U1.28"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO26",
+      "native_pads": [
+        "JGPIO.37",
+        "U1.4"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO27",
+      "native_pads": [
+        "JGPIO.13",
+        "U1.33"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO3",
+      "native_pads": [
+        "JGPIO.5",
+        "U1.77"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO4",
+      "native_pads": [
+        "JGPIO.7",
+        "U1.75"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO5",
+      "native_pads": [
+        "JGPIO.29",
+        "U1.14"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO6",
+      "native_pads": [
+        "D1.1",
+        "JGPIO.31",
+        "U1.144"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO7",
+      "native_pads": [
+        "D1.2",
+        "JGPIO.26",
+        "U1.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO8",
+      "native_pads": [
+        "JGPIO.24",
+        "U1.19"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_GPIO9",
+      "native_pads": [
+        "JGPIO.21",
+        "U1.20"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_HIZ_CTRL",
+      "native_pads": [
+        "R348.1",
+        "U1.93",
+        "U20.30"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_HIZ_DATA",
+      "native_pads": [
+        "R347.1",
+        "U1.92",
+        "U20.29"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_HLT",
+      "native_pads": [
+        "U1.131",
+        "U21.16"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_INT2",
+      "native_pads": [
+        "U1.132",
+        "U21.7"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_INT6",
+      "native_pads": [
+        "U1.134",
+        "U21.5"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_IPL0",
+      "native_pads": [
+        "U1.118",
+        "U21.14"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_IPL1",
+      "native_pads": [
+        "U1.117",
+        "U21.12"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_IPL2",
+      "native_pads": [
+        "U1.116",
+        "U21.9"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetC19_1",
+      "native_pads": [
+        "C19.1",
+        "C21.1",
+        "C328.1",
+        "C601.1",
+        "Q1.3",
+        "U12.10",
+        "U12.9",
+        "U13.7",
+        "U29.2",
+        "U29.3"
+      ],
+      "physically_connected_count": 10,
+      "schematic_count": 10,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_1.2_1",
+      "native_pads": [
+        "LED_1.2.1",
+        "Q3.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_1.2_2",
+      "native_pads": [
+        "LED_1.2.2",
+        "RN10.5"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_3.3_1",
+      "native_pads": [
+        "LED_3.3.1",
+        "Q4.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_3.3_2",
+      "native_pads": [
+        "LED_3.3.2",
+        "RN10.6"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_FPGA_1",
+      "native_pads": [
+        "LED_FPGA.1",
+        "Q6.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_FPGA_2",
+      "native_pads": [
+        "LED_FPGA.2",
+        "RN10.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_PI_1",
+      "native_pads": [
+        "LED_PI.1",
+        "Q5.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetLED_PI_2",
+      "native_pads": [
+        "LED_PI.2",
+        "RN10.7"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetQ1_1",
+      "native_pads": [
+        "Q1.1",
+        "Q2.3",
+        "R2.1"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetQ2_1",
+      "native_pads": [
+        "Q2.1",
+        "R19.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetQ3_1",
+      "native_pads": [
+        "Q3.1",
+        "R5.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetQ4_1",
+      "native_pads": [
+        "Q4.1",
+        "R6.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetQ5_1",
+      "native_pads": [
+        "Q5.1",
+        "R9.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_NetQ6_1",
+      "native_pads": [
+        "Q6.1",
+        "R10.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P103",
+      "native_pads": [
+        "J400.125",
+        "U7.11"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P104",
+      "native_pads": [
+        "J400.24",
+        "U7.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P105",
+      "native_pads": [
+        "J400.20",
+        "U7.7"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P111",
+      "native_pads": [
+        "J400.25",
+        "U22.13"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P112",
+      "native_pads": [
+        "J400.105",
+        "R331.2",
+        "U24.8"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P58",
+      "native_pads": [
+        "J400.169",
+        "RN4.8",
+        "U3.22"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P61",
+      "native_pads": [
+        "J400.140",
+        "RN5.5",
+        "U3.21"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P62",
+      "native_pads": [
+        "J400.144",
+        "RN5.6",
+        "U3.18"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P63",
+      "native_pads": [
+        "J400.148",
+        "RN5.7",
+        "U3.17"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P64",
+      "native_pads": [
+        "J400.152",
+        "RN5.8",
+        "U3.14"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P65",
+      "native_pads": [
+        "J400.156",
+        "RN6.5",
+        "U4.11"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P66",
+      "native_pads": [
+        "J400.160",
+        "RN6.6",
+        "U4.8"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P67",
+      "native_pads": [
+        "J400.164",
+        "RN6.7",
+        "U4.7"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P68",
+      "native_pads": [
+        "J400.168",
+        "RN6.8",
+        "U4.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P71",
+      "native_pads": [
+        "J400.200",
+        "RN7.5",
+        "U4.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P72",
+      "native_pads": [
+        "J400.196",
+        "RN7.6",
+        "U4.22"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P73",
+      "native_pads": [
+        "J400.192",
+        "RN7.7",
+        "U4.21"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P74",
+      "native_pads": [
+        "J400.188",
+        "R373.1",
+        "U4.18"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P75",
+      "native_pads": [
+        "J400.184",
+        "RN8.5",
+        "U4.17"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P76",
+      "native_pads": [
+        "J400.180",
+        "RN8.6",
+        "U4.14"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P77",
+      "native_pads": [
+        "J400.176",
+        "RN8.7",
+        "U5.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P78",
+      "native_pads": [
+        "J400.172",
+        "RN8.8",
+        "U5.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P81",
+      "native_pads": [
+        "J400.128",
+        "U21.11"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P82",
+      "native_pads": [
+        "J400.124",
+        "U21.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P83",
+      "native_pads": [
+        "J400.120",
+        "U21.6"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P86",
+      "native_pads": [
+        "J400.4",
+        "U21.4"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P89",
+      "native_pads": [
+        "J400.129",
+        "U6.11"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P90",
+      "native_pads": [
+        "J400.121",
+        "U6.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P91",
+      "native_pads": [
+        "J400.133",
+        "U23.13",
+        "U6.7"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P92",
+      "native_pads": [
+        "J400.97",
+        "U23.15",
+        "U6.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P93",
+      "native_pads": [
+        "J400.5",
+        "U6.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P94",
+      "native_pads": [
+        "J400.29",
+        "U22.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P96",
+      "native_pads": [
+        "J400.12",
+        "U22.11"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_P97",
+      "native_pads": [
+        "J400.1",
+        "U22.4"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS1",
+      "native_pads": [
+        "J400.96",
+        "U11.19"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS11",
+      "native_pads": [
+        "J400.93",
+        "U10.19"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS12",
+      "native_pads": [
+        "J400.89",
+        "U10.18"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS13",
+      "native_pads": [
+        "J400.85",
+        "U10.17"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS14",
+      "native_pads": [
+        "J400.81",
+        "U10.16"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS15",
+      "native_pads": [
+        "J400.77",
+        "U8.12"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS16",
+      "native_pads": [
+        "J400.73",
+        "U8.13"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS17",
+      "native_pads": [
+        "J400.69",
+        "U8.14"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS18",
+      "native_pads": [
+        "J400.65",
+        "U8.15"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS2",
+      "native_pads": [
+        "J400.92",
+        "U11.18"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS21",
+      "native_pads": [
+        "J400.61",
+        "U8.16"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS22",
+      "native_pads": [
+        "J400.57",
+        "U8.17"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS23",
+      "native_pads": [
+        "J400.53",
+        "U8.18"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS24",
+      "native_pads": [
+        "J400.49",
+        "U8.19"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS25",
+      "native_pads": [
+        "J400.45",
+        "U10.15"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS26",
+      "native_pads": [
+        "J400.41",
+        "U10.14"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS27",
+      "native_pads": [
+        "J400.37",
+        "U10.13"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS28",
+      "native_pads": [
+        "J400.33",
+        "U10.12"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS3",
+      "native_pads": [
+        "J400.88",
+        "U11.17"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS31",
+      "native_pads": [
+        "J400.64",
+        "U9.19"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS32",
+      "native_pads": [
+        "J400.60",
+        "U9.18"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS33",
+      "native_pads": [
+        "J400.56",
+        "U9.17"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS34",
+      "native_pads": [
+        "J400.52",
+        "U9.16"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS35",
+      "native_pads": [
+        "J400.48",
+        "U9.15"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS36",
+      "native_pads": [
+        "J400.44",
+        "U9.14"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS37",
+      "native_pads": [
+        "J400.40",
+        "U9.13"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS38",
+      "native_pads": [
+        "J400.36",
+        "U9.12"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS4",
+      "native_pads": [
+        "J400.84",
+        "U11.16"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS41",
+      "native_pads": [
+        "J400.137",
+        "RN1.5",
+        "U2.11"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS42",
+      "native_pads": [
+        "J400.141",
+        "RN1.6",
+        "U2.8"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS43",
+      "native_pads": [
+        "J400.145",
+        "RN1.7",
+        "U2.7"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS44",
+      "native_pads": [
+        "J400.149",
+        "RN1.8",
+        "U2.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS45",
+      "native_pads": [
+        "J400.153",
+        "RN2.5",
+        "U2.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS46",
+      "native_pads": [
+        "J400.157",
+        "RN2.6",
+        "U2.22"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS47",
+      "native_pads": [
+        "J400.161",
+        "RN2.7",
+        "U2.21"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS48",
+      "native_pads": [
+        "J400.165",
+        "RN2.8",
+        "U2.18"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS5",
+      "native_pads": [
+        "J400.80",
+        "U11.15"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS51",
+      "native_pads": [
+        "J400.197",
+        "RN3.5",
+        "U2.17"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS52",
+      "native_pads": [
+        "J400.193",
+        "R372.1",
+        "U2.14"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS53",
+      "native_pads": [
+        "J400.189",
+        "RN3.7",
+        "U3.11"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS54",
+      "native_pads": [
+        "J400.185",
+        "R374.1",
+        "U3.8"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS55",
+      "native_pads": [
+        "J400.181",
+        "RN4.5",
+        "U3.7"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS56",
+      "native_pads": [
+        "J400.177",
+        "RN4.6",
+        "U3.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS57",
+      "native_pads": [
+        "J400.173",
+        "RN4.7",
+        "U3.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS6",
+      "native_pads": [
+        "J400.76",
+        "U11.14"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS7",
+      "native_pads": [
+        "J400.72",
+        "U11.13"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_PS8",
+      "native_pads": [
+        "J400.68",
+        "U11.12"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_RST",
+      "native_pads": [
+        "U1.119",
+        "U20.18",
+        "U21.18"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_RW",
+      "native_pads": [
+        "U1.97",
+        "U6.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_SIZ0",
+      "native_pads": [
+        "U1.100",
+        "U6.9"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_SIZ1",
+      "native_pads": [
+        "U1.101",
+        "U6.10"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_TCK",
+      "native_pads": [
+        "RN9.6",
+        "U1.26"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_TDI",
+      "native_pads": [
+        "RN9.5",
+        "U1.27"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_TDO",
+      "native_pads": [
+        "RN9.8",
+        "U1.24"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_TMS",
+      "native_pads": [
+        "RN9.7",
+        "U1.25"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_VCC",
+      "native_pads": [
+        "C1.2",
+        "C10.2",
+        "C12.2",
+        "C2.2",
+        "C20.1",
+        "C3.2",
+        "C301.1",
+        "C302.1",
+        "C303.1",
+        "C304.1",
+        "C305.1",
+        "C306.1",
+        "C307.1",
+        "C321.1",
+        "C322.1",
+        "C323.1",
+        "C324.1",
+        "C4.2",
+        "C407.1",
+        "C408.1",
+        "C409.1",
+        "C410.1",
+        "C5.2",
+        "C503.1",
+        "C505.1",
+        "C506.1",
+        "C512.1",
+        "C513.1",
+        "C517.1",
+        "C518.1",
+        "C519.1",
+        "C520.1",
+        "C521.1",
+        "C522.1",
+        "C523.1",
+        "C524.1",
+        "C6.2",
+        "EXT.10",
+        "JTAG1.1",
+        "R18.2",
+        "R3.2",
+        "R320.1",
+        "R327.1",
+        "R329.1",
+        "R330.1",
+        "R345.1",
+        "R365.1",
+        "R369.1",
+        "R6.2",
+        "R7.2",
+        "RN9.1",
+        "RN9.2",
+        "RN9.3",
+        "RN9.4",
+        "U1.12",
+        "U1.122",
+        "U1.143",
+        "U1.21",
+        "U1.23",
+        "U1.51",
+        "U1.52",
+        "U1.62",
+        "U1.63",
+        "U1.88",
+        "U1.91",
+        "U1.95",
+        "U10.20",
+        "U11.20",
+        "U12.1",
+        "U12.2",
+        "U20.26",
+        "U20.38",
+        "U20.5",
+        "U20.51",
+        "U20.57",
+        "U20.88",
+        "U20.98",
+        "U21.20",
+        "U22.20",
+        "U23.20",
+        "U24.13",
+        "U24.14",
+        "U30.5",
+        "U8.20",
+        "U9.20"
+      ],
+      "physically_connected_count": 85,
+      "schematic_count": 85,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_VCC_1.2",
+      "native_pads": [
+        "C13.2",
+        "C14.2",
+        "C15.2",
+        "C16.2",
+        "C22.1",
+        "C24.2",
+        "C501.1",
+        "C502.1",
+        "C504.1",
+        "C507.1",
+        "C508.1",
+        "C509.1",
+        "C510.1",
+        "C511.1",
+        "C514.1",
+        "C515.1",
+        "C516.1",
+        "R322.1",
+        "R367.1",
+        "R368.1",
+        "R5.2",
+        "U1.107",
+        "U1.125",
+        "U1.128",
+        "U1.13",
+        "U1.130",
+        "U1.2",
+        "U1.22",
+        "U1.49",
+        "U1.57",
+        "U1.73",
+        "U1.85",
+        "U1.96",
+        "U13.1",
+        "U13.2"
+      ],
+      "physically_connected_count": 35,
+      "schematic_count": 35,
+      "pass": true
+    },
+    {
+      "net": "P32SRC_VCC_3.3",
+      "native_pads": [
+        "JGPIO.17",
+        "R19.2",
+        "R9.2"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4000_CPLD_JTAG_TCK",
+      "native_pads": [
+        "JTAG1.3",
+        "U20.48"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_CPLD_JTAG_TDI",
+      "native_pads": [
+        "JTAG1.7",
+        "U20.45"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_CPLD_JTAG_TDO",
+      "native_pads": [
+        "JTAG1.9",
+        "U20.83"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_CPLD_JTAG_TMS",
+      "native_pads": [
+        "JTAG1.5",
+        "U20.47"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL_CLK90_EXP",
+      "native_pads": [
+        "J400.126"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL_CPUCLK_EXP",
+      "native_pads": [
+        "J400.135",
+        "U30.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL_EXT90",
+      "native_pads": [
+        "J400.13"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL_EXTCPU",
+      "native_pads": [
+        "J400.112"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__BG30",
+      "native_pads": [
+        "J400.159"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__BGACK",
+      "native_pads": [
+        "J400.8",
+        "U22.15"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__BOSS",
+      "native_pads": [
+        "J400.17",
+        "R4.1",
+        "U23.2"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__CBACK",
+      "native_pads": [
+        "J400.28",
+        "U23.6"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__CBR",
+      "native_pads": [
+        "J400.147"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__CBREQ",
+      "native_pads": [
+        "J400.32",
+        "U23.4"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__CIIN",
+      "native_pads": [
+        "J400.132",
+        "U23.17"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__CIOUT",
+      "native_pads": [
+        "J400.101",
+        "U7.4"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__CPURST",
+      "native_pads": [
+        "J400.109",
+        "U21.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__DBEN",
+      "native_pads": [
+        "J400.104"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__DMAEN",
+      "native_pads": [
+        "J400.67",
+        "U23.11"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__DSACK0",
+      "native_pads": [
+        "J400.91",
+        "U22.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__EBCLR",
+      "native_pads": [
+        "J400.113"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__ECS",
+      "native_pads": [
+        "J400.100"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__EMUL",
+      "native_pads": [
+        "J400.31"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__FPUCS",
+      "native_pads": [
+        "J400.134"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__FPURST",
+      "native_pads": [
+        "J400.110"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__INT2",
+      "native_pads": [
+        "J400.82",
+        "U21.13"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__INT6",
+      "native_pads": [
+        "J400.43",
+        "U21.15"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__IPEND",
+      "native_pads": [
+        "J400.116"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__OCS",
+      "native_pads": [
+        "J400.136"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__RAMSLOT",
+      "native_pads": [
+        "J400.16"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__RESET",
+      "native_pads": [
+        "J400.117",
+        "Q42.3",
+        "U22.17"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__RMC",
+      "native_pads": [
+        "J400.108",
+        "U7.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__SBR",
+      "native_pads": [
+        "J400.9",
+        "U23.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__SCSI",
+      "native_pads": [
+        "J400.66"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__STERM",
+      "native_pads": [
+        "J400.21",
+        "U30.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4000_KEL__WAIT",
+      "native_pads": [
+        "J400.55"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4_5V_DIV_SERIES",
+      "native_pads": [
+        "R325.2",
+        "R360.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_ADDR_BANK_OE_N",
+      "native_pads": [
+        "Q32.3",
+        "R18.1",
+        "U10.1",
+        "U11.1",
+        "U8.1",
+        "U9.1"
+      ],
+      "physically_connected_count": 6,
+      "schematic_count": 6,
+      "pass": true
+    },
+    {
+      "net": "P4_ADDR_ENABLE",
+      "native_pads": [
+        "Q32.1",
+        "R332.1",
+        "U20.33"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_ADDR_STACK_0",
+      "native_pads": [
+        "Q31.3",
+        "Q32.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_AS_SENSE_3V3",
+      "native_pads": [
+        "U20.40",
+        "U23.7"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_BG_ASSERT",
+      "native_pads": [
+        "Q39.1",
+        "R336.1",
+        "U20.32"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_BG_BUFFER_OE_N",
+      "native_pads": [
+        "Q39.3",
+        "R330.2",
+        "U24.10"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_BG_STACK_0",
+      "native_pads": [
+        "Q37.3",
+        "Q38.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_BG_STACK_1",
+      "native_pads": [
+        "Q38.3",
+        "Q39.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_BOSS_MON_3V3",
+      "native_pads": [
+        "U20.8",
+        "U23.18"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CBACK_MON_3V3",
+      "native_pads": [
+        "U20.10",
+        "U23.14"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CBREQ_MON_3V3",
+      "native_pads": [
+        "U20.9",
+        "U23.16"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CIIN_N_3V3",
+      "native_pads": [
+        "U1.142",
+        "U23.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CIOUT_N_3V3",
+      "native_pads": [
+        "U1.141",
+        "U7.5"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_COMMISSION_ARM",
+      "native_pads": [
+        "R337.1",
+        "R345.2",
+        "U20.39"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_BUCK_SW",
+      "native_pads": [
+        "L1.1",
+        "U29.7"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_GOOD_5V",
+      "native_pads": [
+        "R363.2",
+        "R364.1",
+        "U12.7",
+        "U26.4",
+        "U28.2"
+      ],
+      "physically_connected_count": 5,
+      "schematic_count": 5,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_GOOD_BUF_5V",
+      "native_pads": [
+        "U27.6",
+        "U28.4"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_LDO_FB",
+      "native_pads": [
+        "R323.2",
+        "R324.1",
+        "U13.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_LDO_FB_SERIES",
+      "native_pads": [
+        "R322.2",
+        "R323.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_LDO_NR_SS",
+      "native_pads": [
+        "C332.1",
+        "U13.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_PRE1V8",
+      "native_pads": [
+        "C329.1",
+        "C602.1",
+        "L1.2",
+        "U13.10",
+        "U13.9",
+        "U29.6"
+      ],
+      "physically_connected_count": 6,
+      "schematic_count": 6,
+      "pass": true
+    },
+    {
+      "net": "P4_CORE_SENSE_KELVIN",
+      "native_pads": [
+        "R361.1",
+        "R368.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_CPLD_FAULT",
+      "native_pads": [
+        "U20.36"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "P4_CTRL_BANK_OE_N",
+      "native_pads": [
+        "Q36.3",
+        "R16.2",
+        "U6.1",
+        "U7.1"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P4_CTRL_ENABLE",
+      "native_pads": [
+        "Q36.1",
+        "R334.1",
+        "U20.35"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_CTRL_STACK_0",
+      "native_pads": [
+        "Q35.3",
+        "Q36.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_DATA_BANK_OE_N",
+      "native_pads": [
+        "Q34.3",
+        "R17.2",
+        "U2.1",
+        "U2.13",
+        "U3.1",
+        "U3.13",
+        "U4.1",
+        "U4.13",
+        "U5.1"
+      ],
+      "physically_connected_count": 9,
+      "schematic_count": 9,
+      "pass": true
+    },
+    {
+      "net": "P4_DATA_ENABLE",
+      "native_pads": [
+        "Q34.1",
+        "R333.1",
+        "U20.34"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_DATA_STACK_0",
+      "native_pads": [
+        "Q33.3",
+        "Q34.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_DMAEN_MON_3V3",
+      "native_pads": [
+        "U20.15",
+        "U23.9"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_DS_SENSE_3V3",
+      "native_pads": [
+        "U20.41",
+        "U23.5"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_FPGA_POWER_GOOD",
+      "native_pads": [
+        "EXT.5",
+        "R370.2",
+        "R371.1",
+        "U1.139"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P4_FPGA_READY",
+      "native_pads": [
+        "EXT.4",
+        "R338.1",
+        "U1.138",
+        "U20.25"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P4_HOLD_RAW",
+      "native_pads": [
+        "R343.1",
+        "U20.19",
+        "U24.2"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_HOLD_REQ",
+      "native_pads": [
+        "EXT.1",
+        "R341.1",
+        "U1.135",
+        "U24.3"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P4_HW_POWER_GOOD",
+      "native_pads": [
+        "Q30.1",
+        "Q31.1",
+        "Q33.1",
+        "Q35.1",
+        "Q37.1",
+        "Q40.1",
+        "R327.2",
+        "R328.1",
+        "R370.1",
+        "U20.99",
+        "U25.4",
+        "U27.4"
+      ],
+      "physically_connected_count": 12,
+      "schematic_count": 12,
+      "pass": true
+    },
+    {
+      "net": "P4_IFACE_ENABLE",
+      "native_pads": [
+        "Q38.1",
+        "Q41.1",
+        "R335.1",
+        "U20.42"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P4_INPUT_OE_N",
+      "native_pads": [
+        "Q30.3",
+        "R329.2",
+        "U21.1",
+        "U21.19",
+        "U22.1",
+        "U22.19",
+        "U23.1",
+        "U23.19",
+        "U24.1",
+        "U24.4"
+      ],
+      "physically_connected_count": 10,
+      "schematic_count": 10,
+      "pass": true
+    },
+    {
+      "net": "P4_IO_LDO_FB",
+      "native_pads": [
+        "R320.2",
+        "R321.1",
+        "U12.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_IO_LDO_NR_SS",
+      "native_pads": [
+        "C330.1",
+        "U12.8"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_IO_MON_CT",
+      "native_pads": [
+        "R366.2",
+        "U27.3"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_IO_SENSE_KELVIN",
+      "native_pads": [
+        "R369.2",
+        "U27.1"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_NEW_CYCLE_PERMIT",
+      "native_pads": [
+        "EXT.2",
+        "R342.1",
+        "U1.137",
+        "U24.6"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P4_PERMIT_RAW",
+      "native_pads": [
+        "R344.1",
+        "U20.20",
+        "U24.5"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_QUIESCENT_ACK",
+      "native_pads": [
+        "EXT.3",
+        "R339.1",
+        "U1.136",
+        "U20.24"
+      ],
+      "physically_connected_count": 4,
+      "schematic_count": 4,
+      "pass": true
+    },
+    {
+      "net": "P4_RESET_REQUEST",
+      "native_pads": [
+        "Q42.1",
+        "R340.1",
+        "U1.109"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_RESET_SENSE_3V3",
+      "native_pads": [
+        "U1.111",
+        "U20.17",
+        "U22.3"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_RESET_STACK_0",
+      "native_pads": [
+        "Q40.3",
+        "Q41.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_RESET_STACK_1",
+      "native_pads": [
+        "Q41.3",
+        "Q42.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_RMC_N_3V3",
+      "native_pads": [
+        "U1.140",
+        "U7.2"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_SBR_MON_3V3",
+      "native_pads": [
+        "U20.13",
+        "U23.12"
+      ],
+      "physically_connected_count": 2,
+      "schematic_count": 2,
+      "pass": true
+    },
+    {
+      "net": "P4_SENSE_1V2",
+      "native_pads": [
+        "R361.2",
+        "R362.1",
+        "U26.1"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_SENSE_5V",
+      "native_pads": [
+        "R326.1",
+        "R360.2",
+        "U25.1"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "P4_STERM_3V3",
+      "native_pads": [
+        "U1.110",
+        "U20.11",
+        "U30.4"
+      ],
+      "physically_connected_count": 3,
+      "schematic_count": 3,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(EXT-PIN6-Pad6)",
+      "native_pads": [
+        "EXT.6"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(EXT-PIN7-Pad7)",
+      "native_pads": [
+        "EXT.7"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(EXT-PIN8-Pad8)",
+      "native_pads": [
+        "EXT.8"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN111-Pad111)",
+      "native_pads": [
+        "J400.111"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN114-Pad114)",
+      "native_pads": [
+        "J400.114"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN146-Pad146)",
+      "native_pads": [
+        "J400.146"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN150-Pad150)",
+      "native_pads": [
+        "J400.150"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN158-Pad158)",
+      "native_pads": [
+        "J400.158"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN162-Pad162)",
+      "native_pads": [
+        "J400.162"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN170-Pad170)",
+      "native_pads": [
+        "J400.170"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN171-Pad171)",
+      "native_pads": [
+        "J400.171"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN30-Pad30)",
+      "native_pads": [
+        "J400.30"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN34-Pad34)",
+      "native_pads": [
+        "J400.34"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN42-Pad42)",
+      "native_pads": [
+        "J400.42"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN46-Pad46)",
+      "native_pads": [
+        "J400.46"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN54-Pad54)",
+      "native_pads": [
+        "J400.54"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN58-Pad58)",
+      "native_pads": [
+        "J400.58"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN70-Pad70)",
+      "native_pads": [
+        "J400.70"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN78-Pad78)",
+      "native_pads": [
+        "J400.78"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN79-Pad79)",
+      "native_pads": [
+        "J400.79"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(J400-PIN90-Pad90)",
+      "native_pads": [
+        "J400.90"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(JGPIO-PIN1-Pad1)",
+      "native_pads": [
+        "JGPIO.1"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(RN3-PIN6-Pad6)",
+      "native_pads": [
+        "RN3.6"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(RN3-PIN8-Pad8)",
+      "native_pads": [
+        "RN3.8"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(RN7-PIN8-Pad8)",
+      "native_pads": [
+        "RN7.8"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U1-PIN36-Pad36)",
+      "native_pads": [
+        "U1.36"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U12-PG-Pad5)",
+      "native_pads": [
+        "U12.5"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U13-PG-Pad5)",
+      "native_pads": [
+        "U13.5"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN1-Pad1)",
+      "native_pads": [
+        "U20.1"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN2-Pad2)",
+      "native_pads": [
+        "U20.2"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN23-Pad23)",
+      "native_pads": [
+        "U20.23"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN27-Pad27)",
+      "native_pads": [
+        "U20.27"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN3-Pad3)",
+      "native_pads": [
+        "U20.3"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN37-Pad37)",
+      "native_pads": [
+        "U20.37"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN4-Pad4)",
+      "native_pads": [
+        "U20.4"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN43-Pad43)",
+      "native_pads": [
+        "U20.43"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN46-Pad46)",
+      "native_pads": [
+        "U20.46"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN49-Pad49)",
+      "native_pads": [
+        "U20.49"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN50-Pad50)",
+      "native_pads": [
+        "U20.50"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN52-Pad52)",
+      "native_pads": [
+        "U20.52"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN53-Pad53)",
+      "native_pads": [
+        "U20.53"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN54-Pad54)",
+      "native_pads": [
+        "U20.54"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN55-Pad55)",
+      "native_pads": [
+        "U20.55"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN56-Pad56)",
+      "native_pads": [
+        "U20.56"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN58-Pad58)",
+      "native_pads": [
+        "U20.58"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN59-Pad59)",
+      "native_pads": [
+        "U20.59"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN60-Pad60)",
+      "native_pads": [
+        "U20.60"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN61-Pad61)",
+      "native_pads": [
+        "U20.61"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN63-Pad63)",
+      "native_pads": [
+        "U20.63"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN64-Pad64)",
+      "native_pads": [
+        "U20.64"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN65-Pad65)",
+      "native_pads": [
+        "U20.65"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN66-Pad66)",
+      "native_pads": [
+        "U20.66"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN67-Pad67)",
+      "native_pads": [
+        "U20.67"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN68-Pad68)",
+      "native_pads": [
+        "U20.68"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN70-Pad70)",
+      "native_pads": [
+        "U20.70"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN71-Pad71)",
+      "native_pads": [
+        "U20.71"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN72-Pad72)",
+      "native_pads": [
+        "U20.72"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN73-Pad73)",
+      "native_pads": [
+        "U20.73"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN74-Pad74)",
+      "native_pads": [
+        "U20.74"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN76-Pad76)",
+      "native_pads": [
+        "U20.76"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN77-Pad77)",
+      "native_pads": [
+        "U20.77"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN78-Pad78)",
+      "native_pads": [
+        "U20.78"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN79-Pad79)",
+      "native_pads": [
+        "U20.79"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN80-Pad80)",
+      "native_pads": [
+        "U20.80"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN81-Pad81)",
+      "native_pads": [
+        "U20.81"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN82-Pad82)",
+      "native_pads": [
+        "U20.82"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN85-Pad85)",
+      "native_pads": [
+        "U20.85"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN86-Pad86)",
+      "native_pads": [
+        "U20.86"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN87-Pad87)",
+      "native_pads": [
+        "U20.87"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN89-Pad89)",
+      "native_pads": [
+        "U20.89"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN90-Pad90)",
+      "native_pads": [
+        "U20.90"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN91-Pad91)",
+      "native_pads": [
+        "U20.91"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN92-Pad92)",
+      "native_pads": [
+        "U20.92"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN93-Pad93)",
+      "native_pads": [
+        "U20.93"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN94-Pad94)",
+      "native_pads": [
+        "U20.94"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN95-Pad95)",
+      "native_pads": [
+        "U20.95"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN96-Pad96)",
+      "native_pads": [
+        "U20.96"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U20-PIN97-Pad97)",
+      "native_pads": [
+        "U20.97"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U21-CPUCLK_3V3-Pad3)",
+      "native_pads": [
+        "U21.3"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U22-STERM_3V3-Pad14)",
+      "native_pads": [
+        "U22.14"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U24-4Y_UNUSED-Pad11)",
+      "native_pads": [
+        "U24.11"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U25-CT-Pad3)",
+      "native_pads": [
+        "U25.3"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U26-CT-Pad3)",
+      "native_pads": [
+        "U26.3"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U28-NC-Pad1)",
+      "native_pads": [
+        "U28.1"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U29-PG-Pad8)",
+      "native_pads": [
+        "U29.8"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN14-Pad14)",
+      "native_pads": [
+        "U5.14"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN15-Pad15)",
+      "native_pads": [
+        "U5.15"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN16-Pad16)",
+      "native_pads": [
+        "U5.16"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN17-Pad17)",
+      "native_pads": [
+        "U5.17"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN18-Pad18)",
+      "native_pads": [
+        "U5.18"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN19-Pad19)",
+      "native_pads": [
+        "U5.19"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN20-Pad20)",
+      "native_pads": [
+        "U5.20"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN21-Pad21)",
+      "native_pads": [
+        "U5.21"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN22-Pad22)",
+      "native_pads": [
+        "U5.22"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U5-PIN23-Pad23)",
+      "native_pads": [
+        "U5.23"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN14-Pad14)",
+      "native_pads": [
+        "U6.14"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN15-Pad15)",
+      "native_pads": [
+        "U6.15"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN16-Pad16)",
+      "native_pads": [
+        "U6.16"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN17-Pad17)",
+      "native_pads": [
+        "U6.17"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN18-Pad18)",
+      "native_pads": [
+        "U6.18"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN19-Pad19)",
+      "native_pads": [
+        "U6.19"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN20-Pad20)",
+      "native_pads": [
+        "U6.20"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN21-Pad21)",
+      "native_pads": [
+        "U6.21"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN22-Pad22)",
+      "native_pads": [
+        "U6.22"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U6-PIN23-Pad23)",
+      "native_pads": [
+        "U6.23"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN14-Pad14)",
+      "native_pads": [
+        "U7.14"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN15-Pad15)",
+      "native_pads": [
+        "U7.15"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN16-Pad16)",
+      "native_pads": [
+        "U7.16"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN17-Pad17)",
+      "native_pads": [
+        "U7.17"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN18-Pad18)",
+      "native_pads": [
+        "U7.18"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN19-Pad19)",
+      "native_pads": [
+        "U7.19"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN20-Pad20)",
+      "native_pads": [
+        "U7.20"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN21-Pad21)",
+      "native_pads": [
+        "U7.21"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN22-Pad22)",
+      "native_pads": [
+        "U7.22"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    },
+    {
+      "net": "unconnected-(U7-PIN23-Pad23)",
+      "native_pads": [
+        "U7.23"
+      ],
+      "physically_connected_count": 1,
+      "schematic_count": 1,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

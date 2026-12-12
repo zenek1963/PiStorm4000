@@ -1,0 +1,185 @@
+{
+  "schema": "p4000.v209.pll_response_aperture.v1",
+  "pass": true,
+  "source_pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "input_sha256": {
+    "Design/evidence/v198/firmware/PIN_MANIFEST.json": "f7459c0c87f16168a0c11a47829a964acb6be44c905a972935dd75de642ff567",
+    "Design/evidence/v208/timing/TIMING_CONTRACT.json": "37b344ef8cebbf1e1c9ec15fe68b1d087cd003f177c835bef2286d653ce1cd7e",
+    "Design/rtl/board_v198/p4000_v198_internal.sdc": "9d4f9334e7285f63a7ccdbe72eb323d15a40577cb173a6f2efa111934e9d98cb",
+    "Design/rtl/board_v198/p4000_v198_clock_reset.v": "96f24ae7c939fea597cb1241bc726fcc0fd85435279624c0e02d2b7839a088a1",
+    "Design/rtl/board_v198/p4000_v198_response_capture.v": "71cb027f9a6c077f9186ac459b9fef94914a8a5cc8ce3650bf4aa2c2b1c7b1a3",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
+    "Design/tools/v209/timing/tb_pll_response_aperture.sv": "9ea7554f58e799f413df88bbbe09efa63449a1cd3d74c5fa118127ae415d9f47",
+    "Design/tools/v209/timing/tb_late_response_errors.sv": "6fc8d31194d4a50aac64bb5021c793da8220e5cc98d90fa119892b43d252e5e4",
+    "Design/tools/v209/timing/run.py": "b7022cf7d7d5f6ff3b5cd5cc7f946b73d83711e432a5aae927855c6dec171d64",
+    "Design/tools/v198/validation/tb_board_reset_acceptance.sv": "25f61b0be9e48601afc0cf51c84a6e20b5f0cdb40f3081d6135ad49befb2edb7",
+    "Design/tools/v198/validation/tb_top_iack_acceptance.sv": "d5dd76560ec41b8f44abed697b4053521ade598d42fe63cb0d77ae98d42f5c7b",
+    "Design/tools/v198/validation/tb_top_tas_acceptance.sv": "8647e7f61c04be22fddfafc0c23d5f942549062ec51ea6c0e135fef6d43a367d",
+    "Design/tools/v203/gpio_kel/tb_gpio_kel.sv": "7468b5fd8ccb5d21c1b5e402b23c5438062113c20b1bd632e491cb7d9efd441d",
+    "Design/tools/v204/dma/tb_dma.sv": "f58926b51610d3603a41df010d809a0183cdcfd1f83025a8cbe84dd9b18158e4"
+  },
+  "inputs_unchanged": true,
+  "compile_command": [
+    "/tmp/p4000-sim/bin/iverilog",
+    "-g2012",
+    "-Wall",
+    "-s",
+    "tb_pll_response_aperture",
+    "-o",
+    "/workspace/scratch/cf1abe4d0e34/p4000-work/v210/public-timing/aperture.vvp",
+    "Design/rtl/board_v198/p4000_v198_clock_reset.v",
+    "Design/rtl/board_v198/p4000_v198_response_capture.v",
+    "Design/tools/v209/timing/tb_pll_response_aperture.sv"
+  ],
+  "nominal_fabric_phase_ns": 2.5,
+  "corrected_integrated_testbenches": [
+    "tools/v198/validation/tb_board_reset_acceptance.sv",
+    "tools/v198/validation/tb_top_iack_acceptance.sv",
+    "tools/v198/validation/tb_top_tas_acceptance.sv",
+    "tools/v203/gpio_kel/tb_gpio_kel.sv",
+    "tools/v204/dma/tb_dma.sv"
+  ],
+  "aperture_coverage_complete": true,
+  "required_aperture_runs": 4,
+  "cases": [
+    {
+      "temperature": "-40..85 C",
+      "label": "nominal",
+      "fabric_phase_ns": 2.5,
+      "valid_window_ns": [
+        0.8163396338866478,
+        4.922926073645355
+      ],
+      "expected_success": true,
+      "observed_success": true,
+      "pass": true,
+      "negative_control_rejected_for_missed_STERM": false,
+      "scenarios": 9,
+      "checks": 256,
+      "marker_edges": 96,
+      "returncode": 0,
+      "command": [
+        "/tmp/p4000-sim/bin/vvp",
+        "/workspace/scratch/cf1abe4d0e34/p4000-work/v210/public-timing/aperture.vvp",
+        "+FABRIC_PHASE_NS=2.500000",
+        "+VALID_BEGIN_NS=0.816339634",
+        "+VALID_END_NS=4.922926074"
+      ]
+    },
+    {
+      "temperature": "-40..85 C",
+      "label": "old_5ns_mutation",
+      "fabric_phase_ns": 5.0,
+      "valid_window_ns": [
+        0.8163396338866478,
+        4.922926073645355
+      ],
+      "expected_success": false,
+      "observed_success": false,
+      "pass": true,
+      "negative_control_rejected_for_missed_STERM": true,
+      "scenarios": null,
+      "checks": null,
+      "marker_edges": null,
+      "returncode": 1,
+      "command": [
+        "/tmp/p4000-sim/bin/vvp",
+        "/workspace/scratch/cf1abe4d0e34/p4000-work/v210/public-timing/aperture.vvp",
+        "+FABRIC_PHASE_NS=5.000000",
+        "+VALID_BEGIN_NS=0.816339634",
+        "+VALID_END_NS=4.922926074"
+      ]
+    },
+    {
+      "temperature": "-40..125 C",
+      "label": "nominal",
+      "fabric_phase_ns": 2.5,
+      "valid_window_ns": [
+        1.5163396338866477,
+        4.222926073645354
+      ],
+      "expected_success": true,
+      "observed_success": true,
+      "pass": true,
+      "negative_control_rejected_for_missed_STERM": false,
+      "scenarios": 9,
+      "checks": 256,
+      "marker_edges": 96,
+      "returncode": 0,
+      "command": [
+        "/tmp/p4000-sim/bin/vvp",
+        "/workspace/scratch/cf1abe4d0e34/p4000-work/v210/public-timing/aperture.vvp",
+        "+FABRIC_PHASE_NS=2.500000",
+        "+VALID_BEGIN_NS=1.516339634",
+        "+VALID_END_NS=4.222926074"
+      ]
+    },
+    {
+      "temperature": "-40..125 C",
+      "label": "old_5ns_mutation",
+      "fabric_phase_ns": 5.0,
+      "valid_window_ns": [
+        1.5163396338866477,
+        4.222926073645354
+      ],
+      "expected_success": false,
+      "observed_success": false,
+      "pass": true,
+      "negative_control_rejected_for_missed_STERM": true,
+      "scenarios": null,
+      "checks": null,
+      "marker_edges": null,
+      "returncode": 1,
+      "command": [
+        "/tmp/p4000-sim/bin/vvp",
+        "/workspace/scratch/cf1abe4d0e34/p4000-work/v210/public-timing/aperture.vvp",
+        "+FABRIC_PHASE_NS=5.000000",
+        "+VALID_BEGIN_NS=1.516339634",
+        "+VALID_END_NS=4.222926074"
+      ]
+    }
+  ],
+  "late_error_response": {
+    "pass": true,
+    "scenarios": 240,
+    "checks": 2520,
+    "compile_command": [
+      "/tmp/p4000-sim/bin/iverilog",
+      "-g2012",
+      "-Wall",
+      "-s",
+      "tb_late_response_errors",
+      "-o",
+      "/workspace/scratch/cf1abe4d0e34/p4000-work/v210/public-timing/late_response.vvp",
+      "Design/rtl/board_v198/p4000_v198_clock_reset.v",
+      "Design/rtl/board_v198/p4000_v198_response_capture.v",
+      "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v",
+      "Design/tools/v209/timing/tb_late_response_errors.sv"
+    ],
+    "simulate_command": [
+      "/tmp/p4000-sim/bin/vvp",
+      "/workspace/scratch/cf1abe4d0e34/p4000-work/v210/public-timing/late_response.vvp"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nxp.com/docs/en/data-sheet/MC68030EC.pdf",
+        "section": "#48, 25 MHz: first DSACKx to BERR/HALT asserted <=25 ns; note 2 permits synchronous #47A>=2 ns setup plus #27A>=5 ns late-BERR setup at the following fall"
+      },
+      {
+        "url": "https://www.nxp.com/docs/en/reference-manual/MC68030UM.pdf",
+        "section": "7.5.1 Bus Errors: BERR precedence and the next-falling-edge alternative after STERM"
+      }
+    ],
+    "scope": "Actual marker, collector and cycle-engine RTL; reads/writes, asynchronous DSACK, synchronous DSACK and STERM; BERR/HALT/retry priorities. Error arrival is bounded by the source protocol model; external delay, analog setup/hold and metastability are not simulated."
+  },
+  "RTL_changed": false,
+  "PLL_changed": false,
+  "vendor_STA_run": false,
+  "motherboard_source_window_verified": false,
+  "scope": "Digital clock marker and response collector use actual RTL; conditional valid windows are read from the current PCB/component contract. Tests now exercise the manifest/SDC +2.5 ns phase; the former +5 ns model is a required failing negative control.",
+  "limitations": [
+    "The MC68030 2/8 ns receiver requirement is not an independently guaranteed A4000D Rev.B source window.",
+    "No FPGA input routing, register setup/hold, clock insertion, jitter, PVT or metastability is simulated.",
+    "PLL primitive behavior, external timing closure and physical cold boot remain unqualified."
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "board_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "coordinate_frame": {
+    "units": "mm",
+    "origin_native": [
+      0,
+      0
+    ],
+    "origin_gerber": [
+      0,
+      0
+    ],
+    "native_axes": "X right; Y down",
+    "gerber_drill_axes": "X right; Y up",
+    "transform": "X_Gerber=X_Native; Y_Gerber=-Y_Native",
+    "origin_policy": "Gerber useauxorigin=no; drill export without drill-origin shift; no panel-origin offset applied"
+  },
+  "vias": [
+    {
+      "UUID": "4255f919-3c3b-43ec-bdea-cdc48890c419",
+      "AssociatedPad": "U12.11",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 80.0,
+      "Native_Y_down_mm": 69.4,
+      "Gerber_X_mm": 80.0,
+      "Gerber_Y_up_mm": -69.4,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "0dbfa0ca-472b-4604-b85e-e8c0574939d7",
+      "AssociatedPad": "U12.11",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 80.0,
+      "Native_Y_down_mm": 70.0,
+      "Gerber_X_mm": 80.0,
+      "Gerber_Y_up_mm": -70.0,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "7e271e0d-16ce-465c-9649-1b2cf9974ba8",
+      "AssociatedPad": "U12.11",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 80.0,
+      "Native_Y_down_mm": 70.6,
+      "Gerber_X_mm": 80.0,
+      "Gerber_Y_up_mm": -70.6,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "8a7c3d45-ecd1-59b1-ac52-7170bb02ad66",
+      "AssociatedPad": "U29.9",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 90.9,
+      "Native_Y_down_mm": 63.15,
+      "Gerber_X_mm": 90.9,
+      "Gerber_Y_up_mm": -63.15,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "2e090f54-55b7-5385-bbe4-3144378bb6bb",
+      "AssociatedPad": "U29.9",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 90.9,
+      "Native_Y_down_mm": 63.8,
+      "Gerber_X_mm": 90.9,
+      "Gerber_Y_up_mm": -63.8,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "b3c7cbe9-ab42-4a3d-a992-45d97f10a59e",
+      "AssociatedPad": "U13.11",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 96.0,
+      "Native_Y_down_mm": 69.4,
+      "Gerber_X_mm": 96.0,
+      "Gerber_Y_up_mm": -69.4,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "ebd3e2f7-b523-49c8-b228-164e73302787",
+      "AssociatedPad": "U13.11",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 96.0,
+      "Native_Y_down_mm": 70.0,
+      "Gerber_X_mm": 96.0,
+      "Gerber_Y_up_mm": -70.0,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "144e58db-600c-468a-96f9-899f3b691f4f",
+      "AssociatedPad": "U13.11",
+      "Net": "P32SRC_GND",
+      "Native_X_mm": 96.0,
+      "Native_Y_down_mm": 70.6,
+      "Gerber_X_mm": 96.0,
+      "Gerber_Y_up_mm": -70.6,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "fd711f39-651a-47ff-85b4-2ff788c3f228",
+      "AssociatedPad": "U2.8",
+      "Net": "P32SRC_PS42",
+      "Native_X_mm": 120.1,
+      "Native_Y_down_mm": 29.925,
+      "Gerber_X_mm": 120.1,
+      "Gerber_Y_up_mm": -29.925,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "936f47de-c592-4769-acfa-00dc8d16aad0",
+      "AssociatedPad": "U2.21",
+      "Net": "P32SRC_PS47",
+      "Native_X_mm": 126.025,
+      "Native_Y_down_mm": 27.375,
+      "Gerber_X_mm": 126.025,
+      "Gerber_Y_up_mm": -27.375,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    },
+    {
+      "UUID": "ecde4e76-039d-4aec-9070-011ccaca51a2",
+      "AssociatedPad": "U2.22",
+      "Net": "P32SRC_PS46",
+      "Native_X_mm": 126.15,
+      "Native_Y_down_mm": 26.725,
+      "Gerber_X_mm": 126.15,
+      "Gerber_Y_up_mm": -26.725,
+      "FinishedDrillNominal_mm": 0.2,
+      "PadDiameter_mm": 0.45,
+      "Process": "Epoxy filled + copper capped + planarized; ENIG solderable finish"
+    }
+  ]
+}

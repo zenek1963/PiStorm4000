@@ -1,0 +1,4 @@
+Designator,Value,Footprint,Side,Reason,NativeOriginX_mm,NativeOriginY_mm
+EXT,P4000_DIAGNOSTIC_3V3_ONLY,PinHeader_2x05_P2.54mm_Vertical_HOLD,top,Through-hole; separate selective/hand assembly; excluded from automatic SMT CPL,47.0,66.0
+J400,KEL_8817-200-170S-F,KEL_8817_200_A3660_SQUARE_PIN1,bottom,Through-hole; separate selective/hand assembly; excluded from automatic SMT CPL,57.4354,88.1267
+JTAG1,CPLD_3V3_JTAG_HOLD,JTAG_2x05_P2.54_OUR_MAP_HOLD,top,Through-hole; separate selective/hand assembly; excluded from automatic SMT CPL,169.5,69.5

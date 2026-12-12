@@ -1,0 +1,39 @@
+{
+  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "pair_records": 536,
+  "unique_pairs": 302,
+  "improved_unique_pairs": 43,
+  "longer_unique_pairs": [
+    {
+      "group": "bus-fpga_to_channel",
+      "label": "A16",
+      "net": "P32SRC_DA1",
+      "source": "U1.70",
+      "receiver": "U9.9",
+      "mm": "58.211101",
+      "vias": "6",
+      "V210_mm": 58.294543,
+      "V210_vias": 6,
+      "shorter_by_mm": -0.083442
+    }
+  ],
+  "KEL_first": 97,
+  "KEL_shorter_count": 11,
+  "KEL_net_reduction_mm": 4.498806,
+  "KEL_over_101_6_before": 17,
+  "KEL_over_101_6_after": 17,
+  "KEL_max_mm": 135.811866,
+  "qualified_ground_contacts": 353,
+  "reference_change_vias": 855,
+  "worst_return_mm": 4.952625,
+  "over_5_mm": [],
+  "DA1_return": {
+    "net": "P32SRC_DA1",
+    "xy": [
+      98.5,
+      50.25
+    ],
+    "nearest_ground": "5e56593c-cc3a-5285-b39a-109401eac2e3",
+    "mm": 2.654242
+  }
+}

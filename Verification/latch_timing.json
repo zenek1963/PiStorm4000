@@ -1,0 +1,727 @@
+{
+  "pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "inputs_sha256": {
+    "p4000_v149_da_pad_adapter.v": "32886c1f7e42a14a4f2a26c9624a9a1897f98b61d126ad1f6627f6b4ef6a6253",
+    "p4000_v198_fpga_top_generic.json": "a928c0e08de802d1370ce725204305400fc3282bfeb8ec1ef9699aaca2aff597",
+    "SOURCE_RECEIVER_PATHS.json": "4775d23f7ba28d64a78abb89008c39344dbb149dbab867858fac50f8fcdb3736",
+    "schematic-netlist.xml": "f8b9e3beee2c9b07a78a87ad32b18d3dd4a5be697e776875add8775bfd308b72",
+    "BOM_PROCUREMENT_FULL.csv": "368217d6cd3be4e2fc6c0a9c1a5c6390db8d3ad199a44dc262c64c73465071b9",
+    "OUTPUT_SHA256.json": "08c23fc835dfe4a5743584244b10018218600d23db72a81229fe673184ea0888",
+    "PIN_MANIFEST.json": "f7459c0c87f16168a0c11a47829a964acb6be44c905a972935dd75de642ff567",
+    "GENERIC_BUILD_RESULT.json": "e325b0cbddca99cdee2a388703d44bc0c2e72d4e1ed65bef92bec8dda7bafb3a"
+  },
+  "launch_interval_ns": {
+    "setup_to_close": 40.0,
+    "hold_after_close": 20.0,
+    "LE_high": 20.0
+  },
+  "SN74LVC573APWR_requirements_ns": {
+    "setup": 2.0,
+    "hold": 1.5,
+    "min_LE_high": 3.3
+  },
+  "limits": "Screening only. Allowance must cover relative FPGA clock-to-pin delay, OE delay, PVT, clock uncertainty, loading, reflections and modelling error.",
+  "included_board_model": "PCB flight estimate only. External microstrip epsilon_eff formula uses epsilon_r=4.1, dielectric h=0.0994mm and each trace width; interior uses epsilon_r=4.6; via barrels use epsilon_r=4.6. Screening low/high uses exterior epsilon 1..4.1, interior 4.4..4.6 and barrel 4.1..4.6. These are model ranges, NOT toleranced timing guarantees. Soldermask dispersion, coupling, discontinuities, package delay and device IO/logic delay omitted.",
+  "channels": [
+    {
+      "A": 0,
+      "DA": 10,
+      "source": "U1.48",
+      "receiver": "U10.8",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.4956844864963346,
+        0.746535199166351
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.75712745752022,
+      "hold_allowance_ns": 18.406428450552998,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 1,
+      "DA": 3,
+      "source": "U1.54",
+      "receiver": "U10.6",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.42773519348541916,
+        0.6720928958502056
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.831569760836366,
+      "hold_allowance_ns": 18.338479157542082,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 2,
+      "DA": 28,
+      "source": "U1.86",
+      "receiver": "U8.3",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.864667970953174,
+        1.0822245278232252
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.19017803589119,
+      "hold_allowance_ns": 17.993708182653215,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 3,
+      "DA": 25,
+      "source": "U1.83",
+      "receiver": "U8.5",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.8713172205751685,
+        1.1283623826256495
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.14404018108877,
+      "hold_allowance_ns": 18.00035743227521,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 4,
+      "DA": 18,
+      "source": "U1.81",
+      "receiver": "U8.7",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.7478591013473856,
+        0.9552683739762887
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.317134189738134,
+      "hold_allowance_ns": 17.876899313047424,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 5,
+      "DA": 15,
+      "source": "U1.71",
+      "receiver": "U8.9",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.6363035302849708,
+        0.8653282801818534
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.407074283532566,
+      "hold_allowance_ns": 17.76534374198501,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 6,
+      "DA": 5,
+      "source": "U1.56",
+      "receiver": "U10.4",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        1.0279210898031634,
+        1.3798487518379354
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.12381390484864,
+      "hold_allowance_ns": 18.93866505385983,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 7,
+      "DA": 8,
+      "source": "U1.59",
+      "receiver": "U10.2",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.71128221962719,
+        0.9439062884098559
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.559756368276716,
+      "hold_allowance_ns": 18.622026183683854,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 8,
+      "DA": 11,
+      "source": "U1.47",
+      "receiver": "U10.9",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.48315332246863407,
+        0.7643864183369435
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.73927623834963,
+      "hold_allowance_ns": 18.3938972865253,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 9,
+      "DA": 2,
+      "source": "U1.53",
+      "receiver": "U10.7",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.6032565830636285,
+        0.7966194929186744
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.7070431637679,
+      "hold_allowance_ns": 18.514000547120293,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 10,
+      "DA": 29,
+      "source": "U1.87",
+      "receiver": "U8.2",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.5911911815387583,
+        0.7262245613453013
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.54617800236912,
+      "hold_allowance_ns": 17.720231393238798,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 11,
+      "DA": 24,
+      "source": "U1.84",
+      "receiver": "U8.4",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.9895308276258719,
+        1.1444076599342377
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.127994903780184,
+      "hold_allowance_ns": 18.11857103932591,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 12,
+      "DA": 19,
+      "source": "U1.82",
+      "receiver": "U8.6",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.6837814874729098,
+        0.8169698552261958
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.455432708488225,
+      "hold_allowance_ns": 17.81282169917295,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 13,
+      "DA": 14,
+      "source": "U1.72",
+      "receiver": "U8.8",
+      "LE_receiver": "U8.11",
+      "data_copper_ns": [
+        0.7652266105789705,
+        0.8710118812364686
+      ],
+      "LE_copper_ns": [
+        1.2724025637144236,
+        1.3709597882999591
+      ],
+      "setup_allowance_ns": 38.40139068247795,
+      "hold_allowance_ns": 17.89426682227901,
+      "LE_width_allowance_ns": 16.601442775414462
+    },
+    {
+      "A": 14,
+      "DA": 4,
+      "source": "U1.55",
+      "receiver": "U10.5",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.7084044392505796,
+        1.0935195321578632
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.41014312452871,
+      "hold_allowance_ns": 18.619148403307243,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 15,
+      "DA": 9,
+      "source": "U1.58",
+      "receiver": "U10.3",
+      "LE_receiver": "U10.11",
+      "data_copper_ns": [
+        0.4954716541348959,
+        0.599899766868722
+      ],
+      "LE_copper_ns": [
+        0.5036626566865737,
+        0.5892560359433349
+      ],
+      "setup_allowance_ns": 37.90376288981785,
+      "hold_allowance_ns": 18.40621561819156,
+      "LE_width_allowance_ns": 16.614406620743235
+    },
+    {
+      "A": 16,
+      "DA": 1,
+      "source": "U1.70",
+      "receiver": "U9.9",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.30802096485845887,
+        0.40636990914152116
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 38.56025048295672,
+      "hold_allowance_ns": 17.755779296080327,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 17,
+      "DA": 6,
+      "source": "U1.68",
+      "receiver": "U9.7",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.3310163752451885,
+        0.49639997220935195
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 38.47022041988889,
+      "hold_allowance_ns": 17.778774706467058,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 18,
+      "DA": 16,
+      "source": "U1.66",
+      "receiver": "U9.5",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.8840743543687025,
+        1.2764286484946394
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 37.690191743603606,
+      "hold_allowance_ns": 18.331832685590573,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 19,
+      "DA": 26,
+      "source": "U1.61",
+      "receiver": "U9.3",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.4903751742516324,
+        0.7725466106833782
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 38.194073781414865,
+      "hold_allowance_ns": 17.938133505473502,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 20,
+      "DA": 12,
+      "source": "U1.38",
+      "receiver": "U11.9",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        1.182297086370199,
+        1.5431637546670287
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.01133260054618,
+      "hold_allowance_ns": 18.990110655915924,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 21,
+      "DA": 21,
+      "source": "U1.40",
+      "receiver": "U11.7",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.8215486955497728,
+        0.933807230013932
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.62068912519928,
+      "hold_allowance_ns": 18.629362265095498,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 22,
+      "DA": 22,
+      "source": "U1.42",
+      "receiver": "U11.5",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.5086360647418068,
+        0.7655727853544491
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.78892356985876,
+      "hold_allowance_ns": 18.316449634287533,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 23,
+      "DA": 30,
+      "source": "U1.45",
+      "receiver": "U11.3",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.7708271733744031,
+        0.9366070406148721
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.61788931459834,
+      "hold_allowance_ns": 18.57864074292013,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 24,
+      "DA": 0,
+      "source": "U1.69",
+      "receiver": "U9.8",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.2548217983969183,
+        0.33707623582920326
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 38.62954415626904,
+      "hold_allowance_ns": 17.702580129618788,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 25,
+      "DA": 7,
+      "source": "U1.67",
+      "receiver": "U9.6",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.38538651969486765,
+        0.5216378222094631
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 38.44498256988878,
+      "hold_allowance_ns": 17.83314485091674,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 26,
+      "DA": 17,
+      "source": "U1.65",
+      "receiver": "U9.4",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        1.3887478409985596,
+        1.6150420575181275
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 37.35157833458012,
+      "hold_allowance_ns": 18.836506172220428,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 27,
+      "DA": 27,
+      "source": "U1.60",
+      "receiver": "U9.2",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.5301259681112596,
+        0.5536059896171094
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 38.41301440248113,
+      "hold_allowance_ns": 17.97788429933313,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    {
+      "A": 28,
+      "DA": 13,
+      "source": "U1.39",
+      "receiver": "U11.8",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        1.178897167997962,
+        1.4924476179201684
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.06204873729304,
+      "hold_allowance_ns": 18.98671073754369,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 29,
+      "DA": 20,
+      "source": "U1.41",
+      "receiver": "U11.6",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.7477537956641686,
+        0.8176672821584354
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.73682907305477,
+      "hold_allowance_ns": 18.555567365209892,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 30,
+      "DA": 23,
+      "source": "U1.43",
+      "receiver": "U11.4",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.8266546339747396,
+        1.1751324386864497
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.37936391652676,
+      "hold_allowance_ns": 18.634468203520466,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    {
+      "A": 31,
+      "DA": 31,
+      "source": "U1.46",
+      "receiver": "U11.2",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        0.7241347605239459,
+        0.8458213238222755
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.70867503139093,
+      "hold_allowance_ns": 18.53194833006967,
+      "LE_width_allowance_ns": 16.562309924758935
+    }
+  ],
+  "worst": {
+    "setup_allowance_ns": {
+      "A": 20,
+      "DA": 12,
+      "source": "U1.38",
+      "receiver": "U11.9",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        1.182297086370199,
+        1.5431637546670287
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.01133260054618,
+      "hold_allowance_ns": 18.990110655915924,
+      "LE_width_allowance_ns": 16.562309924758935
+    },
+    "hold_allowance_ns": {
+      "A": 24,
+      "DA": 0,
+      "source": "U1.69",
+      "receiver": "U9.8",
+      "LE_receiver": "U9.11",
+      "data_copper_ns": [
+        0.2548217983969183,
+        0.33707623582920326
+      ],
+      "LE_copper_ns": [
+        0.9666203920982428,
+        1.052241668778131
+      ],
+      "setup_allowance_ns": 38.62954415626904,
+      "hold_allowance_ns": 17.702580129618788,
+      "LE_width_allowance_ns": 16.61437872332011
+    },
+    "LE_width_allowance_ns": {
+      "A": 20,
+      "DA": 12,
+      "source": "U1.38",
+      "receiver": "U11.9",
+      "LE_receiver": "U11.11",
+      "data_copper_ns": [
+        1.182297086370199,
+        1.5431637546670287
+      ],
+      "LE_copper_ns": [
+        0.5544963552132113,
+        0.6921864304542761
+      ],
+      "setup_allowance_ns": 37.01133260054618,
+      "hold_allowance_ns": 18.990110655915924,
+      "LE_width_allowance_ns": 16.562309924758935
+    }
+  },
+  "STERM": {
+    "reference": "Clock crossing at U1.124. Assume KEL presents MC68030 25 MHz synchronous input times.",
+    "bus_setup_hold_ns": [
+      2.0,
+      8.0
+    ],
+    "clock_copper_low_high_ns": [
+      0.9878716051668326,
+      1.2005070759342982
+    ],
+    "sterm_copper_low_high_ns": [
+      0.8234331495796539,
+      1.1042112390534804
+    ],
+    "nominal_fabric_sample_ns": 2.5,
+    "cases": [
+      {
+        "U30_temperature": "-40..85 C",
+        "U30_tpd_min_max_ns": [
+          1.4,
+          4.1
+        ],
+        "latest_data_valid_ns": 0.8163396338866478,
+        "earliest_end_of_data_valid_ns": 4.922926073645355,
+        "setup_allowance_ns": 1.6836603661133522,
+        "hold_allowance_ns": 2.422926073645355
+      },
+      {
+        "U30_temperature": "-40..125 C",
+        "U30_tpd_min_max_ns": [
+          1.2,
+          4.6
+        ],
+        "latest_data_valid_ns": 1.5163396338866477,
+        "earliest_end_of_data_valid_ns": 4.222926073645354,
+        "setup_allowance_ns": 0.9836603661133523,
+        "hold_allowance_ns": 1.722926073645354
+      }
+    ],
+    "assumed_U30_load_pF": 50,
+    "assumed_U30_edge_ns_at_most": 2.5,
+    "remaining": [
+      "Motherboard clock and STERM skew at KEL, threshold and SI",
+      "Unequal actual U30 loads and rise/fall times",
+      "U1 pad-to-register delay and register setup/hold, clock insertion and PLL phase error/jitter",
+      "STA for cpu25 phase marker and actual receiving FF enable window"
+    ]
+  },
+  "cold_latch_start": {
+    "LE": "U1.89 is a user GPIO; weak pull-up before configuration completes. Four active-high LE inputs, no external pull-down.",
+    "bank_OE": "U8/U9/U10/U11 pin 1. R18 1k to their VCC. Q31-Q32 must both conduct to drive OE low.",
+    "lower_gate": "Q31.1 HW_POWER_GOOD",
+    "upper_gate": "Q32.1 U20.33 ADDR_ENABLE; R332 1k to GND.",
+    "commissioning": "U20.39, R337 1k to GND, R345 DNP; READY U20.25 / U1.138 CBSEL1, R338 1k to GND.",
+    "configuration_mode": "SPI passive requested via R13 1k to GND on SS_N (U1.31 / JGPIO.18); sampled on CRESET_N release.",
+    "expected": "With nominal rails, inactive enable and an undriven commissioning header, OE high isolates the address outputs even while the latch is transparent.",
+    "measurement_required": "Observe CRESET_N, CDONE, ADDR_LE and the bank OE pins through first power application, configuration, entry to user mode and reconfiguration.",
+    "measured_on_hardware": false
+  },
+  "vendor_fit_STA": false,
+  "measured_on_hardware": false,
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/sn74lvc573a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf",
+    "https://www.nxp.com/docs/en/data-sheet/MC68030EC.pdf",
+    "https://www.nxp.com/docs/en/reference-manual/MC68030UM.pdf",
+    "https://www.efinixinc.com/docs/trion8-ds-v5.2.pdf"
+  ]
+}

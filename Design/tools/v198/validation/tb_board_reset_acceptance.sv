@@ -1,0 +1,107 @@
+`timescale 1ns/1ps
+// Independent black-box test. Uses public GPIO registers and physical outputs;
+// no force/release, internal-state write, mocked transport, or DUT helper calls.
+module tb_board_reset_acceptance;
+reg clk100=0,cpu25=0,pll_locked=0,freeze_cpu=0;
+// Actual PLL: CLKOUT0=25 MHz/0 deg, CLKOUT1=100 MHz/+90 deg.
+// At each CPU edge the first fabric rising edge is 2.5 ns later.
+initial begin #2.5; forever begin clk100=1; #5; clk100=0; #5; end end
+always #20 if(!freeze_cpu) cpu25=~cpu25;
+reg [2:0] PI_A=0;
+reg [15:0] PI_D_IN=0;
+reg PI_RD=1,PI_WR=1,PI_RESET_REQUEST=1;
+wire [15:0] PI_D_OUT,PI_D_OE;
+wire [2:0] PI_IPL_N;
+wire PI_RESET_SENSE_N;
+wire [31:0] DA_OUT,DA_OE;
+wire ADDR_LE,ADDR_REQUEST_N,DATA_REQUEST_N,CTRL_REQUEST_N;
+wire MC_AS_N_OUT,MC_DS_N_OUT,MC_RW_OUT,MC_RMC_N_OUT,MC_CIOUT_N_OUT;
+reg BUS_CIIN_N=1;
+wire [1:0] MC_SIZE_OUT;
+wire [2:0] MC_FC_OUT;
+reg BUS_CPURST_N=1,BUS_RESET_SENSE_N=1;
+reg [2:0] BUS_IPL_N=7;
+reg FPGA_POWER_GOOD=1,HOLD_REQ=0,NEW_CYCLE_PERMIT=1;
+wire QUIESCENT_ACK,FPGA_READY,RESET_REQUEST,pll_reset_n;
+wire [9:0] CTRL_PAD_OE;
+wire PI_CONFIG_DONE;
+p4000_v198_fpga_top dut(.*,
+ .DA_IN(32'd0),.BUS_DSACK_N(2'b11),.BUS_STERM_N(1'b1),.BUS_BERR_N(1'b1),
+ .BUS_HALT_N(1'b1),.BUS_AVEC_N(1'b1));
+integer checks=0,scenarios=0;
+reg [15:0] status;
+task check(input bit ok,input string why);
+ begin checks=checks+1;if(!ok)begin $display("RESET_ACCEPT_FAIL|t=%0t|%s",$time,why);$fatal(1);end end
+endtask
+task ticks(input integer n);begin repeat(n) @(negedge clk100);end endtask
+task gpio_write(input [2:0] address,input [15:0] data);
+ begin
+  @(negedge clk100);PI_RD=1;PI_WR=1;PI_A=address;PI_D_IN=data;
+  ticks(8);PI_WR=0;ticks(8);PI_WR=1;ticks(8);
+ end
+endtask
+task gpio_read(input [2:0] address,output [15:0] value);
+ begin
+  @(negedge clk100);PI_A=address;PI_WR=1;PI_RD=0;ticks(8);
+  check(PI_D_OE===16'hffff,"read data output enable");value=PI_D_OUT;
+  PI_RD=1;ticks(8);check(PI_D_OE===16'h0000,"read data output released");
+ end
+endtask
+task get_status;
+ begin gpio_write(7,16'd3);gpio_read(7,status);end
+endtask
+task idle_outputs;
+ begin
+  check(DA_OE===0 && !ADDR_LE && ADDR_REQUEST_N && DATA_REQUEST_N && CTRL_REQUEST_N && !CTRL_PAD_OE,
+        "disarmed reset must keep address/data/control outputs isolated");
+ end
+endtask
+task pass(input string why);begin scenarios=scenarios+1;$display("RESET_ACCEPT_SCENARIO|%0d|%s",scenarios,why);end endtask
+initial begin
+ ticks(4);pll_locked=1;ticks(100);
+ check(FPGA_READY,"valid related clocks and PG qualify ready");
+ check(!RESET_REQUEST,"power-on GPIO high must not request reset");idle_outputs;
+ get_status;check(!status[0]&&!status[1]&&status[14],"startup disarmed, nonfatal, commissionable");
+ pass("startup high inhibited");
+ PI_RESET_REQUEST=0;ticks(10);PI_RESET_REQUEST=1;ticks(10);
+ check(RESET_REQUEST,"low then high while safely disarmed requests reset");
+ BUS_CPURST_N=0;BUS_RESET_SENSE_N=0;ticks(30);
+ check(RESET_REQUEST,"reset request held through its own reset feedback");
+ check(!PI_RESET_SENSE_N,"motherboard reset sense reaches Pi");idle_outputs;
+ get_status;check(!status[0]&&!status[1]&&!status[14],"requested motherboard reset remains disarmed and nonfatal");
+ PI_RESET_REQUEST=0;ticks(10);check(!RESET_REQUEST,"GPIO low releases request");
+ BUS_CPURST_N=1;BUS_RESET_SENSE_N=1;ticks(20);
+ get_status;check(!status[0]&&!status[1]&&status[14],"reset release does not arm host automatically");
+ pass("request survives motherboard feedback and release remains disarmed");
+ gpio_write(7,16'ha101);get_status;check(status[0]&&!status[1],"explicit ARM accepted");
+ PI_RESET_REQUEST=1;ticks(20);check(!RESET_REQUEST,"armed reset request rejected");
+ gpio_write(7,16'ha100);get_status;check(!status[0]&&!status[1],"clean DISARM accepted");
+ ticks(20);check(!RESET_REQUEST,"unsafe edge never replays after later DISARM");
+ PI_RESET_REQUEST=0;ticks(10);PI_RESET_REQUEST=1;ticks(10);
+ check(RESET_REQUEST,"new low-high retry after DISARM accepted");
+ PI_RESET_REQUEST=0;ticks(10);pass("unsafe armed edge requires explicit low retry");
+ BUS_IPL_N=3;ticks(10);check(PI_IPL_N===3,"stable IPL forwarded");
+ BUS_IPL_N=7;ticks(10);check(PI_IPL_N===7,"IPL release forwarded");pass("IPL stable states forwarded");
+ PI_RESET_REQUEST=1;ticks(10);check(RESET_REQUEST,"reset request before PG loss");
+ @(negedge clk100);#1 FPGA_POWER_GOOD=0;#1;
+ check(!FPGA_READY && !RESET_REQUEST,"asynchronous PG fall inhibits READY and reset request");
+ idle_outputs;#1 FPGA_POWER_GOOD=1;ticks(60);
+ check(!FPGA_READY && !RESET_REQUEST,"short PG glitch remains latched and cannot replay request");
+ pass("short asynchronous PG pulse inhibits and latches");
+ pll_locked=0;ticks(4);pll_locked=1;ticks(100);
+ check(FPGA_READY && !RESET_REQUEST,"new common reset recovers PG but startup-high reset stays inhibited");
+ get_status;check(!status[0]&&!status[1],"common reset requires fresh ARM");idle_outputs;
+ pass("new common reset does not replay reset or ARM");
+ freeze_cpu=1;ticks(12);
+ check(!FPGA_READY,"missing related CPU marker while fabric runs inhibits READY");idle_outputs;
+ freeze_cpu=0;ticks(50);check(!FPGA_READY,"restored CPU marker cannot clear latched power/clock fault");
+ pass("malformed related phase fails closed while fabric clock runs");
+ pll_locked=0;#1;check(!FPGA_READY&&!RESET_REQUEST,"PLL lock loss asynchronously clears board permission");
+ ticks(4);pll_locked=1;ticks(100);
+ check(FPGA_READY,"new PLL lock and valid phase requalify board");get_status;
+ check(!status[0]&&!status[1],"PLL recovery still requires explicit fresh ARM");
+ pass("PLL loss and fresh-lock recovery");
+ $display("RESET_ACCEPT_PASS|scenarios=%0d|checks=%0d",scenarios,checks);$finish;
+end
+initial begin #1000000;$fatal(1,"black-box reset test timeout");end
+endmodule

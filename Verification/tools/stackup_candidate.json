@@ -1,0 +1,111 @@
+{
+  "checked_date": "2026-11-11",
+  "stackup_code": "JLC06161H-3313E",
+  "nominal_order_thickness_mm": 1.6,
+  "published_stackup_sum_mm": 1.6504,
+  "layer_roles": {
+    "F.Cu": "Signal/components",
+    "In1.Cu": "GND",
+    "In2.Cu": "Signal/power",
+    "In3.Cu": "Signal/power",
+    "In4.Cu": "GND",
+    "B.Cu": "Signal/components"
+  },
+  "copper_mm": [
+    0.035,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.035
+  ],
+  "dielectric_gaps": [
+    {
+      "between": [
+        "F.Cu",
+        "In1.Cu"
+      ],
+      "materials": [
+        {
+          "type": "prepreg",
+          "material": "3313",
+          "thickness_mm": 0.0994,
+          "er": 4.1
+        }
+      ]
+    },
+    {
+      "between": [
+        "In1.Cu",
+        "In2.Cu"
+      ],
+      "materials": [
+        {
+          "type": "core",
+          "material": "FR4",
+          "thickness_mm": 0.1,
+          "er": 4.6
+        }
+      ]
+    },
+    {
+      "between": [
+        "In2.Cu",
+        "In3.Cu"
+      ],
+      "materials": [
+        {
+          "type": "prepreg",
+          "material": "7628",
+          "thickness_mm": 0.2104,
+          "er": 4.4
+        },
+        {
+          "type": "core",
+          "material": "FR4",
+          "thickness_mm": 0.7,
+          "er": 4.6
+        },
+        {
+          "type": "prepreg",
+          "material": "7628",
+          "thickness_mm": 0.2104,
+          "er": 4.4
+        }
+      ]
+    },
+    {
+      "between": [
+        "In3.Cu",
+        "In4.Cu"
+      ],
+      "materials": [
+        {
+          "type": "core",
+          "material": "FR4",
+          "thickness_mm": 0.1,
+          "er": 4.6
+        }
+      ]
+    },
+    {
+      "between": [
+        "In4.Cu",
+        "B.Cu"
+      ],
+      "materials": [
+        {
+          "type": "prepreg",
+          "material": "3313",
+          "thickness_mm": 0.0994,
+          "er": 4.1
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://jlcpcb.com/impedance",
+    "https://jlcpcb.com/capabilities/pcb-capabilities/"
+  ],
+  "status": "CANDIDATE_CAM_CONFIRMATION_REQUIRED"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "report": "../../../Verification/HDL/bus_contract.json",
+  "qualification": "HOLD"
+}

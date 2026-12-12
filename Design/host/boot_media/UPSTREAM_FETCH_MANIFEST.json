@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "status": "OFFICIAL_PINNED_FILES_VERIFIED_NOT_HARDWARE_BOOT_QUALIFIED",
+  "retrieved_utc_date": "2026-11-11",
+  "firmware_repository": "https://github.com/raspberrypi/firmware",
+  "firmware_commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+  "firmware_commit_date": "2026-11-09T14:00:43Z",
+  "firmware_commit_url": "https://github.com/raspberrypi/firmware/commit/016253866bbd6c77fcb2a744a97d81e79ad4884f",
+  "firmware_selection": "Current official master resolved by git ls-remote and GitHub commit API; all boot binaries from this single immutable commit.",
+  "linux_source_commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+  "linux_source_commit_provenance": "raspberrypi/firmware extra/git_hash at the same pinned commit",
+  "platform": "Raspberry Pi 3 Model A+ / BCM2837",
+  "dtb_filename": "bcm2710-rpi-3-b-plus.dtb",
+  "dtb_filename_explanation": "Official firmware maps Pi 3A+ to the 3B+ equivalent automatically. bcm2710-rpi-3-a-plus.dtb is not a file in this official boot tree; no binary is renamed.",
+  "matching_pair": [
+    "start.elf",
+    "fixup.dat"
+  ],
+  "boot_files": [
+    "bootcode.bin",
+    "start.elf",
+    "fixup.dat",
+    "bcm2710-rpi-3-b-plus.dtb"
+  ],
+  "licenses": {
+    "bootcode.bin/start.elf/fixup.dat": "raspberrypi/LICENCE.broadcom; unmodified binaries for use on Raspberry Pi devices only",
+    "bcm2710-rpi-3-b-plus.dtb": "raspberrypi/COPYING.linux GPL v2; corresponding DTS/include closure and upstream license texts included in dtb_source/linux",
+    "DTS includes": "Original per-file notices retained; GPL-2.0 plus original alternative MIT/BSD-2-Clause license texts included"
+  },
+  "required_external_kernel": "../integration/experimental_build/Emu68.img; staged only after matching build manifest SHA verification",
+  "excluded": [
+    "Linux kernel images/modules",
+    "Kickstart ROM",
+    "Caffeine/Coffeine image",
+    "start_x.elf/fixup_x.dat",
+    "custom DT overlays",
+    "Pi 4/5 firmware"
+  ],
+  "documentation": [
+    {
+      "url": "https://www.raspberrypi.com/documentation/computers/configuration.html",
+      "supports": "Boot files, matched start/fixup pairs, Pi 3A+ automatic 3B+ DTB mapping, i2c_vc parameter aliases"
+    },
+    {
+      "url": "https://www.raspberrypi.com/documentation/computers/config_txt.html",
+      "supports": "gpio input directive, deferred application after power-on, empty dtoverlay HAT suppression, arm_64bit and kernel filename"
+    }
+  ],
+  "files": [
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "COPYING",
+      "destination": "dtb_source/linux/COPYING",
+      "sha256": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0",
+      "bytes": 496,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/COPYING"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "LICENSES/preferred/BSD-2-Clause",
+      "destination": "dtb_source/linux/LICENSES/preferred/BSD-2-Clause",
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/LICENSES/preferred/BSD-2-Clause",
+      "bytes": 1641,
+      "sha256": "6313108c23efffa36948f8b2cff1560a5935373b527b0e1a837cc77e6ed1bacd"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "LICENSES/preferred/GPL-2.0",
+      "destination": "dtb_source/linux/LICENSES/preferred/GPL-2.0",
+      "sha256": "8780e78a1a737e127f25a65f6d95269bffd36158dc261114de7859b490bfc5aa",
+      "bytes": 18600,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/LICENSES/preferred/GPL-2.0"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "LICENSES/preferred/MIT",
+      "destination": "dtb_source/linux/LICENSES/preferred/MIT",
+      "sha256": "323c587d0ccf10e376f8bf9a7f31fb4ca6078105194b42e0b1e0ee2bc9bde71f",
+      "bytes": 1372,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/LICENSES/preferred/MIT"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm2708-rpi.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm2708-rpi.dtsi",
+      "sha256": "7a597f1f8b9b3b69c61ba4b533e1d015603ea3093646660ef06a5c75585f60c5",
+      "bytes": 1085,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm2708-rpi.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm2709-rpi.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm2709-rpi.dtsi",
+      "sha256": "669d74968cd395cbaa877a34892be1abc3050a906f92ca951bcb7bac154fccbb",
+      "bytes": 137,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm2709-rpi.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm270x-rpi.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm270x-rpi.dtsi",
+      "sha256": "b090e0919c3133ea508e9901ae6e8acf0f64b92bc28df0241675fdbaad36d936",
+      "bytes": 4272,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm270x-rpi.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm270x.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm270x.dtsi",
+      "sha256": "163830d18fe9125581132c3e0b26be9fff15b5515fe4de04f89811d4f666555c",
+      "bytes": 5576,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm270x.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm2710-rpi-3-b-plus.dts",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm2710-rpi-3-b-plus.dts",
+      "sha256": "59fe6a511b23be3c41acaa39c36876b179c17ff40f6e69a66f2cb73c108c4227",
+      "bytes": 5396,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm2710-rpi-3-b-plus.dts"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm2710.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm2710.dtsi",
+      "sha256": "5a82dab2fe22ac151d80893c03c7168f4b76ee39986849b9f9ce1d71ddda5307",
+      "bytes": 572,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm2710.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm271x-rpi-bt.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm271x-rpi-bt.dtsi",
+      "sha256": "3f6c24bf8b3c82f8ac65d95447e41f976d7d59f61e83404211e6840bd393ac1f",
+      "bytes": 1008,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm271x-rpi-bt.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm2835-common.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm2835-common.dtsi",
+      "sha256": "2358a72058240e561633f32817ce1f4fd95695ccfac496776c90b362ce407faf",
+      "bytes": 4413,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm2835-common.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm2835-rpi.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm2835-rpi.dtsi",
+      "sha256": "7142bfd3bec96945b30b45f72cd2bc70ed8cddbff3961a896a58b60e57ac5350",
+      "bytes": 1529,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm2835-rpi.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm2837.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm2837.dtsi",
+      "sha256": "f984c5e2e25ce31b829ea2f2d3ea74767bd9667f27f8470d037b3b59693288a8",
+      "bytes": 4046,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm2837.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm283x-rpi-csi1-2lane.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm283x-rpi-csi1-2lane.dtsi",
+      "sha256": "76394f4cd01cec0c60308b8d0a701168839dd27d67e048893a8fed3a91f9b32e",
+      "bytes": 80,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm283x-rpi-csi1-2lane.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm283x-rpi-i2c0mux_0_44.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm283x-rpi-i2c0mux_0_44.dtsi",
+      "sha256": "ec3234c7e3c80c2c9f5a1428218d8563a83839c9aab5afc595355c549cf8cee6",
+      "bytes": 71,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm283x-rpi-i2c0mux_0_44.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm283x-rpi-lan7515.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm283x-rpi-lan7515.dtsi",
+      "sha256": "3f9181212da906684ddb587c225e2918394fe2c0e0a2e49401cb74d48d149724",
+      "bytes": 680,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm283x-rpi-lan7515.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm283x-rpi-led-deprecated.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm283x-rpi-led-deprecated.dtsi",
+      "sha256": "399b1fd448d1ea9e06d9df3fc47af6219dfc3fa62aec010c8aea3bba80174f6a",
+      "bytes": 344,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm283x-rpi-led-deprecated.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "arch/arm/boot/dts/broadcom/bcm283x.dtsi",
+      "destination": "dtb_source/linux/arch/arm/boot/dts/broadcom/bcm283x.dtsi",
+      "sha256": "7448dadeacb1b2050dcd92d7917410fcb80ef6e65673aa6694358becd761b479",
+      "bytes": 12705,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/arch/arm/boot/dts/broadcom/bcm283x.dtsi"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/clock/bcm2835-aux.h",
+      "destination": "dtb_source/linux/include/dt-bindings/clock/bcm2835-aux.h",
+      "sha256": "dc23120c76da89b71ffe5fdb6201a979cbbe8dcbe399d5c6e853cd163a2ad34b",
+      "bytes": 227,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/clock/bcm2835-aux.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/clock/bcm2835.h",
+      "destination": "dtb_source/linux/include/dt-bindings/clock/bcm2835.h",
+      "sha256": "6be4dec6ec320185e3ebf243ec06b61e687493e0c9500f0e486d2dec639ad0b6",
+      "bytes": 1651,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/clock/bcm2835.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/gpio/gpio.h",
+      "destination": "dtb_source/linux/include/dt-bindings/gpio/gpio.h",
+      "sha256": "5423b3866877ead0920ec978b5b072f06087443033a72445b39faed8f288ddc1",
+      "bytes": 1251,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/gpio/gpio.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/interrupt-controller/irq.h",
+      "destination": "dtb_source/linux/include/dt-bindings/interrupt-controller/irq.h",
+      "sha256": "392400a309a54ea5b1a2ac2e52773d3ab68e07323109b9aed88a69fedc74e082",
+      "bytes": 611,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/interrupt-controller/irq.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/net/microchip-lan78xx.h",
+      "destination": "dtb_source/linux/include/dt-bindings/net/microchip-lan78xx.h",
+      "sha256": "7a10194d138383ca360f85f07de633e5fba5d0ae505aca8ac5c16c2cbb3cd47d",
+      "bytes": 730,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/net/microchip-lan78xx.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/pinctrl/bcm2835.h",
+      "destination": "dtb_source/linux/include/dt-bindings/pinctrl/bcm2835.h",
+      "sha256": "6e69e0b5192871926db2fc6a15bab467d1bec5b9fda31a74603fbef84b555673",
+      "bytes": 670,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/pinctrl/bcm2835.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/power/raspberrypi-power.h",
+      "destination": "dtb_source/linux/include/dt-bindings/power/raspberrypi-power.h",
+      "sha256": "eae21118acf3c5ec97e48b81424cbaadeb9391f3a5cba3b8aba7badb3a62d2e6",
+      "bytes": 1126,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/power/raspberrypi-power.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "include/dt-bindings/soc/bcm2835-pm.h",
+      "destination": "dtb_source/linux/include/dt-bindings/soc/bcm2835-pm.h",
+      "sha256": "afbc90d64fc82a3e0a2de961a3c845c78971695b565d2c7f4683db8fdb3f008f",
+      "bytes": 845,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/include/dt-bindings/soc/bcm2835-pm.h"
+    },
+    {
+      "repository": "raspberrypi/linux",
+      "commit": "0b41724521c9adf5399409d02aece6c1df0a4432",
+      "path": "scripts/Makefile.lib",
+      "destination": "dtb_source/linux/scripts/Makefile.lib",
+      "sha256": "e5c03aa54c5d4fb594072da0bef8682ea962935f31cfe5edf17d2f92efac8f52",
+      "bytes": 18579,
+      "url": "https://raw.githubusercontent.com/raspberrypi/linux/0b41724521c9adf5399409d02aece6c1df0a4432/scripts/Makefile.lib"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "boot/COPYING.linux",
+      "destination": "raspberrypi/COPYING.linux",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/boot/COPYING.linux",
+      "bytes": 18693,
+      "sha256": "af8067302947c01fd9eee72befa54c7e3ef8a48fecde7fd71277f2290b2bf0f7",
+      "git_blob_sha1": "ca442d313d86dc67e0a2e5d584b465bd382cbf5c"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "boot/LICENCE.broadcom",
+      "destination": "raspberrypi/LICENCE.broadcom",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/boot/LICENCE.broadcom",
+      "bytes": 1594,
+      "sha256": "c7283ff51f863d93a275c66e3b4cb08021a5dd4d8c1e7acc47d872fbe52d3d6b",
+      "git_blob_sha1": "d5793b5ffd637a0f19f991d461d9d032e2fc163a"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "README.md",
+      "destination": "raspberrypi/README.md",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/README.md",
+      "bytes": 935,
+      "sha256": "3a26b725dda9591997a51c0497a63001c669d3654c0fcc923fe8159684499871"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "boot/bcm2710-rpi-3-b-plus.dtb",
+      "destination": "raspberrypi/bcm2710-rpi-3-b-plus.dtb",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/boot/bcm2710-rpi-3-b-plus.dtb",
+      "bytes": 35268,
+      "sha256": "50b03677ce2d34ecf8aad91eaaf11a62d75115b35fc1928d00b2f32ffecace77",
+      "git_blob_sha1": "8edfb5cf1019f83a43f4c2d0e8130ca6c7a039b3"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "boot/bootcode.bin",
+      "destination": "raspberrypi/bootcode.bin",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/boot/bootcode.bin",
+      "bytes": 52624,
+      "sha256": "beb5da60b58f6ef334a92801cbf033c08314fae081761e2fdc904d1a7ef457cc",
+      "git_blob_sha1": "925c1fc5398ab28da31e1eed15d15a2abaa9593e"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "boot/fixup.dat",
+      "destination": "raspberrypi/fixup.dat",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/boot/fixup.dat",
+      "bytes": 7379,
+      "sha256": "54de0b50e1f1634b872a88836456a845abdfef21504daf23f83437301a679f56",
+      "git_blob_sha1": "541c8433787fceddce4d94c86131db255c2d1e30"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "extra/git_hash",
+      "destination": "raspberrypi/git_hash",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/extra/git_hash",
+      "bytes": 41,
+      "sha256": "f2ac941eef5ad0f8f0d5fb9c1e2dd39e182874fa9e6cdf7779986775b4cb67bd"
+    },
+    {
+      "repository": "raspberrypi/firmware",
+      "commit": "016253866bbd6c77fcb2a744a97d81e79ad4884f",
+      "path": "boot/start.elf",
+      "destination": "raspberrypi/start.elf",
+      "url": "https://raw.githubusercontent.com/raspberrypi/firmware/016253866bbd6c77fcb2a744a97d81e79ad4884f/boot/start.elf",
+      "bytes": 3027424,
+      "sha256": "b6d71274c1c8a2bd5f1cfe06f1d0f91a34d72c8327befc3c2b6ea1f0f7b55962",
+      "git_blob_sha1": "1ea8d9d45931f075622f14a757ead8f88c1575a4"
+    }
+  ]
+}

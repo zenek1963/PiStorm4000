@@ -1,0 +1,93 @@
+{
+  "result": "SPI_PASS: valid transfer and 6 failure paths, header/data/ROM corruption, GPIO ownership and reset",
+  "netlist_sha256": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+  "verified_bcm": {
+    "5": [
+      14,
+      29,
+      null
+    ],
+    "6": [
+      144,
+      31,
+      null
+    ],
+    "7": [
+      3,
+      26,
+      null
+    ],
+    "10": [
+      29,
+      19,
+      "CDI0"
+    ],
+    "14": [
+      78,
+      8,
+      "CBUS0"
+    ],
+    "15": [
+      79,
+      10,
+      "CBUS1"
+    ],
+    "17": [
+      74,
+      11,
+      "TEST_N"
+    ],
+    "18": [
+      80,
+      12,
+      "CBUS2"
+    ],
+    "22": [
+      30,
+      15,
+      "CCK"
+    ],
+    "23": [
+      32,
+      16,
+      "CSI"
+    ],
+    "24": [
+      31,
+      18,
+      "SS_N"
+    ],
+    "27": [
+      33,
+      13,
+      "CSO"
+    ]
+  },
+  "all_12_VCCIO_pads": [
+    "23",
+    "21",
+    "12",
+    "143",
+    "122",
+    "95",
+    "91",
+    "88",
+    "62",
+    "63",
+    "51",
+    "52"
+  ],
+  "U1_135_to_138_bank": "BANK1E, VCCIO1E on U1.143, P32SRC_VCC 3.3 V",
+  "fpga_loader_sha256": "d7ec93331fcaefad203c92587b874746db0a65db50dc3c81f729f264ba5e2a53",
+  "scenarios": [
+    "MSB first + 128 trailing clocks; GPIO reset and mode/pad ownership",
+    "CSO stuck high",
+    "CSO never high",
+    "timer stopped before POR release",
+    "CSO high before data",
+    "timer stopped inside data",
+    "missing payload",
+    "bad magic, both lengths, both CRCs, both FPGA bytes, first/last ROM byte, truncation, absent data"
+  ],
+  "scope": "Production C loader on a native BCM GPIO/timer test double; no Efinity bitstream, hardware programming or board boot."
+}

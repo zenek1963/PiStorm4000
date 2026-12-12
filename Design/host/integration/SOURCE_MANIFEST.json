@@ -1,0 +1,177 @@
+{
+  "commit": "cf4b8f9f4b5349b499abf80d1bec1082139e9bca",
+  "source_repository": "https://github.com/michalsc/Emu68",
+  "copied_utc": "2026-11-01T12:54:26.066304+00:00",
+  "original_checkout_clean": true,
+  "source_subset_not_build_tree": true,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 16725,
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "lines": 373,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/LICENSE"
+    },
+    {
+      "path": ".gitmodules",
+      "bytes": 317,
+      "sha256": "f41dfa8866b350986d818d8510b86f9db8d85dac461ca4f9a5658d32500b9b54",
+      "lines": 9,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/.gitmodules"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "bytes": 7440,
+      "sha256": "08f493b38b44bac3db044b4f9aa18efe20e5899ebdb41d688b0c737972d3a958",
+      "lines": 215,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/CMakeLists.txt"
+    },
+    {
+      "path": "external/CMakeLists.txt",
+      "bytes": 2231,
+      "sha256": "138644742d00f89e6d7a34f1fdd70c8012e8492bc07bee08fe169e52c04f0fb2",
+      "lines": 40,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/external/CMakeLists.txt"
+    },
+    {
+      "path": "toolchains/aarch64-linux-gnu.cmake",
+      "bytes": 364,
+      "sha256": "b8054e580a1f55d95f860eef59d0ffa104d69d4e3376ee3fbe864097f1fad5a9",
+      "lines": 11,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/toolchains/aarch64-linux-gnu.cmake"
+    },
+    {
+      "path": "include/M68k.h",
+      "bytes": 14973,
+      "sha256": "4d589cbb0bb99a266a7d40905b662985353116e9d4a1c023239732ba83e9c3d7",
+      "lines": 495,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/include/M68k.h"
+    },
+    {
+      "path": "include/support.h",
+      "bytes": 4776,
+      "sha256": "1a9db82dc888dcbefdcc3bc210810415f43553fee795cc0c75c4652ccd4a93f8",
+      "lines": 179,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/include/support.h"
+    },
+    {
+      "path": "src/pistorm/ps_protocol.h",
+      "bytes": 2955,
+      "sha256": "f7bfff04769979c3e4a744130882ce9c127803a9ded68c85b4ae13f67cceb8ff",
+      "lines": 106,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/pistorm/ps_protocol.h"
+    },
+    {
+      "path": "src/pistorm/ps32_protocol.c",
+      "bytes": 53462,
+      "sha256": "d3a85f286cc56cd617a336cb47743e40bfb36f211fa152dd8a84bc897e3583a4",
+      "lines": 1844,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/pistorm/ps32_protocol.c"
+    },
+    {
+      "path": "src/aarch64/vectors.c",
+      "bytes": 69534,
+      "sha256": "31030061900d032edda31b6a2a4f74c2fbc86677fe57a5cdff97333c44a2bc3f",
+      "lines": 2325,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/aarch64/vectors.c"
+    },
+    {
+      "path": "src/aarch64/start.c",
+      "bytes": 84467,
+      "sha256": "b0a1c1e16a0844d3e682453b9452521af9e19e8ef487e2a9858dac6b286295bc",
+      "lines": 2236,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/aarch64/start.c"
+    },
+    {
+      "path": "src/raspi/start_rpi64.c",
+      "bytes": 9554,
+      "sha256": "7a3b07e6857b79d1adb93af4984263ff72797bb6ae9e11750be0889bd8f938f9",
+      "lines": 346,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/raspi/start_rpi64.c"
+    },
+    {
+      "path": "src/M68k_Exception.c",
+      "bytes": 3783,
+      "sha256": "f8b2df18eee1d921bad8ec0bda0c5c71555289f277cc29b81309e7c117fc3e22",
+      "lines": 126,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/M68k_Exception.c"
+    },
+    {
+      "path": "src/M68k_LINE0.c",
+      "bytes": 109940,
+      "sha256": "fbfeef2d60d8ba842b17e131e9cbfbe2f81c88cbb929a55982d61d3ddfb6518d",
+      "lines": 3073,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/M68k_LINE0.c"
+    },
+    {
+      "path": "src/M68k_LINE4.c",
+      "bytes": 105534,
+      "sha256": "3665ecb492bc77370dfd4a6d9d468fe9628bec77da1bb3ef3d53f77ae629098c",
+      "lines": 3053,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/M68k_LINE4.c"
+    },
+    {
+      "path": "src/ExecutionLoop.c",
+      "bytes": 9826,
+      "sha256": "edc9c1fd66f2506e2318c3d8cfc043ea427644b99b426c1286ccbf1a02840637",
+      "lines": 340,
+      "source_url": "https://github.com/michalsc/Emu68/blob/cf4b8f9f4b5349b499abf80d1bec1082139e9bca/src/ExecutionLoop.c"
+    }
+  ],
+  "whole_tree_git_grep": {
+    "cpu_set_fc": {
+      "command": [
+        "git",
+        "grep",
+        "-n",
+        "-F",
+        "cpu_set_fc",
+        "cf4b8f9f4b5349b499abf80d1bec1082139e9bca",
+        "--",
+        "src",
+        "include"
+      ],
+      "exit_code": 0,
+      "matches": [
+        "cf4b8f9f4b5349b499abf80d1bec1082139e9bca:src/pistorm/ps32_protocol.c:322:void cpu_set_fc(unsigned int fc)"
+      ]
+    },
+    "VECTOR_ACCESS_FAULT": {
+      "command": [
+        "git",
+        "grep",
+        "-n",
+        "-F",
+        "VECTOR_ACCESS_FAULT",
+        "cf4b8f9f4b5349b499abf80d1bec1082139e9bca",
+        "--",
+        "src",
+        "include"
+      ],
+      "exit_code": 0,
+      "matches": [
+        "cf4b8f9f4b5349b499abf80d1bec1082139e9bca:include/M68k.h:356:#define VECTOR_ACCESS_FAULT         0x008"
+      ]
+    },
+    "INT.RESET": {
+      "command": [
+        "git",
+        "grep",
+        "-n",
+        "-F",
+        "INT.RESET",
+        "cf4b8f9f4b5349b499abf80d1bec1082139e9bca",
+        "--",
+        "src",
+        "include"
+      ],
+      "exit_code": 1,
+      "matches": []
+    }
+  },
+  "submodule_status": [
+    "-9e27c51c2485dd37dd3917919ae781c6153f3688 external/capstone",
+    "-bd925ae68e99f65d69f20181cb845aaba5c8f098 external/libdeflate",
+    "-6772983544111e6e852920b91529d03579bd3a03 external/tiny-stl"
+  ]
+}

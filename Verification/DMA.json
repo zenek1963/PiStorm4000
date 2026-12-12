@@ -1,0 +1,553 @@
+{
+  "pass": true,
+  "netlist_sha256": "fb73ae0986bd33580ddcf0bf0e713f52e812d10c1bcaeb3b8ecf8bf1b47c32d4",
+  "pin_manifest_pcb_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "host_image_sha256": "38bfbf8ae2bbe042db8c2b07abec45a2d9e06f37370afb57f4ea62fdcf8a59f3",
+  "GPIO_pins_checked": 26,
+  "arbitration_paths": {
+    "BR connector to U20": [
+      {
+        "pads": [
+          "J400.25",
+          "U22.13"
+        ],
+        "net": "P32SRC_P111"
+      },
+      {
+        "pads": [
+          "U22.7",
+          "U20.6"
+        ],
+        "net": "P32SRC_BR"
+      }
+    ],
+    "BGACK connector to U20": [
+      {
+        "pads": [
+          "J400.8",
+          "U22.15"
+        ],
+        "net": "P4000_KEL__BGACK"
+      },
+      {
+        "pads": [
+          "U22.5",
+          "U20.7"
+        ],
+        "net": "P32SRC_BGACK"
+      }
+    ],
+    "input buffers enabled by PG": [
+      {
+        "pads": [
+          "Q30.1",
+          "U20.99"
+        ],
+        "net": "P4_HW_POWER_GOOD"
+      },
+      {
+        "pads": [
+          "Q30.2",
+          "U22.10",
+          "U24.7"
+        ],
+        "net": "P32SRC_GND"
+      },
+      {
+        "pads": [
+          "Q30.3",
+          "R329.2",
+          "U22.1",
+          "U22.19",
+          "U23.1",
+          "U23.19",
+          "U24.1",
+          "U24.4"
+        ],
+        "net": "P4_INPUT_OE_N"
+      },
+      {
+        "pads": [
+          "R329.1",
+          "U22.20",
+          "U23.20",
+          "U24.14"
+        ],
+        "net": "P32SRC_VCC"
+      }
+    ],
+    "BG open-low driver": [
+      {
+        "pads": [
+          "U20.32",
+          "Q39.1"
+        ],
+        "net": "P4_BG_ASSERT"
+      },
+      {
+        "pads": [
+          "Q39.3",
+          "U24.10",
+          "R330.2"
+        ],
+        "net": "P4_BG_BUFFER_OE_N"
+      },
+      {
+        "pads": [
+          "R330.1",
+          "U24.14"
+        ],
+        "net": "P32SRC_VCC"
+      },
+      {
+        "pads": [
+          "Q39.2",
+          "Q38.3"
+        ],
+        "net": "P4_BG_STACK_1"
+      },
+      {
+        "pads": [
+          "Q38.1",
+          "U20.42"
+        ],
+        "net": "P4_IFACE_ENABLE"
+      },
+      {
+        "pads": [
+          "Q38.2",
+          "Q37.3"
+        ],
+        "net": "P4_BG_STACK_0"
+      },
+      {
+        "pads": [
+          "Q37.1",
+          "U20.99"
+        ],
+        "net": "P4_HW_POWER_GOOD"
+      },
+      {
+        "pads": [
+          "Q37.2",
+          "U24.7",
+          "U24.9"
+        ],
+        "net": "P32SRC_GND"
+      },
+      {
+        "pads": [
+          "U24.8",
+          "J400.105",
+          "R331.2"
+        ],
+        "net": "P32SRC_P112"
+      },
+      {
+        "pads": [
+          "R331.1",
+          "R375.2"
+        ],
+        "net": "P32SRC_+5"
+      },
+      {
+        "pads": [
+          "R375.1",
+          "J400.14"
+        ],
+        "net": "KEL_5V_PIN014"
+      }
+    ],
+    "hold": [
+      {
+        "pads": [
+          "U20.19",
+          "U24.2"
+        ],
+        "net": "P4_HOLD_RAW"
+      },
+      {
+        "pads": [
+          "U24.3",
+          "U1.135"
+        ],
+        "net": "P4_HOLD_REQ"
+      }
+    ],
+    "permit": [
+      {
+        "pads": [
+          "U20.20",
+          "U24.5"
+        ],
+        "net": "P4_PERMIT_RAW"
+      },
+      {
+        "pads": [
+          "U24.6",
+          "U1.137"
+        ],
+        "net": "P4_NEW_CYCLE_PERMIT"
+      }
+    ],
+    "quiescence": [
+      {
+        "pads": [
+          "U20.24",
+          "U1.136"
+        ],
+        "net": "P4_QUIESCENT_ACK"
+      }
+    ],
+    "FPGA ready": [
+      {
+        "pads": [
+          "U20.25",
+          "U1.138"
+        ],
+        "net": "P4_FPGA_READY"
+      }
+    ],
+    "AS drain monitor": [
+      {
+        "pads": [
+          "U23.13",
+          "J400.133"
+        ],
+        "net": "P32SRC_P91"
+      },
+      {
+        "pads": [
+          "U23.7",
+          "U20.40"
+        ],
+        "net": "P4_AS_SENSE_3V3"
+      }
+    ],
+    "DS drain monitor": [
+      {
+        "pads": [
+          "U23.15",
+          "J400.97"
+        ],
+        "net": "P32SRC_P92"
+      },
+      {
+        "pads": [
+          "U23.5",
+          "U20.41"
+        ],
+        "net": "P4_DS_SENSE_3V3"
+      }
+    ],
+    "STERM drain monitor": [
+      {
+        "pads": [
+          "J400.21",
+          "U30.3"
+        ],
+        "net": "P4000_KEL__STERM"
+      },
+      {
+        "pads": [
+          "U30.4",
+          "U20.11"
+        ],
+        "net": "P4_STERM_3V3"
+      }
+    ],
+    "DSACK drain monitors": [
+      {
+        "pads": [
+          "U22.2",
+          "J400.91"
+        ],
+        "net": "P4000_KEL__DSACK0"
+      },
+      {
+        "pads": [
+          "U22.18",
+          "U20.16"
+        ],
+        "net": "P32SRC_DSACK0"
+      },
+      {
+        "pads": [
+          "U22.4",
+          "J400.1"
+        ],
+        "net": "P32SRC_P97"
+      },
+      {
+        "pads": [
+          "U22.16",
+          "U20.12"
+        ],
+        "net": "P32SRC_DSACK1"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 4,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": true,
+      "reset_before_release": false,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 1
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 3,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": false,
+      "reset_before_release": true,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 1
+    },
+    {
+      "unrequested_bgack_latched_fault": true,
+      "cpu_cycles": 0,
+      "bg_grants": 0,
+      "BR_offset_ns": 1
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 4,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": true,
+      "reset_before_release": false,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 9
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 3,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": false,
+      "reset_before_release": true,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 9
+    },
+    {
+      "unrequested_bgack_latched_fault": true,
+      "cpu_cycles": 0,
+      "bg_grants": 0,
+      "BR_offset_ns": 9
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 4,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": true,
+      "reset_before_release": false,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 19
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 3,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": false,
+      "reset_before_release": true,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 19
+    },
+    {
+      "unrequested_bgack_latched_fault": true,
+      "cpu_cycles": 0,
+      "bg_grants": 0,
+      "BR_offset_ns": 19
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 4,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": true,
+      "reset_before_release": false,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 29
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 3,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": false,
+      "reset_before_release": true,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 29
+    },
+    {
+      "unrequested_bgack_latched_fault": true,
+      "cpu_cycles": 0,
+      "bg_grants": 0,
+      "BR_offset_ns": 29
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 4,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": true,
+      "reset_before_release": false,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 37
+    },
+    {
+      "cpu_reads": 6,
+      "cpu_writes": 3,
+      "dma_reads": 4,
+      "dma_writes": 3,
+      "acknowledged_grants": 5,
+      "active_cycles_drained": 2,
+      "locked_TAS_before_grant": 1,
+      "grant_withdrawals": 1,
+      "commits_under_ownership": 2,
+      "host_commits": 9,
+      "late_write_effect": false,
+      "reset_before_release": true,
+      "overlap_event_checks": 30,
+      "output_conflicts": 0,
+      "gpio_writes": 7833,
+      "gpio_reads": 4670,
+      "BR_offset_ns": 37
+    },
+    {
+      "unrequested_bgack_latched_fault": true,
+      "cpu_cycles": 0,
+      "bg_grants": 0,
+      "BR_offset_ns": 37
+    }
+  ],
+  "inputs_sha256": {
+    "rtl/board_v198/p4000_v198.xml": "feddb0b42b77c12773b1a968f53fd98ea8efa80727bf15c20396fd618901bbe4",
+    "rtl/board_v198/p4000_v198_cpld.prj": "379108464464b0e08ff25248a7903cfa9168df1fb4cb06ec91bd7fd1208e92c0",
+    "rtl/board_v198/p4000_v198_cpld.ucf": "6af35f7a02b9cd28cb4d9b8b9b3d0e9c8fc5f7f6f0711289bb8b19c124d8608a",
+    "tests/fpga_da_adapter/derive_mapping.py": "f6ecf8f920659fe25262e14b8739603cf4492e4868ccd9c47f31dc9ffe2d21df",
+    "host/integration/experimental_build/BUILD_MANIFEST.json": "0e4f16a549ffb29167563428b9c5e48cadb4486430cb8fca142ef48217583483",
+    "evidence/v198/firmware/PIN_MANIFEST.json": "f7459c0c87f16168a0c11a47829a964acb6be44c905a972935dd75de642ff567",
+    "production/SD_BOOT_REVIEW/Emu68.img": "38bfbf8ae2bbe042db8c2b07abec45a2d9e06f37370afb57f4ea62fdcf8a59f3",
+    "tools/v203/gpio_kel/run.py": "db0c3ba40ccedc68a84cc057b980ee3603be0a267414a53c2dcc0bfbe12e59d4",
+    "tools/v203/gpio_kel/host.c": "9456989e32ffb61f0b5a06a78645e3fd009b8429c11aa5538d88ac7494f60730",
+    "rtl/board_v198/p4000_v198_fpga_top.v": "fd7c1dbeefdeb2d0824429479ce4135a7af901693e6b8192bf7cfb8862933805",
+    "rtl/board_v198/p4000_v198_clock_reset.v": "96f24ae7c939fea597cb1241bc726fcc0fd85435279624c0e02d2b7839a088a1",
+    "rtl/board_v198/p4000_v198_reset_request.v": "ec8e180786189a4bcc65231a6edf00f6c21d3d79d292a85ebc1bb92d272c5630",
+    "rtl/board_v198/p4000_v198_response_capture.v": "71cb027f9a6c077f9186ac459b9fef94914a8a5cc8ce3650bf4aa2c2b1c7b1a3",
+    "rtl/p4000_frontend_candidate.v": "6cc1cda63c81b7f89f779aae00bb2d2cb74eda39be7840ac56cf84ad7a4dc7ba",
+    "rtl/p4000_protocol32_candidate.v": "1bb9544552c34374cfda08da4614e6406215cde2c3414aca518b5204c1a15710",
+    "rtl/p4000_gpio_register_adapter.v": "03ef43dbf451fa6b285dddecd4991ded736d84f38bd7ceee5b40002b549e6628",
+    "rtl/p4000_fpga_quiesce_candidate.v": "ddb86460405ec6b54083fae346cd8ec989d0e0b55486c477a7af120d759556ad",
+    "rtl/fpga_pad_adapter/p4000_v149_power_guard.v": "dffc8e4e7e784171e5c14b27505b02d65a96e5e239b6375ff40e71dc93fb95ef",
+    "rtl/fpga_pad_adapter/p4000_v149_engine_pad_stack.v": "b2174c0815bb95a920c4e36132e4b5331d6c7c3e8e6a19ff23fd34e7e376fe23",
+    "rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "32886c1f7e42a14a4f2a26c9624a9a1897f98b61d126ad1f6627f6b4ef6a6253",
+    "rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
+    "rtl/p4000_cpld_bridge_candidate.v": "6ba918b2b7b525dcd6d39c8e27da98b98bf17a973211a05fcd10cd4f5ed7f340",
+    "rtl/p4000_arbiter_sop_candidate.v": "d9836501ccfd2e5dde238b201ca4c31b6e5c0aeb12c2803c5a9b8fc03b8addee",
+    "rtl/pad_adapter/p4000_v148_cpld_pad_adapter.v": "71078e6402bc719828dfc1c2801188bbb5a7a91b6099614336c61788befd1a3a",
+    "rtl/board_v198/p4000_v198_cpld_top.v": "784c428539464af7d7df4c3a7757d40bdc30e7df76505a0ba084dd1ec09da7b3",
+    "host/p4000_gpio_backend.c": "8438f45c2ebba53c9a20e8b4d4e73595331f912bc28fd04ac9902e413dcb16c2",
+    "host/p4000_gpio_reset.c": "06c21b96c1fab387738169750b7e9fd3103c95cf47b7ef21c3cd4fdd1cbe4266",
+    "host/p4000_transport.c": "f0f0d2701ba2f3de768ac0265e8bdc51da32e8c208a34651e30266bc7e683248",
+    "host/p4000_emu_boundary.c": "3fd63cb9f59f68d29fa1dd385cc49860c205ecb81006673a75bd4c3349480f56",
+    "host/p4000_gpio_backend.h": "22e50fcf7efda5a26b494c5edd12b5aa8a310325a7c230fffebe480666563dfa",
+    "host/p4000_gpio_reset.h": "f9740ea71b71e93cc095e309479be43c9e6196de5df167147407585ed9f80eda",
+    "host/p4000_transport.h": "29414ea1184a525dd01323e3a29701c894a932a2167393943b797a5bd8a4a6ac",
+    "host/p4000_emu_boundary.h": "9a55507a8ee5552bfc28757cb8404769dc5ad5d5bf1ed81ecf9313bd1296a808"
+  },
+  "test_sha256": {
+    "run.py": "31462ea68bf70992c9a8755ddb9c37612b4bd2305afaf46ee5bec29c15c29d8d",
+    "tb_dma.sv": "f58926b51610d3603a41df010d809a0183cdcfd1f83025a8cbe84dd9b18158e4",
+    "dma_host.c": "17d662f953f83f0fd9042613d79fa844f901751276d6c305af5bdd5a5244450a"
+  },
+  "scope": "25 MHz ideal KEL clock, stable power, commissioning strap fitted, ideal buffers/switches and external test master, synchronous RAM target. Actual host driver units and RTL top-level projects. No full CPU/OS, Buster/Ramsey, analog pad delay or timing model."
+}

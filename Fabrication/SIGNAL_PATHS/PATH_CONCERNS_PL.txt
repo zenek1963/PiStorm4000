@@ -1,0 +1,49 @@
+Pistorm4000 — rzeczywiste drogi źródło–odbiornik
+PCB SHA256: b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f
+
+Połączone odcinki A/D: 128/128. Pary padów porównane z niezależnym grafem natywnych kontaktów: 347; różnice: 0.
+
+Drogi zegara (PCB, z przejściami przez via):
+J400.135 -> U30.1: 64.53 mm, 2 via; modelowy czas PCB 0.404 ns.
+U30.6 -> U1.124: 106.43 mm, 5 via; modelowy czas PCB 0.744 ns.
+U30.6 -> U20.22: 32.63 mm, 2 via; modelowy czas PCB 0.227 ns.
+
+Drogi STERM (odrębne od zegara):
+J400.21 -> U30.3: 44.16 mm, 1 via; modelowy czas PCB 0.270 ns.
+U30.4 -> U1.110: 114.53 mm, 9 via; modelowy czas PCB 0.762 ns.
+U30.4 -> U20.11: 37.00 mm, 4 via; modelowy czas PCB 0.261 ns.
+
+Różnica zegara do CPLD względem FPGA: -0.517 ns w modelu samego PCB.
+Rozrzut modelowego czasu ADDR_LE do czterech latchy: 0.783 ns.
+
+Najdłuższe odcinki:
+P32SRC_DA17, U1.65 -> U9.4: 228.95 mm = 214.23 XY + 14.72 barrel; 16 via; model PCB 1.561 ns.
+P32SRC_DA12, U1.38 -> U11.9: 221.24 mm = 207.83 XY + 13.40 barrel; 14 via; model PCB 1.451 ns.
+P32SRC_DA5, U1.56 -> U4.20: 218.10 mm = 178.02 XY + 40.08 barrel; 30 via; model PCB 1.412 ns.
+P32SRC_DA12, U1.38 -> U3.15: 213.41 mm = 203.24 XY + 10.17 barrel; 12 via; model PCB 1.400 ns.
+P32SRC_DA13, U1.39 -> U11.8: 213.35 mm = 197.67 XY + 15.67 barrel; 14 via; model PCB 1.415 ns.
+P32SRC_DA5, U1.56 -> U10.4: 198.22 mm = 161.37 XY + 36.85 barrel; 27 via; model PCB 1.289 ns.
+P32SRC_DA16, U1.66 -> U9.5: 184.60 mm = 174.43 XY + 10.17 barrel; 10 via; model PCB 1.172 ns.
+P32SRC_DA22, U1.42 -> U2.15: 180.54 mm = 167.62 XY + 12.92 barrel; 12 via; model PCB 1.134 ns.
+
+Nowe sygnały RMC/CIOUT/CIIN — odrębne części PCB, bez opóźnienia IC:
+RMC: U1.140 -> U7.2: 160.22 mm / 6 via / 1.115 ns PCB
+RMC: U7.3 -> J400.108: 73.03 mm / 8 via / 0.497 ns PCB
+CIOUT: U1.141 -> U7.5: 177.86 mm / 9 via / 1.236 ns PCB
+CIOUT: U7.4 -> J400.101: 100.10 mm / 7 via / 0.672 ns PCB
+CIIN: J400.132 -> U23.17: 87.08 mm / 7 via / 0.605 ns PCB
+CIIN: U23.3 -> U1.142: 110.89 mm / 9 via / 0.712 ns PCB
+
+Interpretacja i konkretne działania:
+1. Skracanie najdłuższych istniejących tras i ograniczenie liczby przejść ma pierwszeństwo przed dodawaniem serpentyn. Każda zmiana wymaga DRC oraz zachowania odniesienia do GND.
+2. Aktualne najdłuższe trasy i via są wymienione powyżej. Nie przenosić historycznych problemów DA20/PS52 na poprawioną rewizję bez porównania nowych wyników. Liczne via tworzą nieciągłości, których model długości nie opisuje.
+3. DA współdzieli gałęzie do latcha i switcha. Tabela DA_loaded_branches rozdziela rzeczywiste obciążone gałęzie; nie nazywa ich niepodłączonymi stubami.
+4. Via barrel stubs wyliczono względem najbardziej zewnętrznych kontaktów do track/pad. Nie oznacza to policzenia wszystkich planar dead-end tails; te wymagają osobnego oglądu.
+5. Do kwalifikacji adresu użyć różnicy DA-minus-ADDR_LE przy każdym latchu, razem z FPGA Tco, tolerancją LE, setup/hold 573 i opóźnieniem obudów.
+6. Do kwalifikacji KEL połączyć oddzielnie opóźnienie latch/Q albo CBTD z jego właściwą częścią PCB i budżetem CPUCLK/DS/AS. Nie sumować przez latch jak przez pasywny przewód.
+
+Shortest routed-centerline graph. Each same-net copper contact is first confirmed by native KiCad effective-shape collision; track centerlines split at intersections/projections. Pad/via center accesses and finite contact bridges are explicit. Plated barrel length follows stackup layer midplanes. No signal zones or arcs present. A semiconductor always splits the path into separate sections.
+
+PCB flight estimate only. External microstrip epsilon_eff formula uses epsilon_r=4.1, dielectric h=0.0994mm and each trace width; interior uses epsilon_r=4.6; via barrels use epsilon_r=4.6. Screening low/high uses exterior epsilon 1..4.1, interior 4.4..4.6 and barrel 4.1..4.6. These are model ranges, NOT toleranced timing guarantees. Soldermask dispersion, coupling, discontinuities, package delay and device IO/logic delay omitted.
+
+HOLD: nie wykonano fit/STA, symulacji IBIS ani pomiaru sprzętowego. Wartości czasu są oszacowaniem przesiewowym i nie stanowią limitów produkcyjnych.

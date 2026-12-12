@@ -1,0 +1,29 @@
+# V198 XC95144XL-10TQ100: exact PCB pin constraints. ISE fit not run.
+NET "kel_br_n" LOC = "P6";
+NET "kel_bgack_n" LOC = "P7";
+NET "kel_sterm_n" LOC = "P11";
+NET "kel_dsack1_n" LOC = "P12";
+NET "kel_dsack0_n" LOC = "P16";
+NET "kel_cpurst_n" LOC = "P18";
+NET "fpga_hold_req" LOC = "P19";
+NET "fpga_new_cycle_permit" LOC = "P20";
+NET "cpu_clk_3v3" LOC = "P22";
+NET "fpga_quiescent_async" LOC = "P24";
+NET "fpga_ready_async" LOC = "P25";
+NET "fpga_addr_request_n" LOC = "P28";
+NET "fpga_data_request_n" LOC = "P29";
+NET "fpga_ctrl_request_n" LOC = "P30";
+NET "bg_assert" LOC = "P32";
+NET "addr_bank_enable" LOC = "P33";
+NET "data_bank_enable" LOC = "P34";
+NET "ctrl_bank_enable" LOC = "P35";
+NET "fault" LOC = "P36";
+NET "commissioning_arm" LOC = "P39";
+NET "kel_as_n" LOC = "P40";
+NET "kel_ds_n" LOC = "P41";
+NET "interface_enable" LOC = "P42";
+NET "hw_power_good" LOC = "P99";
+NET "cpu_clk_3v3" TNM_NET = "cpu_clk";
+TIMESPEC "TS_cpu_clk" = PERIOD "cpu_clk" 40 ns HIGH 50%;
+# External I/O min/max timing must be closed with board delays and actual bus timing.
+# No blanket TIG on CDC paths; inspect first-stage recovery/removal and synchronization.

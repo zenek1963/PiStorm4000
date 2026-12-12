@@ -1,0 +1,357 @@
+Hole-to-copper complete: 0
+Hole spacing complete: 0
+Copper edge complete: 0
+{
+  "board_sha256": "b14c461b286232e243e56e56783ee3065c9f4ba42e237094ea45fd6ec52d6d6f",
+  "source": "/workspace/scratch/cf1abe4d0e34/p4000-work/PiStorm4000/Hardware/Pistorm4000.kicad_pcb",
+  "outline_valid": true,
+  "layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "B.Cu"
+  ],
+  "polygon_approximation_mm": 0.0005,
+  "violation_tolerance_mm": 0.0015,
+  "counts": {
+    "via_hole_intersects_pad_mask_requires_filled_capped": 11
+  },
+  "measured_minimums": {
+    "via_to_foreign_copper_F.Cu": 0.24969655230929014,
+    "via_to_foreign_copper_In1.Cu": 0.24969655230929014,
+    "via_to_foreign_copper_In2.Cu": 0.24969655230929014,
+    "via_to_foreign_copper_In3.Cu": 0.24969655230929014,
+    "via_to_foreign_copper_In4.Cu": 0.24969655230929014,
+    "via_to_foreign_copper_B.Cu": 0.24969655230929014,
+    "npth_to_copper_In1.Cu": 0.2504993897038783,
+    "npth_to_copper_In3.Cu": 0.25049938170878616,
+    "npth_to_copper_In4.Cu": 0.2504993897038783,
+    "npth_to_copper_In2.Cu": 0.2723162131115353,
+    "npth_to_copper_B.Cu": 0.3204264931864709,
+    "npth_to_copper_F.Cu": 0.32466907084420393,
+    "pth_to_foreign_copper_F.Cu": 0.4237465433327562,
+    "pth_to_foreign_copper_In1.Cu": 0.35049910073503865,
+    "pth_to_foreign_copper_In2.Cu": 0.3582291455415234,
+    "pth_to_foreign_copper_In3.Cu": 0.358421226111837,
+    "pth_to_foreign_copper_In4.Cu": 0.35049910073503865,
+    "pth_to_foreign_copper_B.Cu": 0.43819053632555327,
+    "copper_edge": 0.5004982941134466,
+    "mask_to_foreign_trace_F": 0.10011840441030093,
+    "mask_to_foreign_trace_B": 0.10177670744329559
+  },
+  "stats": {
+    "vias": 2508,
+    "npth_holes": 10
+  },
+  "issues_total": 11,
+  "notes": [
+    "Independent geometric screening; not manufacturer CAM approval.",
+    "Pad mask polygons follow KiCad TransformShapeToPolygon for F.Mask/B.Mask.",
+    "Hole spacing 0.45 mm applied conservatively when either item is a footprint hole.",
+    "Via-in-pad requires filled and capped process, not ordinary tenting."
+  ]
+}
+[
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "0dbfa0ca-472b-4604-b85e-e8c0574939d7",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 80.0,
+      "y": 70.0,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "435077e6-c136-4750-a2e1-8fe7df69b888",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U12.11",
+      "x": 80.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "144e58db-600c-468a-96f9-899f3b691f4f",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 96.0,
+      "y": 70.6,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "c3391616-5c17-4730-8ddb-5b7f9172858e",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U13.11",
+      "x": 96.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "2e090f54-55b7-5385-bbe4-3144378bb6bb",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 90.9,
+      "y": 63.8,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "26b31f36-f8e4-54fc-8df7-5791e90bc385",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U29.9",
+      "x": 91.0,
+      "y": 63.5,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "4255f919-3c3b-43ec-bdea-cdc48890c419",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 80.0,
+      "y": 69.4,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "435077e6-c136-4750-a2e1-8fe7df69b888",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U12.11",
+      "x": 80.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "7e271e0d-16ce-465c-9649-1b2cf9974ba8",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 80.0,
+      "y": 70.6,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "435077e6-c136-4750-a2e1-8fe7df69b888",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U12.11",
+      "x": 80.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "8a7c3d45-ecd1-59b1-ac52-7170bb02ad66",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 90.9,
+      "y": 63.15,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "26b31f36-f8e4-54fc-8df7-5791e90bc385",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U29.9",
+      "x": 91.0,
+      "y": 63.5,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "b3c7cbe9-ab42-4a3d-a992-45d97f10a59e",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 96.0,
+      "y": 69.4,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "c3391616-5c17-4730-8ddb-5b7f9172858e",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U13.11",
+      "x": 96.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "ebd3e2f7-b523-49c8-b228-164e73302787",
+      "kind": "via",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "",
+      "x": 96.0,
+      "y": 70.0,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "c3391616-5c17-4730-8ddb-5b7f9172858e",
+      "kind": "pad",
+      "net": 2,
+      "netname": "P32SRC_GND",
+      "ref": "U13.11",
+      "x": 96.0,
+      "y": 70.0,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "fd711f39-651a-47ff-85b4-2ff788c3f228",
+      "kind": "via",
+      "net": 321,
+      "netname": "P32SRC_PS42",
+      "ref": "",
+      "x": 120.1,
+      "y": 29.925,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "9a5bb648-605d-4ec6-a115-871f2a92540c",
+      "kind": "pad",
+      "net": 321,
+      "netname": "P32SRC_PS42",
+      "ref": "U2.8",
+      "x": 119.85,
+      "y": 29.975,
+      "side": "F"
+    }
+  },
+  {
+    "check": "via_hole_intersects_pad_mask_requires_filled_capped",
+    "priority": "P2",
+    "clearance_mm": 0.0,
+    "required_mm": 0,
+    "deficit_mm": 0.0,
+    "a": {
+      "uuid": "936f47de-c592-4769-acfa-00dc8d16aad0",
+      "kind": "via",
+      "net": 324,
+      "netname": "P32SRC_PS47",
+      "ref": "",
+      "x": 126.025,
+      "y": 27.375,
+      "diameter": 0.2,
+      "width": 0.45,
+      "plated": true,
+      "via": true
+    },
+    "b": {
+      "uuid": "e5ef27c9-1c21-4737-a75d-3e9352d5d967",
+      "kind": "pad",
+      "net": 324,
+      "netname": "P32SRC_PS47",
+      "ref": "U2.21",
+      "x": 126.15,
+      "y": 27.375,
+      "side": "F"
+    }
+  }
+]

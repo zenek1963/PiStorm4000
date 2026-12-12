@@ -1,0 +1,262 @@
+{
+  "qualification": "HOLD",
+  "status": "PASS",
+  "input_sha256": {
+    "Design/host/p4000_emu_boundary.c": "3fd63cb9f59f68d29fa1dd385cc49860c205ecb81006673a75bd4c3349480f56",
+    "Design/host/p4000_emu_boundary.h": "9a55507a8ee5552bfc28757cb8404769dc5ad5d5bf1ed81ecf9313bd1296a808",
+    "Design/host/p4000_transport.c": "f0f0d2701ba2f3de768ac0265e8bdc51da32e8c208a34651e30266bc7e683248",
+    "Design/host/p4000_transport.h": "29414ea1184a525dd01323e3a29701c894a932a2167393943b797a5bd8a4a6ac",
+    "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
+    "Design/tests/bus_contract/README_PL.md": "d73210aaa1e972619b1265d5f18f316df7d0a952d8ff6ec5256415e7ac8d4e7d",
+    "Design/tests/bus_contract/fixtures/V149_host_pg_snapshots.csv": "a9797711e636028cc1ef47c454afd90b67c40d917bcd5575031389397626f674",
+    "Design/tests/bus_contract/fixtures/v149_host/p4000_transport.c": "9275b7137315aeb0eaea74a1b5102fc5eabc0ad4ae3475bb3f82445d51435a4d",
+    "Design/tests/bus_contract/fixtures/v149_host/p4000_transport.h": "7ee6de10826f2758abd32c14f3a13a540b9fa675a8d84ad34bafdb9ca4b79ef1",
+    "Design/tests/bus_contract/register_test_backend.h": "afa20af348cec8575c4dfa3783a82ca7774a988e1d8c71f4b957a1f9a4d611da",
+    "Design/tests/bus_contract/run_bus_contract.py": "8ee7b3e2a91d4a5a675ab0629be4d9055483440e2a49607f9da1df222dde72e4",
+    "Design/tests/bus_contract/tb_engine_fc_contract.sv": "44001f7fbc1cd222c3d4344fda9c8916514e6c6dd66e681cb1efc30908ebb91a",
+    "Design/tests/bus_contract/test_a4000_profile.c": "a01169cfee236390e143d42cdc49d9fd9cb57696437d8a6f7fc4787013f0a934",
+    "Design/tests/bus_contract/test_emu_boundary.c": "5f9bb53d205e2435e0cf2a3dacac1dd573b5c3e5b7938c2748ead15153675e30",
+    "Design/tests/bus_contract/test_gpio_backend.c": "1e2f028dd7b5f5cbfa46e134b6522039c6f587218775dc9705e82e9721e0a6fb",
+    "Design/tests/bus_contract/test_irq.c": "cd54134aed2fbcbcd6f87ccf65289ce9aa92f6ecc4b286361cc7f08e419b8a48",
+    "Design/tests/bus_contract/test_mmu_unmap.c": "973afa48f0d238b642574263df14e278e26f95454be73778998733881ddded16",
+    "Design/tests/bus_contract/test_tas.c": "b19d10ebe7718d51ea82b5f547f745f4251cc74d7ed8e4301d4097c7af92a8e8",
+    "Design/tests/bus_contract/test_transport_fc_contract.c": "ec9871d5a0e7687c13c871b60bc1d11463bef801d1a5210e5214c21f52120f5a",
+    "Design/tests/fpga_da_adapter/test_host_pg_snapshot.c": "2fa672028f47694975bfd131b1b01df99cb88105eea8a050dff63966fd892c61"
+  },
+  "commands": [
+    {
+      "label": "compiler",
+      "argv": [
+        "gcc",
+        "--version"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:28.635737+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "compiler_target",
+      "argv": [
+        "gcc",
+        "-dumpmachine"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:28.644072+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "v149_negative_control_compile",
+      "argv": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-I",
+        "Design/tests/bus_contract/fixtures/v149_host",
+        "Design/tests/bus_contract/fixtures/v149_host/p4000_transport.c",
+        "Design/tests/bus_contract/test_transport_fc_contract.c",
+        "-o",
+        "WIP/bus_tests/v149_negative_control"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:28.646345+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "v149_negative_control_execute",
+      "argv": [
+        "WIP/bus_tests/v149_negative_control"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:29.240791+00:00",
+      "returncode": 1,
+      "expected_returncode": 1,
+      "expected_text": "FC_OBSERVATION|fc=7|atomic=0|slot=0|read=0|size=0|result=0|io_delta=20|commit_delta=1|pending=1",
+      "passed": true
+    },
+    {
+      "label": "current_stage_compile",
+      "argv": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-I",
+        "Design/host",
+        "Design/host/p4000_transport.c",
+        "Design/tests/bus_contract/test_transport_fc_contract.c",
+        "-o",
+        "WIP/bus_tests/current_stage"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:29.242003+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "current_stage_execute",
+      "argv": [
+        "WIP/bus_tests/current_stage"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:29.762882+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": "FC_CONTRACT_PASS|scenarios=4|",
+      "passed": true
+    },
+    {
+      "label": "freestanding_compile",
+      "argv": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-ffreestanding",
+        "-c",
+        "Design/host/p4000_transport.c",
+        "-o",
+        "WIP/bus_tests/p4000_transport.o"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:29.764637+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "boundary_compile",
+      "argv": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-I",
+        "Design/host",
+        "Design/host/p4000_transport.c",
+        "Design/host/p4000_emu_boundary.c",
+        "Design/tests/bus_contract/test_emu_boundary.c",
+        "-o",
+        "WIP/bus_tests/boundary"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:30.055642+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "boundary_execute",
+      "argv": [
+        "WIP/bus_tests/boundary",
+        "WIP/bus_tests/BOUNDARY_RESULTS.json"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:31.063945+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": "PASS boundary scenarios=16",
+      "passed": true
+    },
+    {
+      "label": "pg_snapshot_compile",
+      "argv": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-I",
+        "Design/host",
+        "Design/host/p4000_transport.c",
+        "Design/tests/fpga_da_adapter/test_host_pg_snapshot.c",
+        "-o",
+        "WIP/bus_tests/pg_snapshot"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:31.066476+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "pg_snapshot_execute",
+      "argv": [
+        "WIP/bus_tests/pg_snapshot",
+        "Design/tests/bus_contract/fixtures/V149_host_pg_snapshots.csv"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:31.448240+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": "HOST_PG_PASS|scenarios=5|",
+      "passed": true
+    },
+    {
+      "label": "engine_compile",
+      "argv": [
+        "/tmp/p4000-sim/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tb_engine_fc_contract",
+        "-o",
+        "WIP/bus_tests/engine.vvp",
+        "Design/tests/bus_contract/tb_engine_fc_contract.sv",
+        "Design/rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:31.449705+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": null,
+      "passed": true
+    },
+    {
+      "label": "engine_execute",
+      "argv": [
+        "/tmp/p4000-sim/bin/vvp",
+        "WIP/bus_tests/engine.vvp"
+      ],
+      "cwd": "WIP/bus_tests",
+      "started_utc": "2026-12-12T17:24:31.466877+00:00",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "expected_text": "ENGINE_FC_PASS|scenarios=24|",
+      "passed": true
+    }
+  ],
+  "started_utc": "2026-12-12T17:24:28.635723+00:00",
+  "stage": "Design",
+  "scope": "Native production C plus live-stage RTL engine simulation. Register backend is a test double. PG snapshot fixture is historical V149 HDL output, replayed now through current C. No GPIO timing, Emu68 build, fit, STA, hardware boot, JED or bitstream.",
+  "input_hashes_unchanged": true,
+  "finished_utc": "2026-12-12T17:24:31.479646+00:00"
+}

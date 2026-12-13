@@ -7,7 +7,7 @@
   "footprints": 232,
   "copper_layers": 6,
   "fixed_parts_geometry": {
-    "J400": true,
+    "J400": false,
     "JGPIO": true,
     "HA3": true,
     "HPI3": true,
@@ -42,5 +42,15 @@
     "U7",
     "U8",
     "U9"
-  ]
+  ],
+  "current_board_revision": "BETA 1.0 / CAM R1",
+  "J400_geometry_change": {
+    "centres_unchanged": true,
+    "nominal_contact_bore_mm": 0.9,
+    "land_mm": 1.4,
+    "NPTH_locator_diameters_mm": [
+      2.3,
+      2.3
+    ]
+  }
 }

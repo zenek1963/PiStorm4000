@@ -1,7 +1,7 @@
 {
-  "board_sha256": "1ca2fc3c89e1b3557404ee3fce52e3318a20b1ab051ed32634775bc9be04a196",
+  "board_sha256": "31933fd6ceef5c987a593d84c671c95e783a83b43eff397dbe2f8f2d33f8540c",
   "kicad": "10.0.8",
-  "board_revision": "BETA 1.0 / PROTOTYPE",
+  "board_revision": "BETA 1.0 / CAM R1",
   "gerber_file_functions": {
     "Copper,L2,Inr": "Pistorm4000-In1_Cu.gbr",
     "Legend,Bot": "Pistorm4000-B_Silkscreen.gbr",
@@ -38,8 +38,6 @@
   "drc_violations": 0,
   "unconnected_items": 0,
   "schematic_parity_issues": 0,
-  "dfm_profile_findings": 0,
-  "via_drill_intersections_with_pad_mask": 0,
   "assembly": {
     "smt": 220,
     "by_side": {
@@ -56,5 +54,16 @@
     ],
     "smt_bom_references_equal_cpl": true,
     "beta_schematic_and_pcb_bom_checked": 224
+  },
+  "J400_nominal_finished_bore_mm": 0.9,
+  "J400_nominal_annular_ring_mm": 0.25,
+  "CAM_ZIP_SHA256": "5a8e59bf629288b4982150edb4fbf4b1cb62f2f6252783941e28eb01980c9b71",
+  "revision_report": "Sprawdzenie_R1.json",
+  "baseline_CAM_report": "https://github.com/zenek1963/PiStorm4000/blob/285b9828fbf5280f6d46bcfa218f7b90adfc28ae/Beta_1_0/Produkcja/Kontrola/Kontrola_CAM.json",
+  "GPIO_Gerber_check": {
+    "contacts_verified": 40,
+    "net_and_flash_position_match": true,
+    "gerber_sha256": "430f96c6fe6d11f25ed4625776327423b9cdcc279130370ab67b7471d8dc4a5e",
+    "mating_table_sha256": "84128be35580101ee41ae16eae8fc9016a975d5a082b639ab0ebbb274497576d"
   }
 }

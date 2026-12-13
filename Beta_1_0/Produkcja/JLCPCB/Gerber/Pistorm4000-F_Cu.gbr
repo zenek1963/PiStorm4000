@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
-%TF.CreationDate,2026-12-13T00:37:14+01:00*%
-%TF.ProjectId,Pistorm4000,50697374-6f72-46d3-9430-30302e6b6963,BETA 1.0 / PROTOTYPE*%
+%TF.CreationDate,2026-12-13T21:58:32+01:00*%
+%TF.ProjectId,Pistorm4000,50697374-6f72-46d3-9430-30302e6b6963,BETA 1.0 / CAM R1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Copper,L1,Top*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-13 00:37:14*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-13 21:58:32*
 %MOMM*%
 %LPD*%
 G01*
@@ -123,10 +123,10 @@ G04 Aperture macros list end*
 %ADD40C,1.800000*%
 %TD*%
 %TA.AperFunction,ComponentPad*%
-%ADD41R,1.300000X1.300000*%
+%ADD41R,1.400000X1.400000*%
 %TD*%
 %TA.AperFunction,ComponentPad*%
-%ADD42C,1.300000*%
+%ADD42C,1.400000*%
 %TD*%
 %TA.AperFunction,ViaPad*%
 %ADD43C,0.450000*%

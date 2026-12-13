@@ -1,8 +1,10 @@
-# PiStorm4000 Beta 1.0
+# PiStorm4000 Beta 1.0 · CAM R1
 
 **PCB prototypu po kontroli reguł i zgodności ze schematem.** KiCad potwierdza pełną ciągłość połączeń. [Wykaz otwartych połączeń](Weryfikacja/Otwarte_polaczenia.csv) · [Raport DRC](Weryfikacja/DRC.json)
 
-**[Pliki produkcyjne Bety](Produkcja)** · [ZIP do JLCPCB](Produkcja/JLCPCB/PiStorm4000_Beta_1_0_JLCPCB.zip)
+**[Pliki produkcyjne CAM R1 / Fabrication files](Produkcja)** · [ZIP do JLCPCB / Gerbers and drills](Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Produkcja/JLCPCB/Uwagi_CAM_EN.txt)
+
+W CAM R1 otwory dla 200 styków lutowniczych KEL J400 mają nominalnie Ø0,90 mm. / CAM R1 specifies a 0.90 mm nominal finished hole for each of the 200 KEL J400 solder contacts. [KiCad i raporty / KiCad and verification](Produkcja/PiStorm4000_Beta_1_0_CAM_R1_KiCad_i_kontrola.zip)
 
 [Projekt KiCad](Hardware) · [Podgląd sześciu warstw](Warstwy.pdf) · [Wydanie Alfa V211.1](https://github.com/zenek1963/PiStorm4000/releases/tag/v211.1)
 
@@ -42,7 +44,7 @@ Weryfikacja łączności obejmuje każdy pad GND, +5 V, 3,3 V i 1,2 V. [Szczegó
 | Kontrola | Wynik |
 |---|---|
 | Schemat względem V211.1 | Identyczna zawartość pliku i przypisania sieci do padów |
-| Obrys, KEL, GPIO i otwory montażowe | Zgodne z V211.1 |
+| Obrys i położenie złączy oraz otworów montażowych | Zgodne z V211.1. CAM R1 ma otwory stykowe J400 Ø0,90 mm i pola 1,40 mm |
 | GPIO Raspberry Pi | 40/40 zgodnych styków |
 | Mapowanie RTL względem CN651 A4000D Rev.B | 96/96 prób adresu, zapisu i odczytu |
 | Niezgodności PCB ze schematem | 0 |

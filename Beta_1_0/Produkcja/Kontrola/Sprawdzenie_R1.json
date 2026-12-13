@@ -1,0 +1,88 @@
+{
+  "base_commit": "285b9828fbf5280f6d46bcfa218f7b90adfc28ae",
+  "base_board_SHA256": "1ca2fc3c89e1b3557404ee3fce52e3318a20b1ab051ed32634775bc9be04a196",
+  "R1_board_SHA256": "31933fd6ceef5c987a593d84c671c95e783a83b43eff397dbe2f8f2d33f8540c",
+  "kicad": "10.0.8",
+  "J400_contacts": 200,
+  "contact_bore_nominal_mm": 0.9,
+  "contact_finished_range_JLC_mm": [
+    0.82,
+    1.03
+  ],
+  "pad_diameter_or_pin1_width_mm": 1.4,
+  "nominal_radial_annulus_mm": 0.25,
+  "NPTH_locator_diameters_mm": [
+    2.3,
+    2.3
+  ],
+  "board_thickness_nominal_mm": 1.6,
+  "outline_equal": true,
+  "all_component_positions_and_pad_centres_equal": true,
+  "track_via_geometry_and_nets_equal": true,
+  "all_200_J400_pin_numbers_and_nets_equal": true,
+  "all_2288_excellon_centres_match_CAD": true,
+  "changed_drill_hit_diameters": 200,
+  "PTH_hits": 2278,
+  "NPTH_hits": 10,
+  "nearest_other_drilled_hole_edge_mm": 0.6915,
+  "nearest_drilled_pair": [
+    66,
+    "via"
+  ],
+  "J400_hole_to_foreign_copper_by_layer": {
+    "F.Cu": {
+      "nominal_hole_to_foreign_copper_mm": 0.5664,
+      "pin": 66
+    },
+    "In1.Cu": {
+      "nominal_hole_to_foreign_copper_mm": 0.4305,
+      "pin": 1
+    },
+    "In2.Cu": {
+      "nominal_hole_to_foreign_copper_mm": 0.3662,
+      "pin": 66
+    },
+    "In3.Cu": {
+      "nominal_hole_to_foreign_copper_mm": 0.3838,
+      "pin": 106
+    },
+    "In4.Cu": {
+      "nominal_hole_to_foreign_copper_mm": 0.3886,
+      "pin": 126
+    },
+    "B.Cu": {
+      "nominal_hole_to_foreign_copper_mm": 0.5664,
+      "pin": 66
+    }
+  },
+  "DRC": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "assembly_status": "Prototype. Mechanical tolerances and fit require confirmation.",
+  "Gerber_functions": [
+    "Copper,L1,Top",
+    "Copper,L2,Inr",
+    "Copper,L3,Inr",
+    "Copper,L4,Inr",
+    "Copper,L5,Inr",
+    "Copper,L6,Bot",
+    "Legend,Bot",
+    "Legend,Top",
+    "Profile,NP",
+    "Soldermask,Bot",
+    "Soldermask,Top"
+  ],
+  "J400_copper_pad_flashes_verified": {
+    "Pistorm4000-B_Cu": 200,
+    "Pistorm4000-F_Cu": 200,
+    "Pistorm4000-In1_Cu": 200,
+    "Pistorm4000-In2_Cu": 200,
+    "Pistorm4000-In3_Cu": 200,
+    "Pistorm4000-In4_Cu": 200
+  },
+  "IPC_updated_pads": 200,
+  "BASE_CAM_ZIP_SHA256": "f3cd30f6985aa9420be4a28e08f23d74413ebad7903b300dc891b860562694d0",
+  "R1_CAM_ZIP_SHA256": "5a8e59bf629288b4982150edb4fbf4b1cb62f2f6252783941e28eb01980c9b71"
+}

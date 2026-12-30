@@ -1,0 +1,88 @@
+{
+  "kicad": "10.0.8",
+  "pcb_sha256": "ec2817b54bf22a00dfc85a347cf8e7b601d585fc6a53220d2d2be13203378bc2",
+  "r07_commit": "e4ce406d5ebcb6ed286fdd65a9ed2800acbfe070",
+  "whole_board_open_r07": 150,
+  "whole_board_open_r08": 122,
+  "control_nets_checked": 19,
+  "control_pads_checked": 79,
+  "control_gaps_closed": {
+    "P4_ADDR_BANK_OE_N": 5,
+    "P4_HW_POWER_GOOD": 6,
+    "P4_INPUT_OE_N": 9,
+    "P4_CTRL_BANK_OE_N": 3,
+    "P32SRC_ADDR_OE": 2,
+    "P32SRC_HIZ_CTRL": 1,
+    "P4_BG_STACK_0": 2
+  },
+  "detached_clusters_removed": [
+    {
+      "net": "P4_HW_POWER_GOOD",
+      "tracks": 27,
+      "vias": 5
+    },
+    {
+      "net": "P32SRC_ADDR_OE",
+      "tracks": 16,
+      "vias": 2
+    },
+    {
+      "net": "P4_BG_STACK_0",
+      "tracks": 1,
+      "vias": 0
+    }
+  ],
+  "previous_pad_groups_split": 0,
+  "drc_warnings": 211,
+  "drc_warnings_r07": 218,
+  "new_drc_warnings": 0,
+  "drc_errors_except_unconnected": 0,
+  "erc_warnings": 17,
+  "erc_errors": 0,
+  "pcb_schematic_parity_issues": 0,
+  "copper": {
+    "added_through_vias": 58,
+    "added_track_segments": 407,
+    "removed_track_segments": 49,
+    "removed_through_vias": 9,
+    "reshaped_segments": 0,
+    "modified_nets": [
+      "P32SRC_+5",
+      "P32SRC_ADDR_OE",
+      "P32SRC_HIZ_CTRL",
+      "P32SRC_PS8",
+      "P32SRC_VCC",
+      "P32SRC_VCC_1.2",
+      "P4_ADDR_BANK_OE_N",
+      "P4_BG_STACK_0",
+      "P4_CTRL_BANK_OE_N",
+      "P4_HW_POWER_GOOD",
+      "P4_INPUT_OE_N"
+    ],
+    "new_vias_outside_top_smd_pad_boxes": true,
+    "min_gap_new_via_copper_to_top_paste_pad_copper_bbox_mm": 0.05
+  },
+  "kel_nets_checked": 137,
+  "kel_address_and_data": [
+    32,
+    32
+  ],
+  "ext_signals_checked": 5,
+  "jtag_pins_checked": 12,
+  "rail_pads_checked": {
+    "GND": 237,
+    "+5V": 104,
+    "3.3V": 86,
+    "1.2V": 35
+  },
+  "kel_5v_feeds_checked": 24,
+  "fpga_cpld_supply_pins_checked": 55,
+  "other_regression_supply_pads_checked": 83,
+  "cn651_rtl_passed": 96,
+  "reset_fpga_checks_passed": 45,
+  "reset_cpld_checks_passed": 32,
+  "bank_request_combinations_checked": 8,
+  "firmware_pin_assignments": 116,
+  "populated_smt_top": 220,
+  "populated_smt_bottom": 0
+}

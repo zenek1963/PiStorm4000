@@ -1,0 +1,76 @@
+{
+  "kicad": "10.0.8",
+  "pcb_sha256": "8829ae9da4547b10c4288f3d5e2800e887780e3bb3842e3286ea7e276c91326b",
+  "r05_commit": "97ee972963ef8d06a29edd64e0efbbfd4276515a",
+  "whole_board_open_r05": 389,
+  "whole_board_open_r06": 199,
+  "rails": {
+    "P32SRC_GND": {
+      "source": "J400.2",
+      "connected_pads_r05": 119,
+      "connected_pads_r06": 237,
+      "open_items_r06": 0
+    },
+    "P32SRC_+5": {
+      "source": "R379.2",
+      "connected_pads_r05": 32,
+      "connected_pads_r06": 104,
+      "open_items_r06": 0
+    }
+  },
+  "kel_ground_contacts_checked": 45,
+  "kel_5v_series_resistor_feeds_checked": 24,
+  "kel_5v_series_resistance_ohms": 0.27,
+  "header_5v_pins": [
+    2,
+    4
+  ],
+  "header_ground_pins": [
+    6,
+    9,
+    14,
+    20,
+    25,
+    30,
+    34,
+    39
+  ],
+  "previous_pad_groups_split": 0,
+  "remaining_3v3_open_items": 39,
+  "remaining_1v2_open_items": 10,
+  "remaining_other_open_items": 150,
+  "drc_warnings": 218,
+  "new_drc_warnings": 0,
+  "drc_errors_except_unconnected": 0,
+  "erc_warnings": 17,
+  "erc_errors": 0,
+  "pcb_schematic_parity_issues": 0,
+  "copper": {
+    "added_through_vias": 170,
+    "added_track_segments": 414,
+    "removed_track_segments": 1,
+    "reshaped_segments": 0,
+    "modified_nets": [
+      "P32SRC_+5",
+      "P32SRC_GND",
+      "P32SRC_VCC"
+    ],
+    "new_vias_outside_top_smd_pad_boxes": true,
+    "min_gap_new_via_copper_to_top_paste_pad_copper_bbox_mm": 0.05
+  },
+  "kel_signal_and_individual_feed_nets_checked": 137,
+  "kel_address_and_data": [
+    32,
+    32
+  ],
+  "ext_signals_checked": 5,
+  "jtag_pins_checked": 12,
+  "fpga_cpld_supply_pins_checked": 55,
+  "other_regression_supply_pads_checked": 83,
+  "cn651_rtl_passed": 96,
+  "reset_fpga_checks_passed": 45,
+  "reset_cpld_checks_passed": 24,
+  "firmware_pin_assignments": 116,
+  "populated_smt_top": 220,
+  "populated_smt_bottom": 0
+}

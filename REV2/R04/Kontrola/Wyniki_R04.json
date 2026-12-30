@@ -1,0 +1,40 @@
+{
+  "kicad": "10.0.8",
+  "pcb_sha256": "2d059c3a2b5ab554cf0e516296829ee828f5f379fce388d5fdec7a73e2543a83",
+  "r03_commit": "9a8ce48129a6754b72183e2dd3a07e655f0711a9",
+  "board_airwires_r03": 460,
+  "board_airwires_r04": 438,
+  "kel_nets_without_gaps": 137,
+  "kel_nets_with_two_or_more_pads": 121,
+  "kel_single_pad_nets": 16,
+  "kel_nets_closed_in_r04": [
+    "P32SRC_P104",
+    "P32SRC_P82",
+    "P32SRC_P90",
+    "P32SRC_P93",
+    "P4000_KEL__BOSS",
+    "P4000_KEL__CIOUT",
+    "P4000_KEL__DMAEN",
+    "P4000_KEL__INT6",
+    "P4000_KEL__STERM"
+  ],
+  "kel_ground_contacts_checked": 45,
+  "kel_5v_feeds_complete": 24,
+  "ext_signals_complete": 5,
+  "ext_ground_and_3v3_connected": true,
+  "ext_nc_pins": [
+    6,
+    7,
+    8
+  ],
+  "address_complete": 32,
+  "data_complete": 32,
+  "r03_pad_groups_split": 0,
+  "detached_copper_groups_removed": 7,
+  "detached_segments_removed": 31,
+  "detached_vias_removed": 5,
+  "power_ground_pads_checked": 83,
+  "schematic_parity_issues": 0,
+  "drc_warnings": 218,
+  "drc_errors_excluding_unconnected": 0
+}

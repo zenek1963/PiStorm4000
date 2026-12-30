@@ -1,0 +1,10 @@
+RESET_ACCEPT_SCENARIO|1|startup high inhibited
+RESET_ACCEPT_SCENARIO|2|request survives motherboard feedback and release remains disarmed
+RESET_ACCEPT_SCENARIO|3|unsafe armed edge requires explicit low retry
+RESET_ACCEPT_SCENARIO|4|IPL stable states forwarded
+RESET_ACCEPT_SCENARIO|5|short asynchronous PG pulse inhibits and latches
+RESET_ACCEPT_SCENARIO|6|new common reset does not replay reset or ARM
+RESET_ACCEPT_SCENARIO|7|malformed related phase fails closed while fabric clock runs
+RESET_ACCEPT_SCENARIO|8|PLL loss and fresh-lock recovery
+RESET_ACCEPT_PASS|scenarios=8|checks=45
+r13work/R13/Design/tools/v198/validation/tb_board_reset_acceptance.sv:127: $finish called at 9587500 (1ps)

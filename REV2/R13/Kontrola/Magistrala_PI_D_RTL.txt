@@ -1,0 +1,2 @@
+PI_DATA_PASS bits=16 walking_one=16 walking_zero=16 writes=32 readbacks=32
+r13work/R13/Design/tools/v198/validation/tb_gpio15.sv:93: $finish called at 22720000 (1ps)

@@ -1,0 +1,74 @@
+{
+  "kicad": "10.0.8",
+  "pcb_sha256": "f524b2d599dae74d49b48292673f6251730cc2b87f843107c4ad904c623f63f3",
+  "r04_commit": "3ceb2535e454d202eb11bfad05d88e3722f20efb",
+  "whole_board_open_r04": 438,
+  "whole_board_open_r05": 389,
+  "chip_power_connected": {
+    "U1": {
+      "P32SRC_GND": {
+        "r04": 2,
+        "r05": 16
+      },
+      "P32SRC_VCC": {
+        "r04": 1,
+        "r05": 12
+      },
+      "P32SRC_VCC_1.2": {
+        "r04": 1,
+        "r05": 12
+      }
+    },
+    "U20": {
+      "P32SRC_GND": {
+        "r04": 1,
+        "r05": 8
+      },
+      "P32SRC_VCC": {
+        "r04": 1,
+        "r05": 7
+      }
+    }
+  },
+  "previous_pad_groups_split": 0,
+  "drc_errors_except_unconnected": 0,
+  "drc_warnings": 218,
+  "drc_warnings_new": 0,
+  "erc_errors": 0,
+  "erc_warnings": 17,
+  "pcb_schematic_parity_issues": 0,
+  "remaining_open_items_by_power_rail": {
+    "P32SRC_GND": 118,
+    "P32SRC_+5": 72,
+    "P32SRC_VCC": 39,
+    "P32SRC_VCC_1.2": 10
+  },
+  "remaining_open_items_on_other_nets": 150,
+  "copper": {
+    "added_through_vias": 50,
+    "added_track_segments": 184,
+    "removed_track_segments": 2,
+    "reshaped_segments": 1,
+    "modified_nets": [
+      "P32SRC_GND",
+      "P32SRC_VCC",
+      "P32SRC_VCC_1.2"
+    ],
+    "new_vias_outside_top_smd_pad_boxes": true,
+    "min_gap_new_via_copper_to_top_paste_pad_copper_bbox_mm": 0.05
+  },
+  "kel_signal_and_individual_feed_nets_checked": 137,
+  "kel_address_and_data": [
+    32,
+    32
+  ],
+  "ext_signals_checked": 5,
+  "jtag_pins_checked": 12,
+  "previous_other_power_pads_checked": 83,
+  "cn651_rtl_passed": 96,
+  "reset_fpga_checks_passed": 45,
+  "reset_cpld_checks_passed": 24,
+  "firmware_pin_assignments": 116,
+  "populated_smt_top": 220,
+  "populated_smt_bottom": 0
+}

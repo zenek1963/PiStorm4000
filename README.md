@@ -6,6 +6,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R09](REV2/R09)** | [PCB i schemat](REV2/R09/Hardware) | [MASTER R09](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R09/PISTORM4000_REV2_R09_MASTER.zip) · [Pomiary Kelvin 3,3 V i 1,2 V](REV2/R09/Kontrola/Pomiary_Kelvin_R09.csv) |
 | **[REV.2 · R08](REV2/R08)** | [PCB i schemat](REV2/R08/Hardware) | [MASTER R08](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R08/PISTORM4000_REV2_R08_MASTER.zip) · [Sterowanie /OE i POWER_GOOD](REV2/R08/Kontrola/Sterowanie_magistrali_R08.csv) |
 | **[REV.2 · R07](REV2/R07)** | [PCB i schemat](REV2/R07/Hardware) | [MASTER R07](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R07/PISTORM4000_REV2_R07_MASTER.zip) · [Szyny 3,3 V i 1,2 V](REV2/R07/Kontrola/Szyny_3V3_i_1V2_R07.csv) |
 | **[REV.2 · R06](REV2/R06)** | [PCB i schemat](REV2/R06/Hardware) | [MASTER R06](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R06/PISTORM4000_REV2_R06_MASTER.zip) · [Masa i +5 V](REV2/R06/Kontrola/Masa_i_5V_R06.csv) · [24 tory od KEL](REV2/R06/Kontrola/Tory_5V_KEL_R06.csv) |
@@ -16,7 +17,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
 
-W REV.2 R08 domknięto linie /OE buforów magistrali i P4_HW_POWER_GOOD. Na całej płytce pozostały 122 otwarte połączenia (R07: 150). Na wszystkich 19 sprawdzonych sieciach sterowania potwierdzono ciągłość. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+W REV.2 R09 domknięto linie pomiarowe 3,3 V i 1,2 V. Na całej płytce pozostało 117 otwartych połączeń na 75 sieciach. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

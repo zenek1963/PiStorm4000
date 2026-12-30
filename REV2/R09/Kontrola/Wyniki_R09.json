@@ -1,0 +1,91 @@
+{
+  "kicad": "10.0.8",
+  "pcb_sha256": "8b4b02ecf76d6284cfddd726daf966ce2c37d5571990dd6afe657b50b53c7871",
+  "r08_commit": "cafd1da9fec06ff9d3c27244ef65d60028304da7",
+  "whole_board_open_r08": 122,
+  "whole_board_open_r09": 117,
+  "nets_with_opens_r09": 75,
+  "kelvin_gaps_closed": {
+    "P4_IO_SENSE_KELVIN": 3,
+    "P4_CORE_SENSE_KELVIN": 2
+  },
+  "sense_paths": [
+    {
+      "Siec": "P4_IO_SENSE_KELVIN",
+      "Pady": "R369.2, U27.1",
+      "Przerwy_R08": "3",
+      "Przerwy_R09": "0",
+      "Segmenty": "41",
+      "Przelotki": "6",
+      "Suma_dlugosci_segmentow_mm": "94.304"
+    },
+    {
+      "Siec": "P4_CORE_SENSE_KELVIN",
+      "Pady": "R368.2, R361.1",
+      "Przerwy_R08": "2",
+      "Przerwy_R09": "0",
+      "Segmenty": "45",
+      "Przelotki": "7",
+      "Suma_dlugosci_segmentow_mm": "70.210"
+    },
+    {
+      "Siec": "P4_SENSE_1V2",
+      "Pady": "R361.2, R362.1, U26.1",
+      "Przerwy_R08": "0",
+      "Przerwy_R09": "0",
+      "Segmenty": "4",
+      "Przelotki": "0",
+      "Suma_dlugosci_segmentow_mm": "4.155"
+    }
+  ],
+  "supply_taps_verified": [
+    "U12.1 to R369.1",
+    "U13.1 to R368.1",
+    "J400.2 to R362.2"
+  ],
+  "previous_pad_groups_split": 0,
+  "drc_warnings": 203,
+  "drc_warnings_r08": 211,
+  "new_drc_warnings": 0,
+  "drc_errors_except_unconnected": 0,
+  "erc_warnings": 17,
+  "erc_errors": 0,
+  "pcb_schematic_parity_issues": 0,
+  "copper": {
+    "added_through_vias": 2,
+    "added_track_segments": 12,
+    "removed_track_segments": 10,
+    "removed_through_vias": 1,
+    "reshaped_segments": 0,
+    "modified_nets": [
+      "P4_CORE_SENSE_KELVIN",
+      "P4_IO_SENSE_KELVIN"
+    ],
+    "new_vias_outside_top_smd_pad_boxes": true,
+    "min_gap_new_via_copper_to_top_paste_pad_copper_bbox_mm": 0.3251
+  },
+  "bus_control_nets_checked": 19,
+  "bus_control_pads_checked": 79,
+  "kel_nets_checked": 137,
+  "kel_address_and_data": [
+    32,
+    32
+  ],
+  "ext_signals_checked": 5,
+  "jtag_pins_checked": 12,
+  "rail_pads_checked": {
+    "GND": 237,
+    "+5V": 104,
+    "3.3V": 86,
+    "1.2V": 35
+  },
+  "kel_5v_feeds_checked": 24,
+  "fpga_cpld_supply_pins_checked": 55,
+  "other_regression_supply_pads_checked": 83,
+  "cn651_rtl_passed": 96,
+  "reset_fpga_checks_passed": 45,
+  "reset_cpld_checks_passed": 32,
+  "firmware_pin_assignments": 116,
+  "populated_smt_top": 220,
+  "populated_smt_bottom": 0
+}

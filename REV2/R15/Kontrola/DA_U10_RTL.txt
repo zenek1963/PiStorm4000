@@ -1,0 +1,2 @@
+DA_U10_PASS lanes=8 write_cycles=16 read_cycles=16 latch_pulses=32
+r15work/R15/Design/tools/v198/validation/tb_addr_le.sv:97: $finish called at 8685000 (1ps)

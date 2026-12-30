@@ -1,13 +1,16 @@
 # PiStorm4000 · Amiga 4000 Desktop Rev.B
 
+**Do użytku prywatnego i niekomercyjnego.** Dotyczy własnego projektu sprzętowego RetroZen. **Private, non-commercial use only** for RetroZen hardware design materials. [Warunki, autorzy i wszystkie licencje / Terms, credits and licence texts](LICENSES.md)
+
 Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Wybierz wersję płytki, żeby otworzyć jej projekt i pliki wykonawcze.
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R02](REV2/R02)** | [PCB i schemat](REV2/R02/Hardware) | [MASTER R02](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R02/PISTORM4000_REV2_R02_MASTER.zip) · [3D góra](REV2/R02/PISTORM4000_REV2_R02_3D_gora.png) · [3D dół](REV2/R02/PISTORM4000_REV2_R02_3D_dol.png) |
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
 
-Obie wersje mają status prototypu. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+REV.2 R02 jest etapem trasowania. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

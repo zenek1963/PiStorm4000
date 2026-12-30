@@ -1,0 +1,16 @@
+(footprint "Cap_0603_C301_307_0p85_DNP_HOLD" (layer "F.Cu")
+ (descr "0603 100nF decoupling; X7R; value and voltage to verify / NO NETS / HOLD / VERIFY manufacturer pad dimensions")
+ (attr smd)
+ (fp_text reference "REF**" (at 0 -1.5500) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.10))) (tstamp "45c35203-b455-43d8-8b00-81cc73cb8ce4"))
+ (fp_text value "100nF_DNP" (at 0 1.6000) (layer "F.Fab") (effects (font (size 0.65 0.65) (thickness 0.10))) (tstamp "c774f4fe-c7e7-4a67-876d-64c96c42b67a"))
+ 
+ (fp_rect (start -0.9500 -0.6000) (end 0.9500 0.6000) (stroke (width 0.0500) (type default)) (fill none) (layer "F.CrtYd") (tstamp "63847542-9d74-4656-86cb-06ebcdfdf534"))
+ (pad "1" smd rect (at -0.7800 0.0000) (size 0.8500 0.9500) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp "13a2742a-65cc-4e8c-b98b-d7db19335ec7"))
+ (pad "2" smd rect (at 0.7800 0.0000) (size 0.8500 0.9500) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp "b76eec20-9014-407e-9c0b-c9e736b339fc"))
+
+ (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+  (offset (xyz 0 0 0))
+  (scale (xyz 1 1 1))
+  (rotate (xyz 0 0 0))
+ )
+)

@@ -1,0 +1,755 @@
+{
+  "da_bus": {
+    "full_nets": 17,
+    "fpga_to_latch": 18,
+    "open_nets": 15,
+    "total_gaps": 29
+  },
+  "u9_channels": [
+    {
+      "Siec": "P32SRC_DA27",
+      "FPGA": "U1.60",
+      "U9_D_pin": "2",
+      "U9_Q_pin": "19",
+      "Przelacznik": "U2",
+      "Pin_od_DA": "2",
+      "Pin_do_KEL": "3",
+      "Adres_CN651": "A_7",
+      "J400_pin_adres": "64",
+      "Dane_CN651": "D_27",
+      "J400_pin_dane": "153",
+      "Dlugosc_U1_U9_mm": "51.659",
+      "Dlugosc_U1_switch_mm": "73.609",
+      "Przerwy_baza": "2",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA26",
+      "FPGA": "U1.61",
+      "U9_D_pin": "3",
+      "U9_Q_pin": "18",
+      "Przelacznik": "U2",
+      "Pin_od_DA": "23",
+      "Pin_do_KEL": "22",
+      "Adres_CN651": "A_6",
+      "J400_pin_adres": "60",
+      "Dane_CN651": "D_26",
+      "J400_pin_dane": "157",
+      "Dlugosc_U1_U9_mm": "44.909",
+      "Dlugosc_U1_switch_mm": "85.646",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA17",
+      "FPGA": "U1.65",
+      "U9_D_pin": "4",
+      "U9_Q_pin": "17",
+      "Przelacznik": "U3",
+      "Pin_od_DA": "2",
+      "Pin_do_KEL": "3",
+      "Adres_CN651": "A_5",
+      "J400_pin_adres": "56",
+      "Dane_CN651": "D_17",
+      "J400_pin_dane": "173",
+      "Dlugosc_U1_U9_mm": "55.362",
+      "Dlugosc_U1_switch_mm": "82.558",
+      "Przerwy_baza": "2",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA16",
+      "FPGA": "U1.66",
+      "U9_D_pin": "5",
+      "U9_Q_pin": "16",
+      "Przelacznik": "U3",
+      "Pin_od_DA": "23",
+      "Pin_do_KEL": "22",
+      "Adres_CN651": "A_4",
+      "J400_pin_adres": "52",
+      "Dane_CN651": "D_16",
+      "J400_pin_dane": "169",
+      "Dlugosc_U1_U9_mm": "52.318",
+      "Dlugosc_U1_switch_mm": "96.195",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA7",
+      "FPGA": "U1.67",
+      "U9_D_pin": "6",
+      "U9_Q_pin": "15",
+      "Przelacznik": "U4",
+      "Pin_od_DA": "2",
+      "Pin_do_KEL": "3",
+      "Adres_CN651": "A_3",
+      "J400_pin_adres": "48",
+      "Dane_CN651": "D_7",
+      "J400_pin_dane": "200",
+      "Dlugosc_U1_U9_mm": "45.819",
+      "Dlugosc_U1_switch_mm": "83.846",
+      "Przerwy_baza": "2",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA6",
+      "FPGA": "U1.68",
+      "U9_D_pin": "7",
+      "U9_Q_pin": "14",
+      "Przelacznik": "U4",
+      "Pin_od_DA": "23",
+      "Pin_do_KEL": "22",
+      "Adres_CN651": "A_2",
+      "J400_pin_adres": "44",
+      "Dane_CN651": "D_6",
+      "J400_pin_dane": "196",
+      "Dlugosc_U1_U9_mm": "53.065",
+      "Dlugosc_U1_switch_mm": "91.681",
+      "Przerwy_baza": "2",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA0",
+      "FPGA": "U1.69",
+      "U9_D_pin": "8",
+      "U9_Q_pin": "13",
+      "Przelacznik": "U5",
+      "Pin_od_DA": "5",
+      "Pin_do_KEL": "4",
+      "Adres_CN651": "A_1",
+      "J400_pin_adres": "40",
+      "Dane_CN651": "D_0",
+      "J400_pin_dane": "172",
+      "Dlugosc_U1_U9_mm": "52.660",
+      "Dlugosc_U1_switch_mm": "78.050",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA1",
+      "FPGA": "U1.70",
+      "U9_D_pin": "9",
+      "U9_Q_pin": "12",
+      "Przelacznik": "U5",
+      "Pin_od_DA": "2",
+      "Pin_do_KEL": "3",
+      "Adres_CN651": "A_0",
+      "J400_pin_adres": "36",
+      "Dane_CN651": "D_1",
+      "J400_pin_dane": "176",
+      "Dlugosc_U1_U9_mm": "51.586",
+      "Dlugosc_U1_switch_mm": "68.349",
+      "Przerwy_baza": "2",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "u9_rtl": {
+    "address_patterns": 256,
+    "reads": 256,
+    "writes": 256,
+    "latch_pulses": 512
+  },
+  "u10_channels": [
+    {
+      "Siec": "P32SRC_DA8",
+      "FPGA": "U1.59",
+      "U10_D_pin": "2",
+      "U10_Q_pin": "19",
+      "U4_od_DA": "5",
+      "U4_do_KEL": "4",
+      "Adres_CN651": "A_23",
+      "J400_pin_adres": "93",
+      "Dane_CN651": "D_8",
+      "J400_pin_dane": "168",
+      "Dlugosc_U1_U10_mm": "63.469",
+      "Dlugosc_U1_U4_mm": "131.103",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA9",
+      "FPGA": "U1.58",
+      "U10_D_pin": "3",
+      "U10_Q_pin": "18",
+      "U4_od_DA": "6",
+      "U4_do_KEL": "7",
+      "Adres_CN651": "A_22",
+      "J400_pin_adres": "89",
+      "Dane_CN651": "D_9",
+      "J400_pin_dane": "164",
+      "Dlugosc_U1_U10_mm": "55.187",
+      "Dlugosc_U1_U4_mm": "121.067",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA5",
+      "FPGA": "U1.56",
+      "U10_D_pin": "4",
+      "U10_Q_pin": "17",
+      "U4_od_DA": "20",
+      "U4_do_KEL": "21",
+      "Adres_CN651": "A_21",
+      "J400_pin_adres": "85",
+      "Dane_CN651": "D_5",
+      "J400_pin_dane": "192",
+      "Dlugosc_U1_U10_mm": "68.425",
+      "Dlugosc_U1_U4_mm": "136.820",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA4",
+      "FPGA": "U1.55",
+      "U10_D_pin": "5",
+      "U10_Q_pin": "16",
+      "U4_od_DA": "19",
+      "U4_do_KEL": "18",
+      "Adres_CN651": "A_20",
+      "J400_pin_adres": "81",
+      "Dane_CN651": "D_4",
+      "J400_pin_dane": "188",
+      "Dlugosc_U1_U10_mm": "67.018",
+      "Dlugosc_U1_U4_mm": "139.337",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA3",
+      "FPGA": "U1.54",
+      "U10_D_pin": "6",
+      "U10_Q_pin": "15",
+      "U4_od_DA": "16",
+      "U4_do_KEL": "17",
+      "Adres_CN651": "A_11",
+      "J400_pin_adres": "45",
+      "Dane_CN651": "D_3",
+      "J400_pin_dane": "184",
+      "Dlugosc_U1_U10_mm": "65.807",
+      "Dlugosc_U1_U4_mm": "138.042",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA2",
+      "FPGA": "U1.53",
+      "U10_D_pin": "7",
+      "U10_Q_pin": "14",
+      "U4_od_DA": "15",
+      "U4_do_KEL": "14",
+      "Adres_CN651": "A_10",
+      "J400_pin_adres": "41",
+      "Dane_CN651": "D_2",
+      "J400_pin_dane": "180",
+      "Dlugosc_U1_U10_mm": "79.543",
+      "Dlugosc_U1_U4_mm": "165.956",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA10",
+      "FPGA": "U1.48",
+      "U10_D_pin": "8",
+      "U10_Q_pin": "13",
+      "U4_od_DA": "9",
+      "U4_do_KEL": "8",
+      "Adres_CN651": "A_9",
+      "J400_pin_adres": "37",
+      "Dane_CN651": "D_10",
+      "J400_pin_dane": "160",
+      "Dlugosc_U1_U10_mm": "62.463",
+      "Dlugosc_U1_U4_mm": "144.339",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DA11",
+      "FPGA": "U1.47",
+      "U10_D_pin": "9",
+      "U10_Q_pin": "12",
+      "U4_od_DA": "10",
+      "U4_do_KEL": "11",
+      "Adres_CN651": "A_8",
+      "J400_pin_adres": "33",
+      "Dane_CN651": "D_11",
+      "J400_pin_dane": "156",
+      "Dlugosc_U1_U10_mm": "81.139",
+      "Dlugosc_U1_U4_mm": "159.745",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "u10_rtl": {
+    "reads": 16,
+    "writes": 16,
+    "latch_pulses": 32
+  },
+  "buffered_channels": [
+    {
+      "Siec": "P4000_KEL_CPUCLK_EXP",
+      "Pady": "J400.135, U30.1",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_CPU_CLK",
+      "Pady": "U30.6, U1.124, U20.22",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_P94",
+      "Pady": "J400.29, U22.8",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_BERR",
+      "Pady": "U22.12, U1.102, U20.14",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "clock_paths": [
+    {
+      "Od": "U30.6",
+      "Do": "U1.124",
+      "Dlugosc_sciezek_mm_bez_przelotek": "49.955",
+      "Przelotki_na_drodze": "2"
+    },
+    {
+      "Od": "U30.6",
+      "Do": "U20.22",
+      "Dlugosc_sciezek_mm_bez_przelotek": "30.464",
+      "Przelotki_na_drodze": "2"
+    }
+  ],
+  "clock_nominal_mhz": 25,
+  "berr_test_host_results": [
+    1,
+    2,
+    2
+  ],
+  "clock_stop_and_requalification_passed": true,
+  "kicad": "10.0.8",
+  "pcb_sha256": "e0a956074f9236e6dc85184b1914bba6fb626da3e45d0de4b4975b126c9d221a",
+  "r15_commit": "26a9744248bfff6dfe3c511a94d4fdb01c9d747e",
+  "gpio_controls": [
+    {
+      "Siec": "P32SRC_GPIO2",
+      "Zlacze": "JGPIO.3",
+      "FPGA": "U1.76",
+      "Odgalezienie": "",
+      "Port_FPGA": "PI_IPL_N[2]",
+      "Kierunek_FPGA": "output",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_GPIO3",
+      "Zlacze": "JGPIO.5",
+      "FPGA": "U1.77",
+      "Odgalezienie": "",
+      "Port_FPGA": "",
+      "Kierunek_FPGA": "unused_input",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_GPIO5",
+      "Zlacze": "JGPIO.29",
+      "FPGA": "U1.14",
+      "Odgalezienie": "",
+      "Port_FPGA": "PI_RESET_REQUEST",
+      "Kierunek_FPGA": "input",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_GPIO7",
+      "Zlacze": "JGPIO.26",
+      "FPGA": "U1.3",
+      "Odgalezienie": "D1.2",
+      "Port_FPGA": "PI_WR",
+      "Kierunek_FPGA": "input",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_GPIO24",
+      "Zlacze": "JGPIO.18",
+      "FPGA": "U1.31",
+      "Odgalezienie": "R13.2",
+      "Port_FPGA": "PI_A[0]",
+      "Kierunek_FPGA": "input",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "ipl_tested_codes": 8,
+  "gpio_connected_between_header_and_fpga": 28,
+  "whole_board_open_r15": 74,
+  "whole_board_open_r16": 61,
+  "nets_with_opens_r16": 44,
+  "gaps_closed": {
+    "P32SRC_DA27": 2,
+    "P32SRC_DA26": 1,
+    "P32SRC_DA17": 2,
+    "P32SRC_DA16": 1,
+    "P32SRC_DA7": 2,
+    "P32SRC_DA6": 2,
+    "P32SRC_DA0": 1,
+    "P32SRC_DA1": 2
+  },
+  "pi_data": [
+    {
+      "Bit_PI_D": "0",
+      "Siec": "P32SRC_GPIO8",
+      "Zlacze": "JGPIO.24",
+      "FPGA": "U1.19",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "1",
+      "Siec": "P32SRC_GPIO9",
+      "Zlacze": "JGPIO.21",
+      "FPGA": "U1.20",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "2",
+      "Siec": "P32SRC_GPIO10",
+      "Zlacze": "JGPIO.19",
+      "FPGA": "U1.29",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "3",
+      "Siec": "P32SRC_GPIO11",
+      "Zlacze": "JGPIO.23",
+      "FPGA": "U1.18",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "4",
+      "Siec": "P32SRC_GPIO12",
+      "Zlacze": "JGPIO.32",
+      "FPGA": "U1.15",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "5",
+      "Siec": "P32SRC_GPIO13",
+      "Zlacze": "JGPIO.33",
+      "FPGA": "U1.10",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "6",
+      "Siec": "P32SRC_GPIO14",
+      "Zlacze": "JGPIO.8",
+      "FPGA": "U1.78",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "7",
+      "Siec": "P32SRC_GPIO15",
+      "Zlacze": "JGPIO.10",
+      "FPGA": "U1.79",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "8",
+      "Siec": "P32SRC_GPIO16",
+      "Zlacze": "JGPIO.36",
+      "FPGA": "U1.11",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "9",
+      "Siec": "P32SRC_GPIO17",
+      "Zlacze": "JGPIO.11",
+      "FPGA": "U1.74",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "10",
+      "Siec": "P32SRC_GPIO18",
+      "Zlacze": "JGPIO.12",
+      "FPGA": "U1.80",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "11",
+      "Siec": "P32SRC_GPIO19",
+      "Zlacze": "JGPIO.35",
+      "FPGA": "U1.7",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "12",
+      "Siec": "P32SRC_GPIO20",
+      "Zlacze": "JGPIO.38",
+      "FPGA": "U1.8",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "13",
+      "Siec": "P32SRC_GPIO21",
+      "Zlacze": "JGPIO.40",
+      "FPGA": "U1.6",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "14",
+      "Siec": "P32SRC_GPIO22",
+      "Zlacze": "JGPIO.15",
+      "FPGA": "U1.30",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Bit_PI_D": "15",
+      "Siec": "P32SRC_GPIO23",
+      "Zlacze": "JGPIO.16",
+      "FPGA": "U1.32",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "pi_data_bits_connected": 16,
+  "pi_data_rtl_writes": 32,
+  "pi_data_rtl_readbacks": 32,
+  "gpio15_and_supply_regression": [
+    {
+      "Siec": "P32SRC_GPIO15",
+      "Pady": "JGPIO.10, U1.79",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0",
+      "Segmenty": "30",
+      "Przelotki": "5",
+      "Suma_dlugosci_segmentow_mm": "100.297"
+    },
+    {
+      "Siec": "P32SRC_NetC19_1",
+      "Pady": "Q1.3, C19.1, C21.1, C328.1, C601.1, U12.9, U12.10, U13.7, U29.2, U29.3",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0",
+      "Segmenty": "47",
+      "Przelotki": "10",
+      "Suma_dlugosci_segmentow_mm": "102.316"
+    }
+  ],
+  "gpio15_rtl_address_writes": 4,
+  "gpio15_rtl_readbacks": 4,
+  "supply_branches": [
+    {
+      "Od": "Q1.3",
+      "Do": "C19.1",
+      "Minimalna_szerokosc_mm": "0.90",
+      "Dlugosc_sciezek_mm": "29.464",
+      "Zmiany_warstwy": "2"
+    },
+    {
+      "Od": "C19.1",
+      "Do": "C601.1",
+      "Minimalna_szerokosc_mm": "0.90",
+      "Dlugosc_sciezek_mm": "6.541",
+      "Zmiany_warstwy": "0"
+    },
+    {
+      "Od": "C21.1",
+      "Do": "C601.1",
+      "Minimalna_szerokosc_mm": "0.75",
+      "Dlugosc_sciezek_mm": "27.116",
+      "Zmiany_warstwy": "2"
+    }
+  ],
+  "address_latch_and_bus_request": [
+    {
+      "Siec": "P32SRC_ADDR_LE",
+      "Pady": "U1.89, U8.11, U9.11, U10.11, U11.11",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0"
+    },
+    {
+      "Siec": "P32SRC_BR",
+      "Pady": "U22.7, U1.112, U20.6",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0"
+    },
+    {
+      "Siec": "P32SRC_P111",
+      "Pady": "J400.25, U22.13",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0"
+    }
+  ],
+  "latch_strobe_path_lengths": [
+    {
+      "Od": "U1.89",
+      "Do": "U8.11",
+      "Dlugosc_sciezek_mm_bez_przelotek": "70.673"
+    },
+    {
+      "Od": "U1.89",
+      "Do": "U9.11",
+      "Dlugosc_sciezek_mm_bez_przelotek": "44.677"
+    },
+    {
+      "Od": "U1.89",
+      "Do": "U10.11",
+      "Dlugosc_sciezek_mm_bez_przelotek": "99.201"
+    },
+    {
+      "Od": "U1.89",
+      "Do": "U11.11",
+      "Dlugosc_sciezek_mm_bez_przelotek": "46.280"
+    }
+  ],
+  "address_latch_rtl_read_write_cycles": [
+    4,
+    4
+  ],
+  "kelvin_regression": [
+    {
+      "Siec": "P4_IO_SENSE_KELVIN",
+      "Pady": "R369.2, U27.1",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0",
+      "Segmenty": "41",
+      "Przelotki": "6",
+      "Suma_dlugosci_segmentow_mm": "94.304"
+    },
+    {
+      "Siec": "P4_CORE_SENSE_KELVIN",
+      "Pady": "R368.2, R361.1",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0",
+      "Segmenty": "45",
+      "Przelotki": "7",
+      "Suma_dlugosci_segmentow_mm": "70.210"
+    },
+    {
+      "Siec": "P4_SENSE_1V2",
+      "Pady": "R361.2, R362.1, U26.1",
+      "Przerwy_R15": "0",
+      "Przerwy_R16": "0",
+      "Segmenty": "4",
+      "Przelotki": "0",
+      "Suma_dlugosci_segmentow_mm": "4.155"
+    }
+  ],
+  "previous_pad_groups_split": 0,
+  "drc_warnings": 173,
+  "drc_warnings_r15": 173,
+  "new_drc_warnings": 0,
+  "drc_errors_except_unconnected": 0,
+  "erc_warnings": 17,
+  "erc_errors": 0,
+  "pcb_schematic_parity_issues": 0,
+  "copper": {
+    "added_through_vias": 35,
+    "added_track_segments": 304,
+    "removed_track_segments": 8,
+    "removed_through_vias": 0,
+    "reshaped_segments": 0,
+    "modified_nets": [
+      "P32SRC_DA0",
+      "P32SRC_DA1",
+      "P32SRC_DA16",
+      "P32SRC_DA17",
+      "P32SRC_DA26",
+      "P32SRC_DA27",
+      "P32SRC_DA6",
+      "P32SRC_DA7",
+      "P32SRC_GND",
+      "P32SRC_VCC_1.2"
+    ],
+    "new_vias_outside_top_smd_pad_boxes": true,
+    "min_gap_new_via_copper_to_top_paste_pad_copper_bbox_mm": 0.06,
+    "rail_paths": [
+      {
+        "net": "P32SRC_GND",
+        "layer": "In2.Cu",
+        "width_mm": 0.75,
+        "length_mm": 3.051,
+        "via_endpoints_mm": [
+          [
+            82.45,
+            51.35
+          ],
+          [
+            82.75,
+            48.575
+          ]
+        ]
+      },
+      {
+        "net": "P32SRC_VCC_1.2",
+        "layer": "In3.Cu",
+        "width_mm": 0.6,
+        "length_mm": 10.353,
+        "via_endpoints_mm": [
+          [
+            89.25,
+            48.475
+          ],
+          [
+            94.7,
+            40.4
+          ]
+        ]
+      }
+    ],
+    "ground_stitching_via_mm": [
+      106.66562,
+      44.925
+    ],
+    "retained_fpga_latch_paths": [
+      "P32SRC_DA0",
+      "P32SRC_DA16",
+      "P32SRC_DA26"
+    ]
+  },
+  "bus_control_nets_checked": 19,
+  "bus_control_pads_checked": 79,
+  "kel_nets_checked": 137,
+  "kel_address_and_data": [
+    32,
+    32
+  ],
+  "ext_signals_checked": 5,
+  "jtag_pins_checked": 12,
+  "rail_pads_checked": {
+    "GND": 237,
+    "+5V": 104,
+    "3.3V": 86,
+    "1.2V": 35
+  },
+  "kel_5v_feeds_checked": 24,
+  "fpga_cpld_supply_pins_checked": 55,
+  "other_regression_supply_pads_checked": 83,
+  "cn651_rtl_passed": 96,
+  "reset_fpga_checks_passed": 45,
+  "reset_cpld_checks_passed": 32,
+  "firmware_pin_assignments": 116,
+  "populated_smt_top": 220,
+  "populated_smt_bottom": 0,
+  "supply_notes_pl": "Przy FPGA dodano po\u0142\u0105czenie szyny 1,2 V o szeroko\u015bci 0,60 mm i d\u0142ugo\u015bci 10,353 mm oraz po\u0142\u0105czenie masy o szeroko\u015bci 0,75 mm i d\u0142ugo\u015bci 3,051 mm. Obie \u015bcie\u017cki \u0142\u0105cz\u0105 istniej\u0105ce przelotki. Dodatkowa przelotka GND o \u015brednicy 0,55 mm i otworze 0,25 mm \u0142\u0105czy pola masy.",
+  "supply_notes_en": "Two local links between existing vias and one ground stitching via preserve supply and ground continuity near the FPGA."
+}

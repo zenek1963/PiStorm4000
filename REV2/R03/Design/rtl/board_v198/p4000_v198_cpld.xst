@@ -1,0 +1,9 @@
+run
+-ifn p4000_v198_cpld.prj
+-ifmt mixed
+-ofn p4000_v198_cpld.ngc
+-ofmt NGC
+-p xc95144xl-10-tq100
+-top p4000_v198_cpld_top
+-opt_mode Speed
+-opt_level 1

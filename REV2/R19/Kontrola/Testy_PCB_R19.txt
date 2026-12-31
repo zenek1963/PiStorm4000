@@ -1,0 +1,40 @@
+U11: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 26
+U8: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 26
+U9: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 26
+U10: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 26
+P32SRC_GND: 237/237 pads; 0 disconnected copper items
+P32SRC_+5: 104/104 pads; 0 disconnected copper items
+P32SRC_VCC: 86/86 pads; 0 disconnected copper items
+P32SRC_VCC_1.2: 35/35 pads; 0 disconnected copper items
+KEL +5 V resistor feeds: 24/24
+Whole-board unconnected items: 26
+KEL: 137/137 nets without gaps; 16 have one pad in the netlist
+Board airwires: 26
+EXT: 5/5 signals, ground and 3.3 V connected; pins 6–8 NC
+A0–A31  32/32    D0–D31  32/32
+Board airwires  26
+Supply and ground pins connected: 55/55
+Whole-board unconnected items: 26
+19 control nets, 79 pads, 26 whole-board opens
+U1.89 to U8.11: 70.673 mm
+U1.89 to U9.11: 44.677 mm
+U1.89 to U10.11: 99.201 mm
+U1.89 to U11.11: 46.280 mm
+LE and BR continuity confirmed. Whole-board opens: 26
+U30.6 to U1.124: 49.955 mm, 2 vias
+U30.6 to U20.22: 30.464 mm, 2 vias
+Both buffered channels have full continuity. Whole-board opens: 26
+P4_IO_SENSE_KELVIN: 2 pads connected, 94.304 mm of planar copper, 6 vias
+P4_CORE_SENSE_KELVIN: 2 pads connected, 70.210 mm of planar copper, 7 vias
+P4_SENSE_1V2: 3 pads connected, 4.155 mm of planar copper, 0 vias
+Supply taps and divider ground connected; whole board: 26 opens
+5/5 Pi control nets connected, 12 pads verified, GPIO3 reserved on U1.77; board opens: 26
+P32SRC_GPIO15: 2 pads, full continuity, 100.297 mm of planar copper
+P32SRC_NetC19_1: 10 pads, full continuity, 102.316 mm of planar copper
+Q1 source feed, four capacitor returns and PI_D[7] mapping verified; 26 board opens
+PI_D[15:0]: 16/16 connected, 16 bidirectional pin assignments verified; board opens: 26
+P32SRC_RST U21.18 to U1.119: 66.602 mm (track centreline)
+P32SRC_RST U21.18 to U20.18: 42.238 mm (track centreline)
+P4_STERM_3V3 U30.4 to U1.110: 59.404 mm (track centreline)
+P4_STERM_3V3 U30.4 to U20.11: 31.635 mm (track centreline)
+RST, HOLD and STERM: 6 nets verified including both sides of the buffers; 26 board opens

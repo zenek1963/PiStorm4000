@@ -1,0 +1,137 @@
+{
+  "stage": "R19",
+  "baseline": "R18",
+  "pcb_sha256": "ded9c25b9d0d3598ff9ce56b0d25e6b48e48c42cbf73f6d0fe4a7231ea032737",
+  "board_opens_before": 32,
+  "board_opens_after": 26,
+  "open_nets_before": 29,
+  "open_nets_after": 26,
+  "verified_control_paths": [
+    {
+      "Siec": "P32SRC_RST",
+      "Pady": "U21.18, U1.119, U20.18",
+      "Przerwy_R18": "2",
+      "Przerwy_R19": "0"
+    },
+    {
+      "Siec": "P4_HOLD_RAW",
+      "Pady": "U20.19, U24.2, R343.1",
+      "Przerwy_R18": "2",
+      "Przerwy_R19": "0"
+    },
+    {
+      "Siec": "P4_STERM_3V3",
+      "Pady": "U30.4, U1.110, U20.11",
+      "Przerwy_R18": "2",
+      "Przerwy_R19": "0"
+    },
+    {
+      "Siec": "P4000_KEL__CPURST",
+      "Pady": "J400.109, U21.2",
+      "Przerwy_R18": "0",
+      "Przerwy_R19": "0"
+    },
+    {
+      "Siec": "P4000_KEL__STERM",
+      "Pady": "J400.21, U30.3",
+      "Przerwy_R18": "0",
+      "Przerwy_R19": "0"
+    },
+    {
+      "Siec": "P4_HOLD_REQ",
+      "Pady": "U24.3, U1.135, EXT.1, R341.1",
+      "Przerwy_R18": "0",
+      "Przerwy_R19": "0"
+    }
+  ],
+  "pad_geometry_and_net_assignments_match": true,
+  "previous_pad_groups_split": 0,
+  "copper_changes": {
+    "P32SRC_GND": {
+      "added": {
+        "segments": 4,
+        "vias": 1
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_RST": {
+      "added": {
+        "segments": 50,
+        "vias": 7
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_VCC": {
+      "added": {
+        "segments": 18,
+        "vias": 2
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_VCC_1.2": {
+      "added": {
+        "segments": 15,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P4_HOLD_RAW": {
+      "added": {
+        "segments": 10,
+        "vias": 2
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P4_STERM_3V3": {
+      "added": {
+        "segments": 57,
+        "vias": 9
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    }
+  },
+  "power_pads": {
+    "P32SRC_GND": 237,
+    "P32SRC_+5": 104,
+    "P32SRC_VCC": 86,
+    "P32SRC_VCC_1.2": 35
+  },
+  "smt_population": {
+    "top": 220,
+    "bottom": 0
+  },
+  "da_complete_nets": 32,
+  "cn651": 96,
+  "drc_errors_except_opens": 0,
+  "drc_warnings": 169,
+  "cleared_drc_warnings": 4,
+  "new_drc_warnings": 0,
+  "schematic_parity_issues": 0,
+  "erc_errors": 0,
+  "erc_warnings": 17,
+  "rtl": {
+    "hold_sterm_reads": 1,
+    "hold_sterm_writes": 1,
+    "off_phase_pulses_ignored": 2,
+    "board_reset_checks": 45,
+    "cpld_reset_checks": 32
+  }
+}

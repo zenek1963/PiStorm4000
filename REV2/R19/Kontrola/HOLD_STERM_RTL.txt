@@ -1,0 +1,3 @@
+HOLD_STERM_PASS read=1 queued=1 pulse_ignored=1 completions=1
+HOLD_STERM_PASS read=0 queued=1 pulse_ignored=1 completions=1
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:168: $finish called at 10727500 (1ps)

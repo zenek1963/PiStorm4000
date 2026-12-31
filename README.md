@@ -6,6 +6,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R31](REV2/R31)** | [PCB i schemat](REV2/R31/Hardware) | [MASTER R31](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R31/PISTORM4000_REV2_R31_MASTER.zip) · [Nadruk · 0 ostrzeżeń DRC](REV2/R31/Kontrola/Korekta_nadruku_R31.csv) |
 | **[REV.2 · R30](REV2/R30)** | [PCB i schemat](REV2/R30/Hardware) | [MASTER R30](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R30/PISTORM4000_REV2_R30_MASTER.zip) · [Korekta miedzi · 20 sieci](REV2/R30/Kontrola/Korekta_miedzi_R30.csv) |
 | **[REV.2 · R29](REV2/R29)** | [PCB i schemat](REV2/R29/Hardware) | [MASTER R29](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R29/PISTORM4000_REV2_R29_MASTER.zip) · [Domknięcie trasowania · 0 przerw](REV2/R29/Kontrola/Trzy_ostatnie_sieci_R29.csv) |
 | **[REV.2 · R28](REV2/R28)** | [PCB i schemat](REV2/R28/Hardware) | [MASTER R28](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R28/PISTORM4000_REV2_R28_MASTER.zip) · [CDONE i dioda 1,2 V](REV2/R28/Kontrola/CDONE_LED_R28.csv) |
@@ -38,7 +39,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
 
-W REV.2 R30 usunięto 41 zgłoszeń luźnych końcówek ścieżek i przelotek. Po wypełnieniu stref KiCad potwierdził 0 otwartych połączeń i 0 błędów DRC. Wszystkie 112 pozostałych ostrzeżeń dotyczy nadruku. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+W REV.2 R31 poprawiono 57 oznaczeń górnego nadruku. Po ponownym wypełnieniu stref KiCad potwierdził 0 ostrzeżeń DRC, 0 błędów i 0 otwartych połączeń na całej płytce. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

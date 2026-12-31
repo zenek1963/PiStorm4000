@@ -1,0 +1,3 @@
+Siec,Port_FPGA,Kierunek_FPGA,Zrodlo,Wejscie_U23_lub_U7,Wyjscie_U23_lub_U7,Odbiornik,Przerwy_baza,Przerwy_PCB,Przerwy_po_stronie_KEL,Dlugosc_3V3_mm
+P4_CIIN_N_3V3,BUS_CIIN_N,input,J400.132,U23.17,U23.3,U1.142,0,0,0,84.833
+P4_CIOUT_N_3V3,MC_CIOUT_N_OUT,output,U1.141,U7.5,U7.4,J400.101,0,0,0,56.722

@@ -4,13 +4,13 @@
 
 Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Wybierz wersję płytki, żeby otworzyć jej projekt i pliki wykonawcze.
 
-## REV.2 · aktualne wydanie R38
+## REV.2 · kontrola R39 i pliki montażowe R38
 
-J2 dla Raspberry Pi 3A+ to **HCTL PM254-2-20-S-8.5 (C3975165)** na dotychczasowych padach. Przy czterech dystansach 13 mm piny wchodzą w gniazdo nominalnie na 4,60 mm. Pliki do montażu i wyniki testów są zebrane w jednym wydaniu.
+Przed pierwszym zasileniem sprawdź osadzenie Pi 3A+ na dystansach 13 mm i ciągłość wszystkich 40 styków gniazda HCTL J2. **[Instrukcja R39 i karta pomiarowa do druku](REV2/Instrukcje/J2/README.md)**. Pliki R38 służą do wykonania i montażu tej płytki.
 
 **[Projekt REV.2](REV2)** · **[Pobierz R38 · MASTER, BOM, iBOM, CPL i Gerbery](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38)** · [Archiwum REV.2](REV2/Archiwum)
 
-**English.** [Current prototype and assembly checks](REV2/R38/README.md#english) · [R38 release files](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38) · [Revision history](REV2/Archiwum)
+**English.** [R39 first-article inspection](REV2/Instrukcje/J2/README.md#english) · [Current prototype and assembly checks](REV2/R38/README.md#english) · [R38 release files](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38) · [Revision history](REV2/Archiwum)
 
 ## Wcześniejsze projekty
 

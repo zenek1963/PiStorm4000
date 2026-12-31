@@ -1,0 +1,26 @@
+CACHE_PASS mode=0 read=1 port=8 beats=4 completions=1
+CACHE_PASS mode=0 read=0 port=8 beats=4 completions=1
+CACHE_PASS mode=0 read=1 port=16 beats=2 completions=1
+CACHE_PASS mode=0 read=0 port=16 beats=2 completions=1
+CACHE_PASS mode=0 read=1 port=32 beats=1 completions=1
+CACHE_PASS mode=0 read=0 port=32 beats=1 completions=1
+CACHE_PASS mode=1 read=1 port=8 beats=4 completions=1
+CACHE_PASS mode=1 read=0 port=8 beats=4 completions=1
+CACHE_PASS mode=1 read=1 port=16 beats=2 completions=1
+CACHE_PASS mode=1 read=0 port=16 beats=2 completions=1
+CACHE_PASS mode=1 read=1 port=32 beats=1 completions=1
+CACHE_PASS mode=1 read=0 port=32 beats=1 completions=1
+CACHE_PASS mode=2 read=1 port=8 beats=4 completions=1
+CACHE_PASS mode=2 read=0 port=8 beats=4 completions=1
+CACHE_PASS mode=2 read=1 port=16 beats=2 completions=1
+CACHE_PASS mode=2 read=0 port=16 beats=2 completions=1
+CACHE_PASS mode=2 read=1 port=32 beats=1 completions=1
+CACHE_PASS mode=2 read=0 port=32 beats=1 completions=1
+CACHE_PASS mode=3 read=1 port=8 beats=4 completions=1
+CACHE_PASS mode=3 read=0 port=8 beats=4 completions=1
+CACHE_PASS mode=3 read=1 port=16 beats=2 completions=1
+CACHE_PASS mode=3 read=0 port=16 beats=2 completions=1
+CACHE_PASS mode=3 read=1 port=32 beats=1 completions=1
+CACHE_PASS mode=3 read=0 port=32 beats=1 completions=1
+CACHE_SUMMARY requests=24 strobes=56
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:540: $finish called at 131607500 (1ps)

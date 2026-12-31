@@ -1,0 +1,941 @@
+Info: Processing symbol 'C402:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'RN5:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'C330:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R338:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'J2:Pistorm4000:GPIO_2x20_SMT_SSW_DVS_2.54_HOLD'.
+Info: Processing symbol 'C331:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'RN4:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'Q35:Pistorm4000:SOT-23'.
+Info: Processing symbol 'C332:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R339:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'RN3:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'C520:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C401:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q34:Pistorm4000:SOT-23'.
+Info: Processing symbol 'R379:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'RN2:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'Q36:Pistorm4000:SOT-23'.
+Info: Processing symbol 'R340:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q33:Pistorm4000:SOT-23'.
+Info: Processing symbol 'C403:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'RN1:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'R362:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C519:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C404:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'J400:Pistorm4000:KEL_8817_200_A3660_SQUARE_PIN1'.
+Info: Processing symbol 'R398:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q32:Pistorm4000:SOT-23'.
+Info: Processing symbol 'C405:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R341:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R380:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R397:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'J1:Pistorm4000:PinHeader_2x05_P2.54mm_Vertical_HOLD'.
+Info: Processing symbol 'C321:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R376:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R364:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U1:Pistorm4000:T8Q144C4_LQFP144_20x20_P0.5_HOLD'.
+Info: Processing symbol 'C322:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R335:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C323:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'RN10:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'C523:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C324:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q39:Pistorm4000:SOT-23'.
+Info: Processing symbol 'RN9:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'R377:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C325:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R336:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C406:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'RN8:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'C326:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q38:Pistorm4000:SOT-23'.
+Info: Processing symbol 'C522:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C327:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'RN7:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'R337:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q37:Pistorm4000:SOT-23'.
+Info: Processing symbol 'C328:Pistorm4000:Cap_1210_3225Metric_HOLD'.
+Info: Processing symbol 'R363:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'RN6:Pistorm4000:Resistor_Array_4x0603_8Pad_HOLD'.
+Info: Processing symbol 'R378:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C329:Pistorm4000:Cap_1210_3225Metric_HOLD'.
+Info: Processing symbol 'C521:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C509:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'JTAG2:Pistorm4000:JTAG_1X06_P254'.
+Info: Processing symbol 'C505:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R390:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q3:Pistorm4000:BC847B_SOT23_HOLD'.
+Info: Processing symbol 'C506:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C515:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R389:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R346:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C507:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'Q2:Pistorm4000:BC847B_SOT23_HOLD'.
+Info: Processing symbol 'R388:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C508:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R383:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'L1:Pistorm4000:L_Coilcraft_XFL4020_V198'.
+Info: Processing symbol 'Q1:Pistorm4000:IRLML6401_SOT23_HOLD'.
+Info: Processing symbol 'R345:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R387:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R347:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C514:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C510:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R360:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R386:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'LED_3.3:Pistorm4000:LED_0805_2012Metric_HOLD'.
+Info: Processing symbol 'C511:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R348:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R385:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C512:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R384:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'LED_1.2:Pistorm4000:LED_0805_2012Metric_HOLD'.
+Info: Processing symbol 'C513:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C517:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'Q31:Pistorm4000:SOT-23'.
+Info: Processing symbol 'C518:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C407:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R396:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R342:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C408:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q30:Pistorm4000:SOT-23'.
+Info: Processing symbol 'R395:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C409:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R381:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R343:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R394:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C410:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q6:Pistorm4000:BC847B_SOT23_HOLD'.
+Info: Processing symbol 'Q40:Pistorm4000:SOT-23'.
+Info: Processing symbol 'JTAG1:Pistorm4000:JTAG_1X06_P254'.
+Info: Processing symbol 'C501:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R393:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R361:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q5:Pistorm4000:BC847B_SOT23_HOLD'.
+Info: Processing symbol 'C502:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R344:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R392:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C503:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C516:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'Q4:Pistorm4000:BC847B_SOT23_HOLD'.
+Info: Processing symbol 'R391:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C504:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'R382:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U21:Pistorm4000:TSSOP-20_4.4x6.5mm_P0.65mm'.
+Info: Processing symbol 'C10:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U24:Pistorm4000:TSSOP-14_4.4x5mm_P0.65mm'.
+Info: Processing symbol 'R16:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R367:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C11:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'HA1:MountingHole:MountingHole_4.00mm'.
+Info: Processing symbol 'U23:Pistorm4000:TSSOP-20_4.4x6.5mm_P0.65mm'.
+Info: Processing symbol 'R326:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C12:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R13:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U22:Pistorm4000:TSSOP-20_4.4x6.5mm_P0.65mm'.
+Info: Processing symbol 'C13:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R372:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R10:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C14:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R371:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R327:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'D3:Pistorm4000:LED_0805_2012Metric_HOLD'.
+Info: Processing symbol 'C15:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'HPI2:MountingHole:MountingHole_2.75mm'.
+Info: Processing symbol 'U20:Pistorm4000:XC95144XL_TQFP100_14x14_P0.5_CANDIDATE_HOLD'.
+Info: Processing symbol 'R9:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C16:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'Q41:Pistorm4000:SOT-23'.
+Info: Processing symbol 'U13:Pistorm4000:WSON-10_2.5x2.5mm_P0.5mm_EP1.2x2.0mm_TPS7A91_HOLD'.
+Info: Processing symbol 'C17:Pistorm4000:Cap_Tantalum_CaseB_10uF_HOLD'.
+Info: Processing symbol 'R366:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R8:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'D2:Pistorm4000:LED_0805_2012Metric_HOLD'.
+Info: Processing symbol 'C18:Pistorm4000:Cap_Tantalum_CaseB_10uF_HOLD'.
+Info: Processing symbol 'R19:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'HA4:MountingHole:MountingHole_4.00mm'.
+Info: Processing symbol 'R321:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R369:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C2:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U30:Pistorm4000:SOT-23-6_SN74LVC2G34_DBV_HOLD'.
+Info: Processing symbol 'R322:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C3:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R320:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U29:Pistorm4000:WSON8_TPS62161_DSG_2x2mm_V198'.
+Info: Processing symbol 'HA3:MountingHole:MountingHole_4.00mm'.
+Info: Processing symbol 'C4:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R368:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R323:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U28:Pistorm4000:SOT-23-5_SN74LVC1G17_HOLD'.
+Info: Processing symbol 'C5:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R328:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R370:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C6:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U27:Pistorm4000:WSON-6_1.5x1.5mm_P0.5mm_TPS3703_DSE_HOLD'.
+Info: Processing symbol 'R18:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C7:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R324:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U26:Pistorm4000:WSON-6_1.5x1.5mm_P0.5mm_TPS3703_DSE_HOLD'.
+Info: Processing symbol 'HA2:MountingHole:MountingHole_4.00mm'.
+Info: Processing symbol 'C8:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'HPI1:MountingHole:MountingHole_2.75mm'.
+Info: Processing symbol 'R17:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U25:Pistorm4000:WSON-6_1.5x1.5mm_P0.5mm_TPS3703_DSE_HOLD'.
+Info: Processing symbol 'C9:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R325:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U5:Pistorm4000:74CBTD3384_TSSOP24_P0.65_HOLD'.
+Info: Processing symbol 'R331:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C24:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C602:Pistorm4000:Cap_0805_2012Metric_V198'.
+Info: Processing symbol 'R4:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U7:Pistorm4000:74CBTD3384_TSSOP24_P0.65_HOLD'.
+Info: Processing symbol 'U12:Pistorm4000:WSON-10_2.5x2.5mm_P0.5mm_EP1.2x2.0mm_TPS7A91_HOLD'.
+Info: Processing symbol 'R365:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R332:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C302:Pistorm4000:Cap_0603_C301_307_0p85_DNP_HOLD'.
+Info: Processing symbol 'U6:Pistorm4000:74CBTD3384_TSSOP24_P0.65_HOLD'.
+Info: Processing symbol 'R3:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R375:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C303:Pistorm4000:Cap_0603_C301_307_0p85_DNP_HOLD'.
+Info: Processing symbol 'C601:Pistorm4000:Cap_0805_2012Metric_V198'.
+Info: Processing symbol 'C301:Pistorm4000:Cap_0603_C301_307_0p85_DNP_HOLD'.
+Info: Processing symbol 'C304:Pistorm4000:Cap_0603_C301_307_0p85_DNP_HOLD'.
+Info: Processing symbol 'R2:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R333:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U4:Pistorm4000:74CBTD3384_TSSOP24_P0.65_HOLD'.
+Info: Processing symbol 'C305:Pistorm4000:Cap_0603_C301_307_0p85_DNP_HOLD'.
+Info: Processing symbol 'HPI4:MountingHole:MountingHole_2.75mm'.
+Info: Processing symbol 'Q42:Pistorm4000:SOT-23'.
+Info: Processing symbol 'C306:Pistorm4000:Cap_0603_C301_307_0p85_DNP_HOLD'.
+Info: Processing symbol 'U3:Pistorm4000:74CBTD3384_TSSOP24_P0.65_HOLD'.
+Info: Processing symbol 'C1:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C524:Pistorm4000:Cap_0402_TDK_C1005_HOLD'.
+Info: Processing symbol 'C307:Pistorm4000:Cap_0603_C301_307_0p85_DNP_HOLD'.
+Info: Processing symbol 'R334:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U2:Pistorm4000:74CBTD3384_TSSOP24_P0.65_HOLD'.
+Info: Processing symbol 'HPI3:MountingHole:MountingHole_2.75mm'.
+Info: Processing symbol 'C20:Pistorm4000:Cap_1210_3225Metric_HOLD'.
+Info: Processing symbol 'D1:Pistorm4000:BAT54C_SOT23_HOLD'.
+Info: Processing symbol 'U10:Pistorm4000:74LVC573A_TSSOP20_P0.65_HOLD'.
+Info: Processing symbol 'U8:Pistorm4000:74LVC573A_TSSOP20_P0.65_HOLD'.
+Info: Processing symbol 'C21:Pistorm4000:Cap_Tantalum_CaseB_10uF_HOLD'.
+Info: Processing symbol 'R6:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R330:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C22:Pistorm4000:Cap_1210_3225Metric_HOLD'.
+Info: Processing symbol 'R7:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R373:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'R329:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C23:Pistorm4000:Cap_0603_1608Metric_HOLD'.
+Info: Processing symbol 'C19:Pistorm4000:Cap_Tantalum_CaseB_10uF_HOLD'.
+Info: Processing symbol 'R5:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U11:Pistorm4000:74LVC573A_TSSOP20_P0.65_HOLD'.
+Info: Processing symbol 'R374:Pistorm4000:Resistor_0603_1608Metric_HOLD'.
+Info: Processing symbol 'U9:Pistorm4000:74LVC573A_TSSOP20_P0.65_HOLD'.
+Update R366 sheetname to '/'.
+Update R365 unit metadata.
+Update R339 sheetname to '/'.
+Update R364 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R361 unit metadata.
+Update R364 sheetname to '/'.
+Update R363 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R368 sheetname to '/'.
+Update R362 sheetname to '/'.
+Update R348 unit metadata.
+Update R363 unit metadata.
+Update R365 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R367 unit metadata.
+Update R361 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R360 sheetname to '/'.
+Update R367 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R361 sheetname to '/'.
+Update R360 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R363 sheetname to '/'.
+Update R362 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R366 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R364 unit metadata.
+Update R367 sheetname to '/'.
+Update R366 unit metadata.
+Update R360 unit metadata.
+Update R362 unit metadata.
+Update R365 sheetname to '/'.
+Update R331 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R328 sheetname to '/'.
+Update R328 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R328 unit metadata.
+Update R329 sheetname to '/'.
+Update R329 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R329 unit metadata.
+Update R330 sheetname to '/'.
+Update R330 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R330 unit metadata.
+Update R331 sheetname to '/'.
+Update R327 unit metadata.
+Update R331 unit metadata.
+Update R332 sheetname to '/'.
+Update R332 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R332 unit metadata.
+Update R333 sheetname to '/'.
+Update R333 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R333 unit metadata.
+Update R334 sheetname to '/'.
+Update R334 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R324 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q41 unit metadata.
+Update R321 unit metadata.
+Update R322 sheetname to '/'.
+Update R322 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R322 unit metadata.
+Update R323 sheetname to '/'.
+Update R323 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R323 unit metadata.
+Update R324 sheetname to '/'.
+Update R334 unit metadata.
+Update R324 unit metadata.
+Update R325 sheetname to '/'.
+Update R325 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R325 unit metadata.
+Update R326 sheetname to '/'.
+Update R326 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R326 unit metadata.
+Update R327 sheetname to '/'.
+Update R327 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R345 sheetname to '/'.
+Update R341 unit metadata.
+Update R342 sheetname to '/'.
+Update R342 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R342 unit metadata.
+Update R343 sheetname to '/'.
+Update R343 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R343 unit metadata.
+Update R344 sheetname to '/'.
+Update R344 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R344 unit metadata.
+Update R341 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R345 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R345 unit metadata.
+Update R346 sheetname to '/'.
+Update R346 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R346 unit metadata.
+Update R347 sheetname to '/'.
+Update R347 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R347 unit metadata.
+Update R348 sheetname to '/'.
+Update R338 sheetname to '/'.
+Update R335 sheetname to '/'.
+Update R335 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R335 unit metadata.
+Update R336 sheetname to '/'.
+Update R336 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R336 unit metadata.
+Update R337 sheetname to '/'.
+Update R337 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R337 unit metadata.
+Update R348 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R338 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R338 unit metadata.
+Update R321 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R339 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R339 unit metadata.
+Update R340 sheetname to '/'.
+Update R340 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R340 unit metadata.
+Update R341 sheetname to '/'.
+Update U5 sheetname to '/'.
+Update U1 sheetname to '/'.
+Update U1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U1 unit metadata.
+Update U2 sheetname to '/'.
+Update U2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U2 unit metadata.
+Update U3 sheetname to '/'.
+Update U3 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U3 unit metadata.
+Update U4 sheetname to '/'.
+Update U4 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U4 unit metadata.
+Update RN10 unit metadata.
+Update U5 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U5 unit metadata.
+Update U6 sheetname to '/'.
+Update U6 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U6 unit metadata.
+Update U7 sheetname to '/'.
+Update U7 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U7 unit metadata.
+Update U8 sheetname to '/'.
+Update U8 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U8 unit metadata.
+Update RN6 unit metadata.
+Update RN3 sheetname to '/'.
+Update RN3 sheetfile to 'Pistorm4000.kicad_sch'.
+Update RN3 unit metadata.
+Update RN4 sheetname to '/'.
+Update RN4 sheetfile to 'Pistorm4000.kicad_sch'.
+Update RN4 unit metadata.
+Update RN5 sheetname to '/'.
+Update RN5 sheetfile to 'Pistorm4000.kicad_sch'.
+Update RN5 unit metadata.
+Update RN6 sheetname to '/'.
+Update RN6 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U9 sheetname to '/'.
+Update RN7 sheetname to '/'.
+Update RN7 sheetfile to 'Pistorm4000.kicad_sch'.
+Update RN7 unit metadata.
+Update RN8 sheetname to '/'.
+Update RN8 sheetfile to 'Pistorm4000.kicad_sch'.
+Update RN8 unit metadata.
+Update RN9 sheetname to '/'.
+Update RN9 sheetfile to 'Pistorm4000.kicad_sch'.
+Update RN9 unit metadata.
+Update RN10 sheetname to '/'.
+Update RN10 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U27 sheetname to '/'.
+Update U23 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U23 unit metadata.
+Update U24 sheetname to '/'.
+Update U24 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U24 unit metadata.
+Update U25 sheetname to '/'.
+Update U25 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U25 unit metadata.
+Update U26 sheetname to '/'.
+Update U26 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U26 unit metadata.
+Update U23 sheetname to '/'.
+Update U27 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U27 unit metadata.
+Update U28 sheetname to '/'.
+Update U28 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U28 unit metadata.
+Update U29 sheetname to '/'.
+Update U29 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U29 unit metadata.
+Update U30 sheetname to '/'.
+Update U30 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U30 unit metadata.
+Update U13 sheetname to '/'.
+Update U9 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U9 unit metadata.
+Update U10 sheetname to '/'.
+Update U10 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U10 unit metadata.
+Update U11 sheetname to '/'.
+Update U11 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U11 unit metadata.
+Update U12 sheetname to '/'.
+Update U12 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U12 unit metadata.
+Update RN2 unit metadata.
+Update U13 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U13 unit metadata.
+Update U20 sheetname to '/'.
+Update U20 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U20 unit metadata.
+Update U21 sheetname to '/'.
+Update U21 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U21 unit metadata.
+Update U22 sheetname to '/'.
+Update U22 sheetfile to 'Pistorm4000.kicad_sch'.
+Update U22 unit metadata.
+Update R380 unit metadata.
+Update R376 unit metadata.
+Update R377 sheetname to '/'.
+Update R377 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R377 unit metadata.
+Update R378 sheetname to '/'.
+Update R378 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R378 unit metadata.
+Update R379 sheetname to '/'.
+Update R379 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R379 unit metadata.
+Update R380 sheetname to '/'.
+Update R380 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R376 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R381 sheetname to '/'.
+Update R381 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R381 unit metadata.
+Update R382 sheetname to '/'.
+Update R382 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R382 unit metadata.
+Update R383 sheetname to '/'.
+Update R383 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R383 unit metadata.
+Update R384 sheetname to '/'.
+Update R384 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R372 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R368 unit metadata.
+Update R369 sheetname to '/'.
+Update R369 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R369 unit metadata.
+Update R370 sheetname to '/'.
+Update R370 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R370 unit metadata.
+Update R371 sheetname to '/'.
+Update R371 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R371 unit metadata.
+Update R372 sheetname to '/'.
+Update R384 unit metadata.
+Update R372 unit metadata.
+Update R373 sheetname to '/'.
+Update R373 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R373 unit metadata.
+Update R374 sheetname to '/'.
+Update R374 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R374 unit metadata.
+Update R375 sheetname to '/'.
+Update R375 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R375 unit metadata.
+Update R376 sheetname to '/'.
+Update R396 unit metadata.
+Update R393 sheetname to '/'.
+Update R393 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R393 unit metadata.
+Update R394 sheetname to '/'.
+Update R394 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R394 unit metadata.
+Update R395 sheetname to '/'.
+Update R395 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R395 unit metadata.
+Update R396 sheetname to '/'.
+Update R396 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R392 unit metadata.
+Update R397 sheetname to '/'.
+Update R397 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R397 unit metadata.
+Update R398 sheetname to '/'.
+Update R398 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R398 unit metadata.
+Update RN1 sheetname to '/'.
+Update RN1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update RN1 unit metadata.
+Update RN2 sheetname to '/'.
+Update RN2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R388 unit metadata.
+Update R385 sheetname to '/'.
+Update R385 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R385 unit metadata.
+Update R386 sheetname to '/'.
+Update R386 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R386 unit metadata.
+Update R387 sheetname to '/'.
+Update R387 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R387 unit metadata.
+Update R388 sheetname to '/'.
+Update R388 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R368 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R389 sheetname to '/'.
+Update R389 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R389 unit metadata.
+Update R390 sheetname to '/'.
+Update R390 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R390 unit metadata.
+Update R391 sheetname to '/'.
+Update R391 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R391 unit metadata.
+Update R392 sheetname to '/'.
+Update R392 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C403 unit metadata.
+Update C331 unit metadata.
+Update C332 sheetname to '/'.
+Update C332 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C332 unit metadata.
+Update C401 sheetname to '/'.
+Update C401 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C401 unit metadata.
+Update C402 sheetname to '/'.
+Update C402 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C402 unit metadata.
+Update C403 sheetname to '/'.
+Update C403 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C331 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C404 sheetname to '/'.
+Update C404 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C404 unit metadata.
+Update C405 sheetname to '/'.
+Update C405 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C405 unit metadata.
+Update C406 sheetname to '/'.
+Update C406 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C406 unit metadata.
+Update C407 sheetname to '/'.
+Update C407 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C407 unit metadata.
+Update C327 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C323 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C323 unit metadata.
+Update C324 sheetname to '/'.
+Update C324 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C324 unit metadata.
+Update C325 sheetname to '/'.
+Update C325 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C325 unit metadata.
+Update C326 sheetname to '/'.
+Update C326 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C326 unit metadata.
+Update C327 sheetname to '/'.
+Update C408 sheetname to '/'.
+Update C327 unit metadata.
+Update C328 sheetname to '/'.
+Update C328 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C328 unit metadata.
+Update C329 sheetname to '/'.
+Update C329 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C329 unit metadata.
+Update C330 sheetname to '/'.
+Update C330 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C330 unit metadata.
+Update C331 sheetname to '/'.
+Update C510 unit metadata.
+Update C506 unit metadata.
+Update C507 sheetname to '/'.
+Update C507 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C507 unit metadata.
+Update C508 sheetname to '/'.
+Update C508 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C508 unit metadata.
+Update C509 sheetname to '/'.
+Update C509 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C509 unit metadata.
+Update C510 sheetname to '/'.
+Update C510 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C506 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C511 sheetname to '/'.
+Update C511 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C511 unit metadata.
+Update C512 sheetname to '/'.
+Update C512 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C512 unit metadata.
+Update C513 sheetname to '/'.
+Update C513 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C513 unit metadata.
+Update C514 sheetname to '/'.
+Update C514 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C502 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C408 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C408 unit metadata.
+Update C409 sheetname to '/'.
+Update C409 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C409 unit metadata.
+Update C410 sheetname to '/'.
+Update C410 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C410 unit metadata.
+Update C501 sheetname to '/'.
+Update C501 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C501 unit metadata.
+Update C502 sheetname to '/'.
+Update C323 sheetname to '/'.
+Update C502 unit metadata.
+Update C503 sheetname to '/'.
+Update C503 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C503 unit metadata.
+Update C504 sheetname to '/'.
+Update C504 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C504 unit metadata.
+Update C505 sheetname to '/'.
+Update C505 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C505 unit metadata.
+Update C506 sheetname to '/'.
+Update C13 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C9 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C9 unit metadata.
+Update C10 sheetname to '/'.
+Update C10 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C10 unit metadata.
+Update C11 sheetname to '/'.
+Update C11 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C11 unit metadata.
+Update C12 sheetname to '/'.
+Update C12 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C12 unit metadata.
+Update C13 sheetname to '/'.
+Update C9 sheetname to '/'.
+Update C13 unit metadata.
+Update C14 sheetname to '/'.
+Update C14 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C14 unit metadata.
+Update C15 sheetname to '/'.
+Update C15 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C15 unit metadata.
+Update C16 sheetname to '/'.
+Update C16 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C16 unit metadata.
+Update C17 sheetname to '/'.
+Update C5 sheetname to '/'.
+Update C1 sheetname to '/'.
+Update C1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C1 unit metadata.
+Update C2 sheetname to '/'.
+Update C2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C2 unit metadata.
+Update C3 sheetname to '/'.
+Update C3 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C3 unit metadata.
+Update C4 sheetname to '/'.
+Update C4 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C4 unit metadata.
+Update C17 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C5 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C5 unit metadata.
+Update C6 sheetname to '/'.
+Update C6 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C6 unit metadata.
+Update C7 sheetname to '/'.
+Update C7 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C7 unit metadata.
+Update C8 sheetname to '/'.
+Update C8 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C8 unit metadata.
+Update C306 sheetname to '/'.
+Update C302 sheetname to '/'.
+Update C302 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C302 unit metadata.
+Update C303 sheetname to '/'.
+Update C303 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C303 unit metadata.
+Update C304 sheetname to '/'.
+Update C304 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C304 unit metadata.
+Update C305 sheetname to '/'.
+Update C305 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C305 unit metadata.
+Update C301 unit metadata.
+Update C306 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C306 unit metadata.
+Update C307 sheetname to '/'.
+Update C307 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C307 unit metadata.
+Update C321 sheetname to '/'.
+Update C321 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C321 unit metadata.
+Update C322 sheetname to '/'.
+Update C322 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C322 unit metadata.
+Update C21 unit metadata.
+Update C17 unit metadata.
+Update C18 sheetname to '/'.
+Update C18 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C18 unit metadata.
+Update C19 sheetname to '/'.
+Update C19 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C19 unit metadata.
+Update C20 sheetname to '/'.
+Update C20 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C20 unit metadata.
+Update C21 sheetname to '/'.
+Update C21 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C514 unit metadata.
+Update C22 sheetname to '/'.
+Update C22 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C22 unit metadata.
+Update C23 sheetname to '/'.
+Update C23 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C23 unit metadata.
+Update C24 sheetname to '/'.
+Update C24 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C24 unit metadata.
+Update C301 sheetname to '/'.
+Update C301 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q36 unit metadata.
+Update Q32 unit metadata.
+Update Q33 sheetname to '/'.
+Update Q33 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q33 unit metadata.
+Update Q34 sheetname to '/'.
+Update Q34 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q34 unit metadata.
+Update Q35 sheetname to '/'.
+Update Q35 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q35 unit metadata.
+Update Q36 sheetname to '/'.
+Update Q36 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q32 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q37 sheetname to '/'.
+Update Q37 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q37 unit metadata.
+Update Q38 sheetname to '/'.
+Update Q38 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q38 unit metadata.
+Update Q39 sheetname to '/'.
+Update Q39 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q39 unit metadata.
+Update Q40 sheetname to '/'.
+Update Q40 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q40 unit metadata.
+Update Q5 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q1 unit metadata.
+Update Q2 sheetname to '/'.
+Update Q2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q2 unit metadata.
+Update Q3 sheetname to '/'.
+Update Q3 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q3 unit metadata.
+Update Q4 sheetname to '/'.
+Update Q4 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q4 unit metadata.
+Update Q5 sheetname to '/'.
+Update Q41 sheetname to '/'.
+Update Q5 unit metadata.
+Update Q6 sheetname to '/'.
+Update Q6 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q6 unit metadata.
+Update Q30 sheetname to '/'.
+Update Q30 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q30 unit metadata.
+Update Q31 sheetname to '/'.
+Update Q31 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q31 unit metadata.
+Update Q32 sheetname to '/'.
+Update R17 sheetname to '/'.
+Update R9 sheetname to '/'.
+Update R9 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R9 unit metadata.
+Update R10 sheetname to '/'.
+Update R10 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R10 unit metadata.
+Update R13 sheetname to '/'.
+Update R13 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R13 unit metadata.
+Update R16 sheetname to '/'.
+Update R16 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R16 unit metadata.
+Update R8 unit metadata.
+Update R17 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R17 unit metadata.
+Update R18 sheetname to '/'.
+Update R18 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R18 unit metadata.
+Update R19 sheetname to '/'.
+Update R19 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R19 unit metadata.
+Update R320 sheetname to '/'.
+Update R320 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R320 unit metadata.
+Update R4 unit metadata.
+Update Q41 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q42 sheetname to '/'.
+Update Q42 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q42 unit metadata.
+Update R2 sheetname to '/'.
+Update R2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R2 unit metadata.
+Update R3 sheetname to '/'.
+Update R3 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R3 unit metadata.
+Update R4 sheetname to '/'.
+Update R4 sheetfile to 'Pistorm4000.kicad_sch'.
+Update Q1 sheetname to '/'.
+Update R5 sheetname to '/'.
+Update R5 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R5 unit metadata.
+Update R6 sheetname to '/'.
+Update R6 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R6 unit metadata.
+Update R7 sheetname to '/'.
+Update R7 sheetfile to 'Pistorm4000.kicad_sch'.
+Update R7 unit metadata.
+Update R8 sheetname to '/'.
+Update R8 sheetfile to 'Pistorm4000.kicad_sch'.
+Update D1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C523 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C523 unit metadata.
+Update C524 sheetname to '/'.
+Update C524 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C524 unit metadata.
+Update C601 sheetname to '/'.
+Update C601 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C601 unit metadata.
+Update C602 sheetname to '/'.
+Update C602 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C602 unit metadata.
+Update D1 sheetname to '/'.
+Update C523 sheetname to '/'.
+Update D1 unit metadata.
+Update D2 sheetname to '/'.
+Update D2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update D2 unit metadata.
+Update D3 sheetname to '/'.
+Update D3 sheetfile to 'Pistorm4000.kicad_sch'.
+Update D3 unit metadata.
+Update HA1 sheetname to '/'.
+Update HA1 sheetfile to 'Pistorm4000.kicad_sch'.
+Remove HA1 'exclude from position files' fabrication attribute.
+Update HA1 unit metadata.
+Update C519 sheetname to '/'.
+Update C515 sheetname to '/'.
+Update C515 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C515 unit metadata.
+Update C516 sheetname to '/'.
+Update C516 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C516 unit metadata.
+Update C517 sheetname to '/'.
+Update C517 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C517 unit metadata.
+Update C518 sheetname to '/'.
+Update C518 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C518 unit metadata.
+Update HA2 sheetname to '/'.
+Update C519 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C519 unit metadata.
+Update C520 sheetname to '/'.
+Update C520 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C520 unit metadata.
+Update C521 sheetname to '/'.
+Update C521 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C521 unit metadata.
+Update C522 sheetname to '/'.
+Update C522 sheetfile to 'Pistorm4000.kicad_sch'.
+Update C522 unit metadata.
+Update JTAG1 unit metadata.
+Remove HPI4 'exclude from position files' fabrication attribute.
+Update HPI4 unit metadata.
+Update J1 sheetname to '/'.
+Update J1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update J1 unit metadata.
+Update J2 sheetname to '/'.
+Update J2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update J2 unit metadata.
+Update J400 sheetname to '/'.
+Update J400 sheetfile to 'Pistorm4000.kicad_sch'.
+Update J400 unit metadata.
+Update JTAG1 sheetname to '/'.
+Update HPI4 sheetfile to 'Pistorm4000.kicad_sch'.
+Update JTAG2 sheetname to '/'.
+Update JTAG2 unit metadata.
+Update L1 sheetname to '/'.
+Update L1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update L1 unit metadata.
+Update LED_1.2 sheetname to '/'.
+Update LED_1.2 sheetfile to 'Pistorm4000.kicad_sch'.
+Update LED_1.2 unit metadata.
+Update LED_3.3 sheetname to '/'.
+Update LED_3.3 sheetfile to 'Pistorm4000.kicad_sch'.
+Update LED_3.3 unit metadata.
+Update HPI1 sheetfile to 'Pistorm4000.kicad_sch'.
+Update HA2 sheetfile to 'Pistorm4000.kicad_sch'.
+Remove HA2 'exclude from position files' fabrication attribute.
+Update HA2 unit metadata.
+Update HA3 sheetname to '/'.
+Update HA3 sheetfile to 'Pistorm4000.kicad_sch'.
+Remove HA3 'exclude from position files' fabrication attribute.
+Update HA3 unit metadata.
+Update HA4 sheetname to '/'.
+Update HA4 sheetfile to 'Pistorm4000.kicad_sch'.
+Remove HA4 'exclude from position files' fabrication attribute.
+Update HA4 unit metadata.
+Update HPI1 sheetname to '/'.
+Update R321 sheetname to '/'.
+Remove HPI1 'exclude from position files' fabrication attribute.
+Update HPI1 unit metadata.
+Update HPI2 sheetname to '/'.
+Update HPI2 sheetfile to 'Pistorm4000.kicad_sch'.
+Remove HPI2 'exclude from position files' fabrication attribute.
+Update HPI2 unit metadata.
+Update HPI3 sheetname to '/'.
+Update HPI3 sheetfile to 'Pistorm4000.kicad_sch'.
+Remove HPI3 'exclude from position files' fabrication attribute.
+Update HPI3 unit metadata.
+Update HPI4 sheetname to '/'.
+
+
+Info: Total warnings: 0, errors: 0.

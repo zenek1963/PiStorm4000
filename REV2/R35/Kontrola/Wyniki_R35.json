@@ -1,0 +1,126 @@
+{
+  "revision": "REV.2 R35",
+  "kicad": "10.0.8",
+  "pcb_sha256": "387a5010bf3b712c405f4ca3982641b17b50a07f43e2b75f3078319118be0a8a",
+  "F8": {
+    "matched": 234,
+    "changes": 0,
+    "warnings": 0,
+    "errors": 0,
+    "same_pcb_sha256_after_apply_and_save": true
+  },
+  "ERC": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "DRC": {
+    "errors": 0,
+    "warnings": 0,
+    "opens": 0,
+    "schematic_parity": 0
+  },
+  "hardware": {
+    "legacy_footprints_unchanged": 233,
+    "legacy_pads_unchanged": 1356,
+    "segments_unchanged": 12967,
+    "vias_unchanged": 1736,
+    "new_connector": "J3",
+    "plane_landings": {
+      "1": [
+        "In3.Cu"
+      ],
+      "2": [
+        "In1.Cu",
+        "In4.Cu"
+      ],
+      "3": [
+        "In1.Cu",
+        "In4.Cu"
+      ]
+    },
+    "pad4_isolated": true,
+    "silkscreen": "MOLEX Pi4/5",
+    "label_box_mm": [
+      188.355,
+      -39.8275,
+      199.145,
+      -38.0725
+    ],
+    "footprint_count": 234
+  },
+  "xml": {
+    "references": 234,
+    "nets": 424,
+    "pin_assignments": 1340
+  },
+  "assembly": {
+    "top_smt": 220,
+    "bottom_smt": 0,
+    "bom_groups": 59,
+    "manual_THT": [
+      "J1",
+      "J3",
+      "J400",
+      "JTAG1",
+      "JTAG2"
+    ],
+    "DNP": [
+      "R345"
+    ],
+    "mechanical_only": 8,
+    "ibom_offline_browser_test": "PASS",
+    "ibom_populated": 225,
+    "J2_centroid_CPL_mm": [
+      151.5,
+      -9.5
+    ]
+  },
+  "CAM": {
+    "gerber_objects": {
+      "Copper,L1,Top": 7342,
+      "Copper,L2,Inr": 2834,
+      "Copper,L3,Inr": 4387,
+      "Copper,L4,Inr": 4021,
+      "Copper,L5,Inr": 3054,
+      "Copper,L6,Bot": 4351,
+      "Paste,Top": 1119,
+      "Paste,Bot": 0,
+      "Legend,Top": 13645,
+      "Legend,Bot": 284,
+      "Soldermask,Top": 1350,
+      "Soldermask,Bot": 236,
+      "Profile,NP": 12
+    },
+    "drills": {
+      "PTH": 1962,
+      "NPTH": 10
+    },
+    "outline_centerline_mm": [
+      206.8909,
+      97.9934
+    ],
+    "silkscreen_segments_in_MOLEX_label": 63,
+    "j3_front_copper": {
+      "1": [
+        190.0,
+        -43.0,
+        "P32SRC_+5"
+      ],
+      "2": [
+        192.5,
+        -43.0,
+        "P32SRC_GND"
+      ],
+      "3": [
+        195.0,
+        -43.0,
+        "P32SRC_GND"
+      ],
+      "4": [
+        197.5,
+        -43.0,
+        "unconnected-(J3-12V_NC-Pad4)"
+      ]
+    }
+  }
+}

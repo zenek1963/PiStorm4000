@@ -1,0 +1,266 @@
+{
+  "stage": "R21",
+  "baseline": "R20",
+  "pcb_sha256": "89e9c4b94dcb7b359a10addefc3a61071c7c7c23d9161fe94c26fab6c1406efc",
+  "board_opens_before": 22,
+  "board_opens_after": 19,
+  "open_nets_before": 22,
+  "open_nets_after": 19,
+  "verified_control_paths": [
+    {
+      "Siec": "P32SRC_RW",
+      "Port_FPGA": "MC_RW_OUT",
+      "Pad_FPGA": "U1.97",
+      "U6_od_FPGA": "U6.2",
+      "U6_do_KEL": "U6.3",
+      "KEL": "J400.5",
+      "Siec_KEL": "P32SRC_P93",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0",
+      "Przerwy_po_stronie_KEL": "0",
+      "Dlugosc_FPGA_U6_mm": "101.755"
+    },
+    {
+      "Siec": "P32SRC_SIZ0",
+      "Port_FPGA": "MC_SIZE_OUT[0]",
+      "Pad_FPGA": "U1.100",
+      "U6_od_FPGA": "U6.9",
+      "U6_do_KEL": "U6.8",
+      "KEL": "J400.121",
+      "Siec_KEL": "P32SRC_P90",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0",
+      "Przerwy_po_stronie_KEL": "0",
+      "Dlugosc_FPGA_U6_mm": "104.688"
+    },
+    {
+      "Siec": "P32SRC_SIZ1",
+      "Port_FPGA": "MC_SIZE_OUT[1]",
+      "Pad_FPGA": "U1.101",
+      "U6_od_FPGA": "U6.10",
+      "U6_do_KEL": "U6.11",
+      "KEL": "J400.129",
+      "Siec_KEL": "P32SRC_P89",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0",
+      "Przerwy_po_stronie_KEL": "0",
+      "Dlugosc_FPGA_U6_mm": "74.184"
+    }
+  ],
+  "pad_geometry_and_net_assignments_match": true,
+  "previous_pad_groups_split": 0,
+  "copper_changes": {
+    "P32SRC_+5": {
+      "added": {
+        "segments": 46,
+        "vias": 1
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_BERR": {
+      "added": {
+        "segments": 9,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P32SRC_DA20": {
+      "added": {
+        "segments": 10,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P32SRC_GPIO17": {
+      "added": {
+        "segments": 8,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P32SRC_HIZ_DATA": {
+      "added": {
+        "segments": 11,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P32SRC_P103": {
+      "added": {
+        "segments": 9,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P32SRC_RW": {
+      "added": {
+        "segments": 74,
+        "vias": 8
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_SIZ0": {
+      "added": {
+        "segments": 53,
+        "vias": 5
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_SIZ1": {
+      "added": {
+        "segments": 41,
+        "vias": 9
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_VCC": {
+      "added": {
+        "segments": 81,
+        "vias": 2
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_VCC_1.2": {
+      "added": {
+        "segments": 5,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P4000_KEL__RESET": {
+      "added": {
+        "segments": 12,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P4_HOLD_RAW": {
+      "added": {
+        "segments": 9,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P4_PERMIT_RAW": {
+      "added": {
+        "segments": 6,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    }
+  },
+  "power_pads": {
+    "P32SRC_GND": 237,
+    "P32SRC_+5": 104,
+    "P32SRC_VCC": 86,
+    "P32SRC_VCC_1.2": 35
+  },
+  "smt_population": {
+    "top": 220,
+    "bottom": 0
+  },
+  "da_complete_nets": 32,
+  "cn651": 96,
+  "drc_errors_except_opens": 0,
+  "drc_warnings": 166,
+  "cleared_drc_warnings": 0,
+  "new_drc_warnings": 0,
+  "schematic_parity_issues": 0,
+  "erc_errors": 0,
+  "erc_warnings": 17,
+  "rtl": {
+    "rw_size_host_requests": 72,
+    "rw_size_bus_cycles": 128,
+    "rw_size_codes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "asynchronous_longword_tests": [
+      {
+        "port_bits": 8,
+        "read": true,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 8,
+        "read": false,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": true,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": false,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": true,
+        "bus_cycles": 1,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": false,
+        "bus_cycles": 1,
+        "host_completions": 1
+      }
+    ],
+    "hold_sterm_reads": 1,
+    "hold_sterm_writes": 1,
+    "off_phase_pulses_ignored": 2,
+    "board_reset_checks": 45,
+    "cpld_reset_checks": 32
+  }
+}

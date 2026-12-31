@@ -12,6 +12,7 @@ REV.2 jest główną wersją jednopłytowej karty procesorowej RetroZen dla Amig
 | Wykonanie i montaż | [Gerbery i wiercenia JLCPCB](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/PISTORM4000_REV2_R38_JLCPCB.zip) · [BOM](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/BOM_JLCPCB_R38.csv) · [CPL](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/CPL_JLCPCB_R38.csv) · [iBOM do otwarcia offline](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/PISTORM4000_REV2_R38_iBOM.html) |
 | Kontrola przed włączeniem | [R39 · osadzenie Pi i ciągłość 40 styków](REV2/Instrukcje/J2/README.md) · [R40 · zasilanie bez Pi](REV2/Instrukcje/Pierwsze_zasilanie/README.md) |
 | Pierwsze włączenie z Pi | [R41 · instrukcja stołowa](REV2/Instrukcje/Pierwsze_zasilanie_z_Pi/README.md) · [Karta pomiarowa PDF](REV2/Instrukcje/Pierwsze_zasilanie_z_Pi/PISTORM4000_REV2_R41_Pierwsze_zasilanie_z_Pi_3Aplus.pdf) |
+| Firmware FPGA i CPLD | [Budowa, testy i instrukcja JTAG](REV2/Firmware/README.md) · [Wyniki R42](REV2/Firmware/Wyniki_R42.json) · wsady po implementacji i analizie czasowej |
 
 ## REV.2 w 3D
 

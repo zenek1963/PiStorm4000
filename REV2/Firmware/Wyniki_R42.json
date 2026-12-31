@@ -1,0 +1,408 @@
+{
+  "stage": "REV2-R42",
+  "hardware_source_tag": "REV2-R38",
+  "pcb_sha256": "ea0166630f642a3a5a501275ea429be770a179f8455b24ac2e7c6db4eefbce89",
+  "scope": "Pre-implementation checks on REV.2 sources. No fitted images, vendor STA results or hardware measurements.",
+  "tool_versions": {
+    "Icarus": "Icarus Verilog version 12.0 (stable) ()",
+    "Yosys": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+    "KiCad": "10.0.8"
+  },
+  "pin_manifest": {
+    "U1_signals": 92,
+    "U20_signals": 24
+  },
+  "jtag_pcb": {
+    "signals_checked_per_connector": 6,
+    "connectors": [
+      "JTAG1",
+      "JTAG2"
+    ],
+    "continuity": "PASS_NATIVE_COPPER",
+    "bench_measurement": false
+  },
+  "simulation": {
+    "pcb_sha256": "ea0166630f642a3a5a501275ea429be770a179f8455b24ac2e7c6db4eefbce89",
+    "simulations": [
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "default",
+        "pass_messages": [
+          "RESET_ACCEPT_PASS|scenarios=8|checks=45"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_PI_CONTROL",
+        "pass_messages": [
+          "PI_CONTROL_PASS ipl_codes=8 glitch_filtered=1 wr_idle=1 wr_active=1 adjacent_registers=2",
+          "RESET_ACCEPT_PASS|scenarios=8|checks=73"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_BERR_CLOCK",
+        "pass_messages": [
+          "BERR_CYCLE_PASS mode=0 result=1",
+          "BERR_CYCLE_PASS mode=1 result=2",
+          "BERR_CYCLE_PASS mode=2 result=2",
+          "BERR_CLOCK_PASS reads=3 normal=1 bus_errors=2 clock_stop=1 relock=1"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_HOLD_STERM",
+        "pass_messages": [
+          "HOLD_STERM_PASS read=1 queued=1 pulse_ignored=1 completions=1",
+          "HOLD_STERM_PASS read=0 queued=1 pulse_ignored=1 completions=1"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_ASYNC_PORT",
+        "pass_messages": [
+          "ASYNC_PORT_PASS width=8 read=1 beats=4 completions=1",
+          "ASYNC_PORT_PASS width=8 read=0 beats=4 completions=1",
+          "ASYNC_PORT_PASS width=16 read=1 beats=2 completions=1",
+          "ASYNC_PORT_PASS width=16 read=0 beats=2 completions=1",
+          "ASYNC_PORT_PASS width=32 read=1 beats=1 completions=1",
+          "ASYNC_PORT_PASS width=32 read=0 beats=1 completions=1"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_RW_SIZE",
+        "pass_messages": [
+          "RW_SIZE_PASS bytes=1 offset=0 port=8 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=0 port=8 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=0 port=16 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=0 port=16 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=0 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=0 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=1 port=8 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=1 port=8 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=1 port=16 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=1 port=16 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=1 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=1 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=2 port=8 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=2 port=8 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=2 port=16 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=2 port=16 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=2 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=2 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=3 port=8 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=3 port=8 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=3 port=16 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=3 port=16 read=0 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=3 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=1 offset=3 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=0 port=8 read=1 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=0 port=8 read=0 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=0 port=16 read=1 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=0 port=16 read=0 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=0 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=0 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=1 port=8 read=1 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=1 port=8 read=0 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=1 port=16 read=1 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=1 port=16 read=0 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=1 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=1 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=2 port=8 read=1 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=2 port=8 read=0 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=2 port=16 read=1 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=2 port=16 read=0 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=2 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=2 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=2 offset=3 port=8 read=1 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=3 port=8 read=0 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=3 port=16 read=1 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=3 port=16 read=0 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=3 port=32 read=1 beats=2",
+          "RW_SIZE_PASS bytes=2 offset=3 port=32 read=0 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=0 port=8 read=1 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=0 port=8 read=0 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=0 port=16 read=1 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=0 port=16 read=0 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=0 port=32 read=1 beats=1",
+          "RW_SIZE_PASS bytes=4 offset=0 port=32 read=0 beats=1",
+          "RW_SIZE_PASS bytes=4 offset=1 port=8 read=1 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=1 port=8 read=0 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=1 port=16 read=1 beats=3",
+          "RW_SIZE_PASS bytes=4 offset=1 port=16 read=0 beats=3",
+          "RW_SIZE_PASS bytes=4 offset=1 port=32 read=1 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=1 port=32 read=0 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=2 port=8 read=1 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=2 port=8 read=0 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=2 port=16 read=1 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=2 port=16 read=0 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=2 port=32 read=1 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=2 port=32 read=0 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=3 port=8 read=1 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=3 port=8 read=0 beats=4",
+          "RW_SIZE_PASS bytes=4 offset=3 port=16 read=1 beats=3",
+          "RW_SIZE_PASS bytes=4 offset=3 port=16 read=0 beats=3",
+          "RW_SIZE_PASS bytes=4 offset=3 port=32 read=1 beats=2",
+          "RW_SIZE_PASS bytes=4 offset=3 port=32 read=0 beats=2"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_FC",
+        "pass_messages": [
+          "FC_REJECT_PASS fc=0 bus_cycles=0",
+          "FC_MEMORY_PASS fc=1 read=1 port=8 beats=4",
+          "FC_MEMORY_PASS fc=1 read=0 port=8 beats=4",
+          "FC_MEMORY_PASS fc=1 read=1 port=32 beats=1",
+          "FC_MEMORY_PASS fc=1 read=0 port=32 beats=1",
+          "FC_MEMORY_PASS fc=2 read=1 port=8 beats=4",
+          "FC_MEMORY_PASS fc=2 read=0 port=8 beats=4",
+          "FC_MEMORY_PASS fc=2 read=1 port=32 beats=1",
+          "FC_MEMORY_PASS fc=2 read=0 port=32 beats=1",
+          "FC_REJECT_PASS fc=3 bus_cycles=0",
+          "FC_REJECT_PASS fc=4 bus_cycles=0",
+          "FC_MEMORY_PASS fc=5 read=1 port=8 beats=4",
+          "FC_MEMORY_PASS fc=5 read=0 port=8 beats=4",
+          "FC_MEMORY_PASS fc=5 read=1 port=32 beats=1",
+          "FC_MEMORY_PASS fc=5 read=0 port=32 beats=1",
+          "FC_MEMORY_PASS fc=6 read=1 port=8 beats=4",
+          "FC_MEMORY_PASS fc=6 read=0 port=8 beats=4",
+          "FC_MEMORY_PASS fc=6 read=1 port=32 beats=1",
+          "FC_MEMORY_PASS fc=6 read=0 port=32 beats=1",
+          "FC_REJECT_PASS fc=7 bus_cycles=0",
+          "FC_IACK_PASS level=1 vector=73",
+          "FC_IACK_PASS level=2 vector=74",
+          "FC_IACK_PASS level=3 vector=75",
+          "FC_IACK_PASS level=4 vector=76",
+          "FC_IACK_PASS level=5 vector=77",
+          "FC_IACK_PASS level=6 vector=78",
+          "FC_IACK_PASS level=7 vector=79",
+          "FC_STROBES_PASS accepted_bus_cycles=47"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_IPL",
+        "pass_messages": [
+          "IPL_FILTER_PASS codes=8 transitions=56 glitches=56 reset_recovery=1",
+          "IPL_IACK_PASS level=1 vector=73",
+          "IPL_IACK_PASS level=2 vector=74",
+          "IPL_IACK_PASS level=3 vector=75",
+          "IPL_IACK_PASS level=4 vector=76",
+          "IPL_IACK_PASS level=5 vector=77",
+          "IPL_IACK_PASS level=6 vector=78",
+          "IPL_IACK_PASS level=7 vector=79"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_HALT",
+        "pass_messages": [
+          "HALT_PASS mode=0 read=1 result=1 strobes=1 completions=1",
+          "HALT_PASS mode=0 read=0 result=1 strobes=1 completions=1",
+          "HALT_PASS mode=1 read=1 result=4 strobes=1 completions=1",
+          "HALT_PASS mode=1 read=0 result=4 strobes=1 completions=1",
+          "HALT_PASS mode=2 read=1 result=4 strobes=1 completions=1",
+          "HALT_PASS mode=2 read=0 result=4 strobes=1 completions=1",
+          "HALT_PASS mode=3 read=1 result=4 strobes=1 completions=1",
+          "HALT_PASS mode=3 read=0 result=4 strobes=1 completions=1"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_CACHE",
+        "pass_messages": [
+          "CACHE_PASS mode=0 read=1 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=0 read=0 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=0 read=1 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=0 read=0 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=0 read=1 port=32 beats=1 completions=1",
+          "CACHE_PASS mode=0 read=0 port=32 beats=1 completions=1",
+          "CACHE_PASS mode=1 read=1 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=1 read=0 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=1 read=1 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=1 read=0 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=1 read=1 port=32 beats=1 completions=1",
+          "CACHE_PASS mode=1 read=0 port=32 beats=1 completions=1",
+          "CACHE_PASS mode=2 read=1 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=2 read=0 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=2 read=1 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=2 read=0 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=2 read=1 port=32 beats=1 completions=1",
+          "CACHE_PASS mode=2 read=0 port=32 beats=1 completions=1",
+          "CACHE_PASS mode=3 read=1 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=3 read=0 port=8 beats=4 completions=1",
+          "CACHE_PASS mode=3 read=1 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=3 read=0 port=16 beats=2 completions=1",
+          "CACHE_PASS mode=3 read=1 port=32 beats=1 completions=1",
+          "CACHE_PASS mode=3 read=0 port=32 beats=1 completions=1"
+        ]
+      },
+      {
+        "bench": "tb_board_reset_acceptance",
+        "mode": "CHECK_RMC_RESET",
+        "pass_messages": [
+          "RESET_FEEDBACK_PASS cpurst_high=1 edges=2 sync_ticks=2",
+          "ASYNC_PORT_PASS width=32 read=1 beats=1 completions=1",
+          "ASYNC_PORT_PASS width=32 read=0 beats=1 completions=1",
+          "RMC_TAS_PASS offset=0 fc=1 old=24 new=a4 strobes=2 completions=1",
+          "RMC_TAS_PASS offset=0 fc=5 old=b0 new=b0 strobes=2 completions=1",
+          "RMC_TAS_PASS offset=1 fc=1 old=25 new=a5 strobes=2 completions=1",
+          "RMC_TAS_PASS offset=1 fc=5 old=b1 new=b1 strobes=2 completions=1",
+          "RMC_TAS_PASS offset=2 fc=1 old=26 new=a6 strobes=2 completions=1",
+          "RMC_TAS_PASS offset=2 fc=5 old=b2 new=b2 strobes=2 completions=1",
+          "RMC_TAS_PASS offset=3 fc=1 old=27 new=a7 strobes=2 completions=1",
+          "RMC_TAS_PASS offset=3 fc=5 old=b3 new=b3 strobes=2 completions=1",
+          "RESET_TAS_PASS cpurst_high=1 read_strobes=1 write_strobes=0 lock_released=1"
+        ]
+      },
+      {
+        "bench": "tb_cpld_reset_acceptance",
+        "mode": "default",
+        "pass_messages": [
+          "CPLD_RESET_PASS|scenarios=5|checks=32"
+        ]
+      },
+      {
+        "bench": "tb_cpld_reset_acceptance",
+        "mode": "CHECK_BGACK",
+        "pass_messages": [
+          "BGACK_PASS dma_ack=1 cpu_reacquired=1",
+          "BGACK_PASS dma_ack=0 cpu_reacquired=1"
+        ]
+      },
+      {
+        "bench": "tb_addr_le",
+        "mode": "default",
+        "pass_messages": [
+          "ADDR_LE_PASS writes=4 reads=4 pulses=8"
+        ]
+      },
+      {
+        "bench": "tb_addr_le",
+        "mode": "TEST_U8",
+        "pass_messages": [
+          "DA_U8_PASS address_patterns=256 write_cycles=256 read_cycles=256 latch_pulses=512"
+        ]
+      },
+      {
+        "bench": "tb_addr_le",
+        "mode": "TEST_U9",
+        "pass_messages": [
+          "DA_U9_PASS address_patterns=256 write_cycles=256 read_cycles=256 latch_pulses=512"
+        ]
+      },
+      {
+        "bench": "tb_addr_le",
+        "mode": "TEST_U10",
+        "pass_messages": [
+          "DA_U10_PASS lanes=8 write_cycles=16 read_cycles=16 latch_pulses=32"
+        ]
+      },
+      {
+        "bench": "tb_addr_le",
+        "mode": "TEST_U11",
+        "pass_messages": [
+          "DA_U11_PASS address_patterns=256 write_cycles=256 read_cycles=256 latch_pulses=512"
+        ]
+      },
+      {
+        "bench": "tb_gpio15",
+        "mode": "default",
+        "pass_messages": [
+          "GPIO15_PASS slot_address_writes=4 readbacks=4 bit=7"
+        ]
+      },
+      {
+        "bench": "tb_gpio15",
+        "mode": "FULL_BUS",
+        "pass_messages": [
+          "PI_DATA_PASS bits=16 walking_one=16 walking_zero=16 writes=32 readbacks=32"
+        ]
+      }
+    ],
+    "cn651": {
+      "tested": 96,
+      "passed": 96,
+      "mismatches": [],
+      "rtl_sha256": "b0fb8abf35dc75309c6a81c3f1785d24e427e937aeb46ea9cb76a3f6de1ab698",
+      "table_sha256": "2c4c2cee7f8a742e9c898bec174ba309001505913b8250d80c8fa9e673a805cf"
+    }
+  },
+  "generic_synthesis": {
+    "status": "GENERIC_CHECKS_PASS_NOT_VENDOR_FIT",
+    "sources": {
+      "rtl/board_v198/p4000_v198_fpga_top.v": "fd7c1dbeefdeb2d0824429479ce4135a7af901693e6b8192bf7cfb8862933805",
+      "rtl/board_v198/p4000_v198_clock_reset.v": "96f24ae7c939fea597cb1241bc726fcc0fd85435279624c0e02d2b7839a088a1",
+      "rtl/board_v198/p4000_v198_reset_request.v": "ec8e180786189a4bcc65231a6edf00f6c21d3d79d292a85ebc1bb92d272c5630",
+      "rtl/board_v198/p4000_v198_response_capture.v": "71cb027f9a6c077f9186ac459b9fef94914a8a5cc8ce3650bf4aa2c2b1c7b1a3",
+      "rtl/p4000_frontend_candidate.v": "6cc1cda63c81b7f89f779aae00bb2d2cb74eda39be7840ac56cf84ad7a4dc7ba",
+      "rtl/p4000_protocol32_candidate.v": "1bb9544552c34374cfda08da4614e6406215cde2c3414aca518b5204c1a15710",
+      "rtl/p4000_gpio_register_adapter.v": "03ef43dbf451fa6b285dddecd4991ded736d84f38bd7ceee5b40002b549e6628",
+      "rtl/p4000_fpga_quiesce_candidate.v": "ddb86460405ec6b54083fae346cd8ec989d0e0b55486c477a7af120d759556ad",
+      "rtl/fpga_pad_adapter/p4000_v149_power_guard.v": "dffc8e4e7e784171e5c14b27505b02d65a96e5e239b6375ff40e71dc93fb95ef",
+      "rtl/fpga_pad_adapter/p4000_v149_engine_pad_stack.v": "b2174c0815bb95a920c4e36132e4b5331d6c7c3e8e6a19ff23fd34e7e376fe23",
+      "rtl/fpga_pad_adapter/p4000_v149_da_pad_adapter.v": "b0fb8abf35dc75309c6a81c3f1785d24e427e937aeb46ea9cb76a3f6de1ab698",
+      "rtl/fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v": "072e7746e45b40c2a8b48be88a80771e55661203bdf8d136dc8a82d1d9fa15f1",
+      "rtl/p4000_cpld_bridge_candidate.v": "6ba918b2b7b525dcd6d39c8e27da98b98bf17a973211a05fcd10cd4f5ed7f340",
+      "rtl/p4000_arbiter_sop_candidate.v": "d9836501ccfd2e5dde238b201ca4c31b6e5c0aeb12c2803c5a9b8fc03b8addee",
+      "rtl/pad_adapter/p4000_v148_cpld_pad_adapter.v": "71078e6402bc719828dfc1c2801188bbb5a7a91b6099614336c61788befd1a3a",
+      "rtl/board_v198/p4000_v198_cpld_top.v": "784c428539464af7d7df4c3a7757d40bdc30e7df76505a0ba084dd1ec09da7b3"
+    },
+    "tops": {
+      "p4000_v198_fpga_top": {
+        "elaboration": "PASS",
+        "generic_proc_opt_check": "PASS",
+        "sources": 12
+      },
+      "p4000_v198_cpld_top": {
+        "elaboration": "PASS",
+        "generic_proc_opt_check": "PASS",
+        "sources": 4
+      }
+    },
+    "efinix_primitive_mapping": {
+      "result": "PASS_UNPLACED",
+      "cells": {
+        "EFX_LUT4": 1924,
+        "EFX_ADD": 384,
+        "EFX_GBUFCE": 1,
+        "EFX_FF": 847,
+        "$scopeinfo": 11
+      },
+      "clock_phase_and_pin_implementation_checked": false,
+      "timing_analyzed": false
+    },
+    "vendor_results": {
+      "Efinity_fit": "NOT_RUN",
+      "Efinity_STA": "NOT_RUN",
+      "FPGA_bitstream": "NOT_GENERATED",
+      "ISE_fit": "NOT_RUN",
+      "ISE_STA": "NOT_RUN",
+      "CPLD_JEDEC": "NOT_GENERATED"
+    }
+  },
+  "vendor_build_attempts": {
+    "fpga": [
+      "REV.2 R38: PCB i przypisania 92 pinów U1 oraz 24 pinów U20 zgodne.",
+      "BLOCKED: initialize Efinity; EFXPT_HOME is unset"
+    ],
+    "cpld": [
+      "REV.2 R38: PCB i przypisania 92 pinów U1 oraz 24 pinów U20 zgodne.",
+      "BLOCKED: missing implementation tools: xst, ngdbuild, cpldfit, taengine, hprep6"
+    ]
+  },
+  "timing": {
+    "reference_target_MHz": 25,
+    "fabric_target_MHz": 100,
+    "fabric_phase_degrees": 90,
+    "fpga_worst_setup_slack_ns": null,
+    "fpga_worst_hold_slack_ns": null,
+    "cpld_min_clock_period_after_fit_ns": null,
+    "complete_external_io_budget_in_REV2_R38": false,
+    "reviewed_post_route": false
+  },
+  "programming_files": [],
+  "hardware_programmed": false
+}

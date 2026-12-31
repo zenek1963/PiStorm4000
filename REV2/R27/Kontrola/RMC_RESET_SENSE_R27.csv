@@ -1,0 +1,3 @@
+Siec,Zrodlo_3V3,Odbiornik_1,Odbiornik_2,Dlugosc_1_mm,Dlugosc_2_mm,Przerwy_baza,Przerwy_PCB
+P4_RMC_N_3V3,U1.140,U7.2,,64.408,,1,0
+P4_RESET_SENSE_3V3,U22.3,U1.111,U20.17,51.657,123.240,1,0

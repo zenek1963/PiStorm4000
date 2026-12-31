@@ -1,0 +1,4 @@
+Siec,Pady,Przerwy_R26,Przerwy_R27,Segmenty,Przelotki,Suma_dlugosci_segmentow_mm
+P4_IO_SENSE_KELVIN,"R369.2, U27.1",0,0,45,6,94.424
+P4_CORE_SENSE_KELVIN,"R368.2, R361.1",0,0,45,7,70.210
+P4_SENSE_1V2,"R361.2, R362.1, U26.1",0,0,4,0,4.155

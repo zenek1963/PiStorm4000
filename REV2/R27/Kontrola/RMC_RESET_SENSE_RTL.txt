@@ -1,0 +1,13 @@
+RESET_FEEDBACK_PASS cpurst_high=1 edges=2 sync_ticks=2
+ASYNC_PORT_PASS width=32 read=1 beats=1 completions=1
+ASYNC_PORT_PASS width=32 read=0 beats=1 completions=1
+RMC_TAS_PASS offset=0 fc=1 old=24 new=a4 strobes=2 completions=1
+RMC_TAS_PASS offset=0 fc=5 old=b0 new=b0 strobes=2 completions=1
+RMC_TAS_PASS offset=1 fc=1 old=25 new=a5 strobes=2 completions=1
+RMC_TAS_PASS offset=1 fc=5 old=b1 new=b1 strobes=2 completions=1
+RMC_TAS_PASS offset=2 fc=1 old=26 new=a6 strobes=2 completions=1
+RMC_TAS_PASS offset=2 fc=5 old=b2 new=b2 strobes=2 completions=1
+RMC_TAS_PASS offset=3 fc=1 old=27 new=a7 strobes=2 completions=1
+RMC_TAS_PASS offset=3 fc=5 old=b3 new=b3 strobes=2 completions=1
+RESET_TAS_PASS cpurst_high=1 read_strobes=1 write_strobes=0 lock_released=1
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:531: $finish called at 52317500 (1ps)

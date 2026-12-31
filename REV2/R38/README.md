@@ -6,7 +6,7 @@ R38 dostosowuje montaż karty do gniazda GPIO **HCTL PM254-2-20-S-8.5**, numer J
 
 ## Pliki do montażu
 
-[Projekt KiCad](Hardware/Pistorm4000.kicad_pro) · [BOM JLCPCB](Produkcja/Montaz/BOM_JLCPCB_R38.csv) · [CPL JLCPCB](Produkcja/Montaz/CPL_JLCPCB_R38.csv) · [iBOM offline](Produkcja/Montaz/PISTORM4000_REV2_R38_iBOM.html) · [Pełny BOM](Produkcja/Montaz/BOM_ALL_R38.csv) · [Gerbery, wiercenia i uwagi dla fabryki](Produkcja/PISTORM4000_REV2_R38_JLCPCB.zip)
+[Projekt KiCad](Hardware/Pistorm4000.kicad_pro) · [BOM JLCPCB](Produkcja/Montaz/BOM_JLCPCB_R38.csv) · [CPL JLCPCB](Produkcja/Montaz/CPL_JLCPCB_R38.csv) · [iBOM offline](Produkcja/Montaz/PISTORM4000_REV2_R38_iBOM.html) · [Pełny BOM](Produkcja/Montaz/BOM_ALL_R38.csv) · [Gerbery i wiercenia do JLCPCB · CAM2, 6 warstw](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/PISTORM4000_REV2_R38_CAM2_JLCPCB_6L.zip) · [Uwagi dla producenta](Produkcja/FAB_NOTES_EN.txt)
 
 ## J2 i Raspberry Pi 3 Model A+
 

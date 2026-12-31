@@ -1,0 +1,13 @@
+PISTORM4000 REV.2 R36 • RetroZen • Amiga 4000 Desktop Rev.B prototype
+Six-layer FR-4, ENIG, 1.6 mm nominal. Copper order F / In1 / In2 / In3 / In4 / B.
+Use one common absolute origin for profile, copper, mask, paste and separate PTH / NPTH drills.
+The centreline bounding box of the single closed outline is 206.8909 x 97.9934 mm.
+There are 200 nominal 0.90 mm finished KEL signal/power holes. The two KEL locating holes
+are non-plated, diameter 2.30 +/-0.05 mm. Confirm finished board thickness 1.50–1.76 mm
+at the connector. Keep the four J3 finished PTHs in the TE 171825 drawing range 0.90–1.00 mm.
+The Excellon tool for J3 is 0.95 mm nominal. J3 pin 1 is at CAM X190.000 Y-43.000 mm.
+Unfilled vias. The 0.20 mm PTH via on P32SRC_PS23 now lies at CAM X91.350 Y-78.350 mm, outside U8 pad 18.
+J2: Samtec SSW-120-22-G-D-VS-K-TR. Remove the pickup film after reflow.
+For Raspberry Pi 3A+ fit four M2.5 spacers, 13.00 mm between facing PCB surfaces.
+All 220 machine placements are on the top. The top stencil omits DNP R345.
+J1, J3 and both JTAG headers are mounted manually on the top; J400 manually on the bottom.

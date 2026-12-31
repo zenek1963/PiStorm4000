@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<efx:project xmlns:efx="http://www.efinixinc.com/enf_proj" name="p4000_v198" description="A4000D Rev.B laboratory integration; external timing/signoff pending">
+  <efx:device_info>
+    <efx:family name="Trion" />
+    <efx:device name="T8Q144" />
+    <efx:timing_model name="C4" />
+  </efx:device_info>
+  <efx:design_info def_veri_version="verilog_2k" def_vhdl_version="vhdl_2008">
+    <efx:top_module name="p4000_v198_fpga_top" />
+    <efx:design_file name="p4000_v198_fpga_top.v" version="default" library="default" />
+    <efx:design_file name="p4000_v198_clock_reset.v" version="default" library="default" />
+    <efx:design_file name="p4000_v198_reset_request.v" version="default" library="default" />
+    <efx:design_file name="p4000_v198_response_capture.v" version="default" library="default" />
+    <efx:design_file name="../p4000_frontend_candidate.v" version="default" library="default" />
+    <efx:design_file name="../p4000_protocol32_candidate.v" version="default" library="default" />
+    <efx:design_file name="../p4000_gpio_register_adapter.v" version="default" library="default" />
+    <efx:design_file name="../p4000_fpga_quiesce_candidate.v" version="default" library="default" />
+    <efx:design_file name="../fpga_pad_adapter/p4000_v149_power_guard.v" version="default" library="default" />
+    <efx:design_file name="../fpga_pad_adapter/p4000_v149_engine_pad_stack.v" version="default" library="default" />
+    <efx:design_file name="../fpga_pad_adapter/p4000_v149_da_pad_adapter.v" version="default" library="default" />
+    <efx:design_file name="../fpga_pad_adapter/p4000_v149_cycle_engine_candidate.v" version="default" library="default" />
+  </efx:design_info>
+  <efx:constraint_info>
+    <efx:sdc_file name="p4000_v198_internal.sdc" />
+  </efx:constraint_info>
+  <efx:sim_info />
+  <efx:misc_info />
+  <efx:ip_info />
+  <efx:synthesis tool_name="efx_map" />
+  <efx:place_and_route tool_name="efx_pnr" />
+  <efx:bitstream_generation tool_name="efx_pgm">
+    <efx:param name="mode" value="passive" value_type="e_string" />
+    <efx:param name="width" value="1" value_type="e_string" />
+    <efx:param name="generate_bit" value="on" value_type="e_bool" />
+    <efx:param name="generate_hex" value="on" value_type="e_bool" />
+  </efx:bitstream_generation>
+</efx:project>

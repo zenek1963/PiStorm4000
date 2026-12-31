@@ -1,0 +1,32 @@
+{
+  "board_sha256": "6df9ebcce6e29d266d7bb7d24b372367eb16daa120d0a5a6e2950a59b363c355",
+  "matches": 40,
+  "standoff_centres_mm": [
+    [
+      122.5,
+      9.5
+    ],
+    [
+      122.5,
+      58.5
+    ],
+    [
+      180.5,
+      9.5
+    ],
+    [
+      180.5,
+      58.5
+    ]
+  ],
+  "socket_MPN": "SSW-120-22-G-D-VS-K-TR",
+  "installed_socket_height_mm": 9.78,
+  "Pi_J8_height_mm": 8.5,
+  "spacer_height_mm": 13.0,
+  "nominal_engagement_mm": 5.28,
+  "specified_insertion_range_mm": [
+    3.68,
+    6.35
+  ],
+  "physical_fit_measured": false
+}

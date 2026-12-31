@@ -1,0 +1,159 @@
+{
+  "stage": "REV.2 R36",
+  "pcb_sha256": "6df9ebcce6e29d266d7bb7d24b372367eb16daa120d0a5a6e2950a59b363c355",
+  "baseline_R35_sha256": "387a5010bf3b712c405f4ca3982641b17b50a07f43e2b75f3078319118be0a8a",
+  "KiCad": "10.0.8",
+  "ERC_violations": 0,
+  "DRC_violations": 0,
+  "schematic_parity_issues": 0,
+  "unconnected_items": 0,
+  "F8": {
+    "processed": 234,
+    "changes": 0,
+    "post_save_sha256": "6df9ebcce6e29d266d7bb7d24b372367eb16daa120d0a5a6e2950a59b363c355"
+  },
+  "hardware": {
+    "network": "P32SRC_PS23",
+    "from_mm": [
+      89.6,
+      78.4
+    ],
+    "to_mm": [
+      91.35,
+      78.35
+    ],
+    "via_diameter_mm": 0.45,
+    "drill_mm": 0.2,
+    "via_land_to_U8_pad_edge_mm": 1.25,
+    "drill_to_U8_pad_edge_mm": 1.375,
+    "pad_identities_unchanged": 1360,
+    "total_vias": 1736,
+    "total_segments": 12974,
+    "added_segments": 7,
+    "unconnected": 0,
+    "plane_landings": {
+      "1": [
+        "In3.Cu"
+      ],
+      "2": [
+        "In1.Cu",
+        "In4.Cu"
+      ],
+      "3": [
+        "In1.Cu",
+        "In4.Cu"
+      ]
+    },
+    "pad4_isolated": true,
+    "silkscreen": "MOLEX Pi4/5",
+    "label_box_mm": [
+      188.355,
+      -39.8275,
+      199.145,
+      -38.0725
+    ],
+    "footprint_count": 234
+  },
+  "via_drills_touching_SMT_pads": 0,
+  "J2": {
+    "board_sha256": "6df9ebcce6e29d266d7bb7d24b372367eb16daa120d0a5a6e2950a59b363c355",
+    "matches": 40,
+    "standoff_centres_mm": [
+      [
+        122.5,
+        9.5
+      ],
+      [
+        122.5,
+        58.5
+      ],
+      [
+        180.5,
+        9.5
+      ],
+      [
+        180.5,
+        58.5
+      ]
+    ],
+    "socket_MPN": "SSW-120-22-G-D-VS-K-TR",
+    "installed_socket_height_mm": 9.78,
+    "Pi_J8_height_mm": 8.5,
+    "spacer_height_mm": 13.0,
+    "nominal_engagement_mm": 5.28,
+    "specified_insertion_range_mm": [
+      3.68,
+      6.35
+    ],
+    "physical_fit_measured": false
+  },
+  "clearance_estimate": {
+    "carrier_parts": 18,
+    "carrier_highest_mm": 1.2,
+    "carrier_reference": "U23",
+    "pi_connector_envelope_excl_j8_mm": 7.1,
+    "nominal_conservative_gap_mm": 4.7
+  },
+  "assembly": {
+    "SMT_top": 220,
+    "SMT_bottom": 0,
+    "THT_manual": 5,
+    "iBOM_browser_offline_verified": 225,
+    "changed_BOM_designators": [
+      "J2"
+    ],
+    "CPL_byte_identical_to_R35": true,
+    "J2_LCSC": "unconfirmed"
+  },
+  "CAM": {
+    "gerber_objects": {
+      "Copper,L1,Top": 7346,
+      "Copper,L2,Inr": 2834,
+      "Copper,L3,Inr": 4387,
+      "Copper,L4,Inr": 4024,
+      "Copper,L5,Inr": 3054,
+      "Copper,L6,Bot": 4351,
+      "Paste,Top": 1119,
+      "Paste,Bot": 0,
+      "Legend,Top": 13645,
+      "Legend,Bot": 284,
+      "Soldermask,Top": 1350,
+      "Soldermask,Bot": 236,
+      "Profile,NP": 12
+    },
+    "drills": {
+      "PTH": 1962,
+      "NPTH": 10
+    },
+    "outline_centerline_mm": [
+      206.8909,
+      97.9934
+    ],
+    "silkscreen_segments_in_MOLEX_label": 63,
+    "j3_front_copper": {
+      "1": [
+        190.0,
+        -43.0,
+        "P32SRC_+5"
+      ],
+      "2": [
+        192.5,
+        -43.0,
+        "P32SRC_GND"
+      ],
+      "3": [
+        195.0,
+        -43.0,
+        "P32SRC_GND"
+      ],
+      "4": [
+        197.5,
+        -43.0,
+        "unconnected-(J3-12V_NC-Pad4)"
+      ]
+    },
+    "old_U8_drill_absent": true,
+    "new_U8_drill_PTH_count": 1,
+    "new_via_land_clear_of_front_mask_and_paste_openings": true
+  }
+}

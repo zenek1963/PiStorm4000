@@ -1,0 +1,9 @@
+IPL_FILTER_PASS codes=8 transitions=56 glitches=56 reset_recovery=1
+IPL_IACK_PASS level=1 vector=73
+IPL_IACK_PASS level=2 vector=74
+IPL_IACK_PASS level=3 vector=75
+IPL_IACK_PASS level=4 vector=76
+IPL_IACK_PASS level=5 vector=77
+IPL_IACK_PASS level=6 vector=78
+IPL_IACK_PASS level=7 vector=79
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:417: $finish called at 46697500 (1ps)

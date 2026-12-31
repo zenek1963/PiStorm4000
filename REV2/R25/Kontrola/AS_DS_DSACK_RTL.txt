@@ -1,0 +1,7 @@
+ASYNC_PORT_PASS width=8 read=1 beats=4 completions=1
+ASYNC_PORT_PASS width=8 read=0 beats=4 completions=1
+ASYNC_PORT_PASS width=16 read=1 beats=2 completions=1
+ASYNC_PORT_PASS width=16 read=0 beats=2 completions=1
+ASYNC_PORT_PASS width=32 read=1 beats=1 completions=1
+ASYNC_PORT_PASS width=32 read=0 beats=1 completions=1
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:444: $finish called at 33687500 (1ps)

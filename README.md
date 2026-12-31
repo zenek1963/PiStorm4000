@@ -6,6 +6,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R18](REV2/R18)** | [PCB i schemat](REV2/R18/Hardware) | [MASTER R18](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R18/PISTORM4000_REV2_R18_MASTER.zip) · [Zatrzask U11 · kompletna magistrala DA](REV2/R18/Kontrola/DA_U11_R18.csv) |
 | **[REV.2 · R17](REV2/R17)** | [PCB i schemat](REV2/R17/Hardware) | [MASTER R17](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R17/PISTORM4000_REV2_R17_MASTER.zip) · [Zatrzask U8 i przełączniki U2–U3](REV2/R17/Kontrola/DA_U8_R17.csv) |
 | **[REV.2 · R16](REV2/R16)** | [PCB i schemat](REV2/R16/Hardware) | [MASTER R16](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R16/PISTORM4000_REV2_R16_MASTER.zip) · [Zatrzask U9 i przełączniki U2–U5](REV2/R16/Kontrola/DA_U9_R16.csv) |
 | **[REV.2 · R15](REV2/R15)** | [PCB i schemat](REV2/R15/Hardware) | [MASTER R15](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R15/PISTORM4000_REV2_R15_MASTER.zip) · [Osiem kanałów DA przez U10 i U4](REV2/R15/Kontrola/DA_U10_R15.csv) |
@@ -25,7 +26,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
 
-W REV.2 R17 domknięto zatrzask U8 dla A12–A19 z odgałęzieniami do przełączników danych U2 i U3. Na płytce pozostało 46 otwartych połączeń na 36 sieciach. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+W REV.2 R18 domknięto zatrzask U11 dla A24–A31 z odgałęzieniami do U2 i U3. Wszystkie 32 linie DA mają ciągłość. Na całej płytce pozostały 32 otwarte połączenia na 29 sieciach. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

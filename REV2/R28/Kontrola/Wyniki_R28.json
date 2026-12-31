@@ -1,0 +1,213 @@
+{
+  "u21_buffer_cases": 8,
+  "fpga_int_pins_reserved_input_only": [
+    132,
+    134
+  ],
+  "stage": "R28",
+  "baseline": "R27",
+  "pcb_sha256": "d1bb5cce8a8102e2df2bea2365200373cf7e40ec8cc976f8906f8aa718e71678",
+  "board_opens_before": 5,
+  "board_opens_after": 3,
+  "open_nets_before": 5,
+  "open_nets_after": 3,
+  "indicator_nets": [
+    {
+      "Siec": "P32SRC_CDONE",
+      "Pady": "U1.34, R7.1, R10.2",
+      "Segmenty": "30",
+      "Przelotki": "4",
+      "Suma_dlugosci_sciezek_mm": "77.172",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_NetQ6_1",
+      "Pady": "R10.1, Q6.1",
+      "Segmenty": "5",
+      "Przelotki": "2",
+      "Suma_dlugosci_sciezek_mm": "9.298",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_NetLED_FPGA_1",
+      "Pady": "Q6.3, LED_FPGA.1",
+      "Segmenty": "2",
+      "Przelotki": "0",
+      "Suma_dlugosci_sciezek_mm": "5.485",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_NetLED_FPGA_2",
+      "Pady": "LED_FPGA.2, RN10.8",
+      "Segmenty": "5",
+      "Przelotki": "2",
+      "Suma_dlugosci_sciezek_mm": "9.385",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_NetLED_1.2_1",
+      "Pady": "Q3.3, LED_1.2.1",
+      "Segmenty": "8",
+      "Przelotki": "0",
+      "Suma_dlugosci_sciezek_mm": "31.497",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_NetQ3_1",
+      "Pady": "R5.1, Q3.1",
+      "Segmenty": "9",
+      "Przelotki": "2",
+      "Suma_dlugosci_sciezek_mm": "54.874",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_NetLED_1.2_2",
+      "Pady": "LED_1.2.2, RN10.5",
+      "Segmenty": "2",
+      "Przelotki": "0",
+      "Suma_dlugosci_sciezek_mm": "7.509",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "pad_geometry_and_net_assignments_match": true,
+  "previous_pad_groups_split": 0,
+  "copper_changes": {
+    "P32SRC_CDONE": {
+      "added": {
+        "segments": 7,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 5,
+        "vias": 0
+      }
+    },
+    "P32SRC_NetLED_1.2_1": {
+      "added": {
+        "segments": 1,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    }
+  },
+  "power_pads": {
+    "P32SRC_GND": 237,
+    "P32SRC_+5": 104,
+    "P32SRC_VCC": 86,
+    "P32SRC_VCC_1.2": 35
+  },
+  "smt_population": {
+    "top": 220,
+    "bottom": 0
+  },
+  "da_complete_nets": 32,
+  "cn651": 96,
+  "drc_errors_except_opens": 0,
+  "drc_warnings": 157,
+  "cleared_drc_warnings": 4,
+  "new_drc_warnings": 0,
+  "schematic_parity_issues": 0,
+  "erc_errors": 0,
+  "erc_warnings": 17,
+  "rtl": {
+    "tas_completed": 8,
+    "tas_reset_aborts": 1,
+    "reset_sense_edges": 2,
+    "ordinary_rmc_inactive_transfers": 2,
+    "cache_inhibit_requests": 24,
+    "cache_inhibit_bus_cycles": 56,
+    "halt_host_requests": 8,
+    "bgack_dma_cases": 2,
+    "ipl_stable_codes": 8,
+    "ipl_transitions": 56,
+    "ipl_rejected_glitches": 56,
+    "ipl_reset_recovery": 1,
+    "ipl_host_iack_vectors": {
+      "1": 73,
+      "2": 74,
+      "3": 75,
+      "4": 76,
+      "5": 77,
+      "6": 78,
+      "7": 79
+    },
+    "fc_memory_requests": 16,
+    "fc_memory_bus_cycles": 40,
+    "fc_iack_vectors": {
+      "1": 73,
+      "2": 74,
+      "3": 75,
+      "4": 76,
+      "5": 77,
+      "6": 78,
+      "7": 79
+    },
+    "rejected_ordinary_fc": [
+      0,
+      3,
+      4,
+      7
+    ],
+    "rw_size_host_requests": 72,
+    "rw_size_bus_cycles": 128,
+    "rw_size_codes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "asynchronous_longword_tests": [
+      {
+        "port_bits": 8,
+        "read": true,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 8,
+        "read": false,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": true,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": false,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": true,
+        "bus_cycles": 1,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": false,
+        "bus_cycles": 1,
+        "host_completions": 1
+      }
+    ],
+    "hold_sterm_reads": 1,
+    "hold_sterm_writes": 1,
+    "off_phase_pulses_ignored": 2,
+    "board_reset_checks": 45,
+    "cpld_reset_checks": 32
+  }
+}

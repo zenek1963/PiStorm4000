@@ -1,0 +1,29 @@
+FC_REJECT_PASS fc=0 bus_cycles=0
+FC_MEMORY_PASS fc=1 read=1 port=8 beats=4
+FC_MEMORY_PASS fc=1 read=0 port=8 beats=4
+FC_MEMORY_PASS fc=1 read=1 port=32 beats=1
+FC_MEMORY_PASS fc=1 read=0 port=32 beats=1
+FC_MEMORY_PASS fc=2 read=1 port=8 beats=4
+FC_MEMORY_PASS fc=2 read=0 port=8 beats=4
+FC_MEMORY_PASS fc=2 read=1 port=32 beats=1
+FC_MEMORY_PASS fc=2 read=0 port=32 beats=1
+FC_REJECT_PASS fc=3 bus_cycles=0
+FC_REJECT_PASS fc=4 bus_cycles=0
+FC_MEMORY_PASS fc=5 read=1 port=8 beats=4
+FC_MEMORY_PASS fc=5 read=0 port=8 beats=4
+FC_MEMORY_PASS fc=5 read=1 port=32 beats=1
+FC_MEMORY_PASS fc=5 read=0 port=32 beats=1
+FC_MEMORY_PASS fc=6 read=1 port=8 beats=4
+FC_MEMORY_PASS fc=6 read=0 port=8 beats=4
+FC_MEMORY_PASS fc=6 read=1 port=32 beats=1
+FC_MEMORY_PASS fc=6 read=0 port=32 beats=1
+FC_REJECT_PASS fc=7 bus_cycles=0
+FC_IACK_PASS level=1 vector=73
+FC_IACK_PASS level=2 vector=74
+FC_IACK_PASS level=3 vector=75
+FC_IACK_PASS level=4 vector=76
+FC_IACK_PASS level=5 vector=77
+FC_IACK_PASS level=6 vector=78
+FC_IACK_PASS level=7 vector=79
+FC_STROBES_PASS accepted_bus_cycles=47
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:460: $finish called at 134457500 (1ps)

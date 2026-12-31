@@ -1,0 +1,64 @@
+BUS_CIIN_N: J400.132 -> U23.17 -> U23.3 -> U1.142; 3.3 V side 84.833 mm
+MC_CIOUT_N_OUT: U1.141 -> U7.5 -> U7.4 -> J400.101; 3.3 V side 56.722 mm
+2 cache-inhibit paths, 2 enables and both FPGA directions verified; 7 whole-board opens
+BGACK: J400.8 to U22.15; U22.5 to U1.106 (88.072 mm), U20.7 (129.597 mm)
+HALT: J400.4 to U21.4; U21.16 to U1.131 (74.630 mm)
+2 KEL paths, 3 receiver pads and 2 buffer enables verified; 7 whole-board opens
+INT2: J400.82 to U21.13; U21.7 to U1.132: 87.656 mm
+INT6: J400.43 to U21.15; U21.5 to U1.134: 79.173 mm
+2 signal paths and common /OE verified; 8 buffer model cases; 7 whole-board opens
+IPL0: J400.120 via U21 to U1.118; Pi output JGPIO.27; 52.381 mm from U21.14 to U1.118
+IPL1: J400.124 via U21 to U1.117; Pi output JGPIO.28; 65.006 mm from U21.12 to U1.117
+IPL2: J400.128 via U21 to U1.116; Pi output JGPIO.3; 75.911 mm from U21.9 to U1.116
+9 IPL nets and 6 FPGA pins verified; 7 whole-board opens
+MC_FC_OUT[0]: U1.113 to U7.6, 30.098 mm; output U7.7 to J400.20
+MC_FC_OUT[1]: U1.114 to U7.9, 33.609 mm; output U7.8 to J400.24
+MC_FC_OUT[2]: U1.115 to U7.10, 33.821 mm; output U7.11 to J400.125
+3 FPGA outputs verified on both sides of U7; 7 whole-board opens
+MC_RW_OUT: U1.97 to U6.2, 103.100 mm; output U6.3 to J400.5
+MC_SIZE_OUT[0]: U1.100 to U6.9, 104.688 mm; output U6.8 to J400.121
+MC_SIZE_OUT[1]: U1.101 to U6.10, 74.184 mm; output U6.11 to J400.129
+3 FPGA outputs verified on both sides of U6; 7 whole-board opens
+P32SRC_AS U1.99 to U6.6: 64.092 mm (track centreline)
+P32SRC_DS U1.98 to U6.5: 77.242 mm (track centreline)
+10 control nets and 8 firmware pins verified; 7 whole-board opens
+P32SRC_RST U21.18 to U1.119: 66.602 mm (track centreline)
+P32SRC_RST U21.18 to U20.18: 42.238 mm (track centreline)
+P4_STERM_3V3 U30.4 to U1.110: 59.404 mm (track centreline)
+P4_STERM_3V3 U30.4 to U20.11: 31.635 mm (track centreline)
+RST, HOLD and STERM: 6 nets verified including both sides of the buffers; 7 board opens
+U11: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 7
+U8: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 7
+U9: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 7
+U10: 8/8 complete DA nets, 16/16 external address/data paths. Board opens: 7
+P32SRC_GND: 237/237 pads; 0 disconnected copper items
+P32SRC_+5: 104/104 pads; 0 disconnected copper items
+P32SRC_VCC: 86/86 pads; 0 disconnected copper items
+P32SRC_VCC_1.2: 35/35 pads; 0 disconnected copper items
+KEL +5 V resistor feeds: 24/24
+Whole-board unconnected items: 7
+KEL: 137/137 nets without gaps; 16 have one pad in the netlist
+Board airwires: 7
+EXT: 5/5 signals, ground and 3.3 V connected; pins 6–8 NC
+A0–A31  32/32    D0–D31  32/32
+Board airwires  7
+Supply and ground pins connected: 55/55
+Whole-board unconnected items: 7
+19 control nets, 79 pads, 7 whole-board opens
+U1.89 to U8.11: 70.673 mm
+U1.89 to U9.11: 44.677 mm
+U1.89 to U10.11: 99.201 mm
+U1.89 to U11.11: 46.280 mm
+LE and BR continuity confirmed. Whole-board opens: 7
+U30.6 to U1.124: 49.955 mm, 2 vias
+U30.6 to U20.22: 30.464 mm, 2 vias
+Both buffered channels have full continuity. Whole-board opens: 7
+P4_IO_SENSE_KELVIN: 2 pads connected, 94.304 mm of planar copper, 6 vias
+P4_CORE_SENSE_KELVIN: 2 pads connected, 70.210 mm of planar copper, 7 vias
+P4_SENSE_1V2: 3 pads connected, 4.155 mm of planar copper, 0 vias
+Supply taps and divider ground connected; whole board: 7 opens
+5/5 Pi control nets connected, 12 pads verified, GPIO3 reserved on U1.77; board opens: 7
+P32SRC_GPIO15: 2 pads, full continuity, 100.297 mm of planar copper
+P32SRC_NetC19_1: 10 pads, full continuity, 107.987 mm of planar copper
+Q1 source feed, four capacitor returns and PI_D[7] mapping verified; 7 board opens
+PI_D[15:0]: 16/16 connected, 16 bidirectional pin assignments verified; board opens: 7

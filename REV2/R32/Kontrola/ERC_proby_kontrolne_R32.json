@@ -1,0 +1,20 @@
+[
+  {
+    "test": "remove_17_new_nc",
+    "type": "isolated_pin_label",
+    "count": 17,
+    "kicad_exit": 5
+  },
+  {
+    "test": "join_J400_13_to_U20_36",
+    "type": "no_connect_connected",
+    "count": 1,
+    "kicad_exit": 5
+  },
+  {
+    "test": "restore_R32",
+    "type": null,
+    "count": 0,
+    "kicad_exit": 0
+  }
+]

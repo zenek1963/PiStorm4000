@@ -1,0 +1,188 @@
+{
+  "u21_buffer_cases": 8,
+  "fpga_int_pins_reserved_input_only": [
+    132,
+    134
+  ],
+  "stage": "R33",
+  "baseline": "R32",
+  "pcb_sha256": "ed5c01bbf977bc3cfacb7acd50f0f51909b001e95c6245c4c3d356cc788f4ca8",
+  "board_opens_before": 0,
+  "board_opens_after": 0,
+  "open_nets_before": 0,
+  "open_nets_after": 0,
+  "final_routing_nets": [
+    {
+      "Siec": "P32SRC_NetQ1_1",
+      "Pady": "R2.1, Q1.1, Q2.3",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P4_CORE_PRE1V8",
+      "Pady": "L1.2, C602.1, U29.6, C329.1, U13.9, U13.10",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P4_PERMIT_RAW",
+      "Pady": "U20.20, R344.1, U24.5",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P4_CORE_BUCK_SW",
+      "Pady": "U29.7, L1.1",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P4_NEW_CYCLE_PERMIT",
+      "Pady": "U24.6, U1.137, R342.1, J1.2",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_NetQ2_1",
+      "Pady": "R19.1, Q2.1",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "pad_geometry_and_net_assignments_match": true,
+  "previous_pad_groups_split": 0,
+  "minimum_verified_load_trace_mm": 0.35,
+  "independent_refilled_drc_errors": 0,
+  "copper_changes": {
+    "segments_and_vias_unchanged": 14703,
+    "pad_geometry_and_connectivity_unchanged": true
+  },
+  "silkscreen": {
+    "placements_changed": 0
+  },
+  "drc_warning_counts_before": {},
+  "drc_warning_counts_after": {},
+  "power_pads": {
+    "P32SRC_GND": 237,
+    "P32SRC_+5": 104,
+    "P32SRC_VCC": 86,
+    "P32SRC_VCC_1.2": 35
+  },
+  "smt_population": {
+    "top": 220,
+    "bottom": 0
+  },
+  "da_complete_nets": 32,
+  "cn651": 96,
+  "drc_errors_except_opens": 0,
+  "drc_warnings": 0,
+  "cleared_drc_warnings": 0,
+  "new_drc_warnings": 0,
+  "schematic_parity_issues": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "cleared_erc_warnings": 0,
+  "explicit_no_connect_pins": 17,
+  "schematic_nets_compared": 423,
+  "xml_pin_assignments": 1336,
+  "xml_export_warnings": 0,
+  "references_changed": {
+    "EXT": "J1",
+    "JGPIO": "J2",
+    "LED_FPGA": "D2",
+    "LED_PI": "D3"
+  },
+  "renamed_footprint_symbol_paths_verified": 4,
+  "other_footprints_with_missing_or_mismatched_symbol_uuid": 83,
+  "rtl": {
+    "tas_completed": 8,
+    "tas_reset_aborts": 1,
+    "reset_sense_edges": 2,
+    "ordinary_rmc_inactive_transfers": 2,
+    "cache_inhibit_requests": 24,
+    "cache_inhibit_bus_cycles": 56,
+    "halt_host_requests": 8,
+    "bgack_dma_cases": 2,
+    "ipl_stable_codes": 8,
+    "ipl_transitions": 56,
+    "ipl_rejected_glitches": 56,
+    "ipl_reset_recovery": 1,
+    "ipl_host_iack_vectors": {
+      "1": 73,
+      "2": 74,
+      "3": 75,
+      "4": 76,
+      "5": 77,
+      "6": 78,
+      "7": 79
+    },
+    "fc_memory_requests": 16,
+    "fc_memory_bus_cycles": 40,
+    "fc_iack_vectors": {
+      "1": 73,
+      "2": 74,
+      "3": 75,
+      "4": 76,
+      "5": 77,
+      "6": 78,
+      "7": 79
+    },
+    "rejected_ordinary_fc": [
+      0,
+      3,
+      4,
+      7
+    ],
+    "rw_size_host_requests": 72,
+    "rw_size_bus_cycles": 128,
+    "rw_size_codes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "asynchronous_longword_tests": [
+      {
+        "port_bits": 8,
+        "read": true,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 8,
+        "read": false,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": true,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": false,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": true,
+        "bus_cycles": 1,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": false,
+        "bus_cycles": 1,
+        "host_completions": 1
+      }
+    ],
+    "hold_sterm_reads": 1,
+    "hold_sterm_writes": 1,
+    "off_phase_pulses_ignored": 2,
+    "board_reset_checks": 45,
+    "cpld_reset_checks": 32
+  }
+}

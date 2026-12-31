@@ -1,0 +1,3 @@
+Siec,KEL,Wejscie_bufora,Wyjscie_bufora,FPGA,CPLD,Przerwy_baza,Przerwy_PCB,Dlugosc_do_FPGA_mm,Dlugosc_do_CPLD_mm
+P32SRC_BGACK,J400.8,U22.15,U22.5,U1.106,U20.7,0,0,88.072,129.597
+P32SRC_HLT,J400.4,U21.4,U21.16,U1.131,,0,0,74.630,

@@ -6,6 +6,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R33](REV2/R33)** | [PCB i schemat](REV2/R33/Hardware) | [MASTER R33](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R33/PISTORM4000_REV2_R33_MASTER.zip) · [Netlista XML](REV2/R33/Kontrola/Pistorm4000_R33.xml) · [3D góra](REV2/R33/3D/PISTORM4000_REV2_R33_3D_gora.png) · [3D dół](REV2/R33/3D/PISTORM4000_REV2_R33_3D_dol.png) |
 | **[REV.2 · R32](REV2/R32)** | [PCB i schemat](REV2/R32/Hardware) | [MASTER R32](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R32/PISTORM4000_REV2_R32_MASTER.zip) · [Kontrola 17 pinów · czysty ERC i DRC](REV2/R32/Kontrola/Piny_NC_R32.csv) |
 | **[REV.2 · R31](REV2/R31)** | [PCB i schemat](REV2/R31/Hardware) | [MASTER R31](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R31/PISTORM4000_REV2_R31_MASTER.zip) · [Nadruk · 0 ostrzeżeń DRC](REV2/R31/Kontrola/Korekta_nadruku_R31.csv) |
 | **[REV.2 · R30](REV2/R30)** | [PCB i schemat](REV2/R30/Hardware) | [MASTER R30](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R30/PISTORM4000_REV2_R30_MASTER.zip) · [Korekta miedzi · 20 sieci](REV2/R30/Kontrola/Korekta_miedzi_R30.csv) |
@@ -40,7 +41,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
 
-W REV.2 R32 oznaczono na schemacie 16 nieużywanych linii KEL i jedno wyjście diagnostyczne CPLD. KiCad potwierdził czysty ERC i DRC oraz 0 otwartych połączeń na całej płytce. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+W REV.2 R33 złącza diagnostyczne i GPIO noszą oznaczenia J1 i J2, a diody FPGA i Pi odpowiednio D2 i D3. Eksport XML, ERC i DRC przeszły bez ostrzeżeń. Płytka ma 0 otwartych połączeń. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

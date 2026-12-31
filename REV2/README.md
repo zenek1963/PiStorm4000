@@ -1,16 +1,20 @@
-# PISTORM4000 REV.2
+# PiStorm4000 REV.2
 
-**R40 · pierwsze zasilenie bez Pi.** Instrukcja prowadzi przez podłączenie zasilacza laboratoryjnego do J3, uruchomienie regulatorów oraz pomiary +5 V, 1,2 V i lokalnego 3,3 V przed założeniem Pi 3A+. Obie instrukcje warsztatowe dotyczą montażu R38.
+R38 zawiera projekt wykonawczy dla Raspberry Pi 3 Model A+ z gniazdem HCTL J2. Do kontroli pierwszego egzemplarza służą trzy kolejne instrukcje. R41 zamyka dokumentację prób stołowych. Wyniki pomiarów wpisuje osoba uruchamiająca fizyczny egzemplarz.
 
-| Czego szukasz? | Pliki |
+## Dokumentacja i pliki
+
+| Materiał | Pliki |
 | --- | --- |
-| Pierwsze zasilenie · R40 | [Instrukcja bez Pi i mapa punktów](Instrukcje/Pierwsze_zasilanie/README.md) · [Karta pomiarowa PDF](Instrukcje/Pierwsze_zasilanie/PISTORM4000_REV2_R40_Pierwsze_zasilanie_bez_Pi.pdf) |
-| Osadzenie Pi i ciągłość J2 · R39 | [Instrukcja J2](Instrukcje/J2/README.md) · [Formularz pomiarowy A4](Instrukcje/J2/PISTORM4000_REV2_R39_Kontrola_J2.pdf) |
-| Projekt i wyniki | [Opis R38](R38/README.md) · [Projekt KiCad](R38/Hardware) · [Wyniki kontroli](R38/Kontrola/Wyniki_R38.json) |
-| Montaż i wykonanie | [MASTER, BOM, iBOM, CPL i pliki JLCPCB](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38) |
-| Widoki złożenia z Pi | [Z góry](R38/3D/PISTORM4000_R38_Pi3Aplus_gora.png) · [Z boku](R38/3D/PISTORM4000_R38_Pi3Aplus_bok.png) |
-| Wcześniejsze wersje | [Archiwum według zakresu prac](Archiwum/README.md) |
+| Projekt KiCad R38 | [Pełny MASTER ZIP](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/PISTORM4000_REV2_R38_MASTER.zip) · [Projekt](R38/Hardware/Pistorm4000.kicad_pro) · [PCB](R38/Hardware/Pistorm4000.kicad_pcb) · [Schemat](R38/Hardware/Pistorm4000.kicad_sch) |
+| Wykonanie i montaż | [Gerbery i wiercenia JLCPCB](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/PISTORM4000_REV2_R38_JLCPCB.zip) · [BOM](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/BOM_JLCPCB_R38.csv) · [CPL](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/CPL_JLCPCB_R38.csv) · [iBOM do otwarcia offline](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R38/PISTORM4000_REV2_R38_iBOM.html) |
+| Kontrola przed włączeniem | [R39 · osadzenie Pi i ciągłość 40 styków](Instrukcje/J2/README.md) · [R40 · zasilanie bez Pi](Instrukcje/Pierwsze_zasilanie/README.md) |
+| Pierwsze włączenie z Pi | [R41 · instrukcja stołowa](Instrukcje/Pierwsze_zasilanie_z_Pi/README.md) · [Karta pomiarowa PDF](Instrukcje/Pierwsze_zasilanie_z_Pi/PISTORM4000_REV2_R41_Pierwsze_zasilanie_z_Pi_3Aplus.pdf) |
 
-**Użytek prywatny i niekomercyjny.** [Warunki i autorzy](../LICENSES.md)
+[3D karty od góry](3D/PISTORM4000_REV2_gora.png) · [3D od spodu](3D/PISTORM4000_REV2_dol.png) · [Złożenie z Pi z góry](R38/3D/PISTORM4000_R38_Pi3Aplus_gora.png) · [Złożenie z boku](R38/3D/PISTORM4000_R38_Pi3Aplus_bok.png)
 
-**English.** [R40 first power-up without the Pi](Instrukcje/Pierwsze_zasilanie/README.md#english) · [R39 first-article inspection](Instrukcje/J2/README.md#english) · [Current prototype and assembly checks](R38/README.md#english) · [Download R38](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38) · [Earlier stages](Archiwum/README.md) · [Private, non-commercial hardware terms](../LICENSES.md)
+[Opis montażu i kontrole R38](R38/README.md) · [Historia REV.2](Archiwum/README.md) · [Wcześniejsze konstrukcje](../Archiwum/README.md) · [Strona główna projektu](../README.md)
+
+**Użytek prywatny i niekomercyjny. Private, non-commercial hardware use only.** [Warunki i autorzy](../LICENSES.md)
+
+**English.** [R39 connector inspection](Instrukcje/J2/README.md#english) · [R40 power-up without the Pi](Instrukcje/Pierwsze_zasilanie/README.md#english) · [R41 bench test with Pi 3A+](Instrukcje/Pierwsze_zasilanie_z_Pi/README.md#english)

@@ -1,0 +1,4 @@
+swap_0_1 RESET_ACCEPT_FAIL|t=1248000|no false level or bounce
+swap_0_2 RESET_ACCEPT_FAIL|t=1248000|no false level or bounce
+swap_1_2 RESET_ACCEPT_FAIL|t=1498000|no false level or bounce
+inverted RESET_ACCEPT_FAIL|t=1118000|original IRQ level

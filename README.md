@@ -6,6 +6,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R29](REV2/R29)** | [PCB i schemat](REV2/R29/Hardware) | [MASTER R29](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R29/PISTORM4000_REV2_R29_MASTER.zip) · [Domknięcie trasowania · 0 przerw](REV2/R29/Kontrola/Trzy_ostatnie_sieci_R29.csv) |
 | **[REV.2 · R28](REV2/R28)** | [PCB i schemat](REV2/R28/Hardware) | [MASTER R28](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R28/PISTORM4000_REV2_R28_MASTER.zip) · [CDONE i dioda 1,2 V](REV2/R28/Kontrola/CDONE_LED_R28.csv) |
 | **[REV.2 · R27](REV2/R27)** | [PCB i schemat](REV2/R27/Hardware) | [MASTER R27](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R27/PISTORM4000_REV2_R27_MASTER.zip) · [Linie /RMC i RESET_SENSE](REV2/R27/Kontrola/RMC_RESET_SENSE_R27.csv) |
 | **[REV.2 · R26](REV2/R26)** | [PCB i schemat](REV2/R26/Hardware) | [MASTER R26](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R26/PISTORM4000_REV2_R26_MASTER.zip) · [Linie /CIIN i /CIOUT](REV2/R26/Kontrola/CIIN_CIOUT_R26.csv) |
@@ -36,7 +37,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
 
-W REV.2 R28 domknięto CDONE i obwód diody 1,2 V. Na całej płytce pozostały 3 otwarte połączenia na 3 sieciach. Wszystkie 32 linie DA mają ciągłość. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+W REV.2 R29 domknięto ostatnie trzy sieci. Po ponownym wypełnieniu stref KiCad potwierdził 0 otwartych połączeń i 0 błędów DRC. Pozostały 153 ostrzeżenia DRC. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

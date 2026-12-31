@@ -1,6 +1,8 @@
 # Produkcja · PiStorm4000 REV.2
 
-Pliki do wykonania pierwszej płytki REV.2 i montażu z gniazdem GPIO J2 HCTL PM254-2-20-S-8.5. Projekt wykonawczy pochodzi z R38. Do pola **Add Gerber File** w JLCPCB wgraj cały ZIP CAM2. W podglądzie sprawdź **6 warstw miedzi** i około **206,89 × 97,99 mm**, z wycięciem przy jednym narożniku. Jeśli formularz nadal pokazuje 2 warstwy lub puste wymiary, wstrzymaj zamówienie.
+Pliki do wykonania pierwszej płytki REV.2 i montażu z gniazdem GPIO J2 HCTL PM254-2-20-S-8.5. Projekt wykonawczy pochodzi z R38. Do pola **Add Gerber File** w JLCPCB wgraj cały ZIP CAM2.
+
+W próbie bez logowania formularz JLCPCB przyjął ZIP CAM2, ale pozostawił zaznaczone 2 warstwy i puste wymiary. Ten sam wynik dała próba z plikami RS-274X bez atrybutów X2. Do wyceny wybierz **6 warstw** i wpisz **206,89 × 97,99 mm**. Przed zatwierdzeniem produkcji sprawdź w podglądzie CAM producenta obie zewnętrzne i wszystkie cztery wewnętrzne warstwy miedzi oraz zamknięty obrys z wycięciem przy narożniku.
 
 | Zastosowanie | Pliki do pobrania |
 | --- | --- |

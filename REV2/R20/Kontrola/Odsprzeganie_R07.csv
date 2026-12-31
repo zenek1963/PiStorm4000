@@ -1,0 +1,5 @@
+Element,Pad,Siec,X_elementu_R06_mm,Y_elementu_R06_mm,X_elementu_R07_mm,Y_elementu_R07_mm,XY_padu_R07_mm,X_przelotki_mm,Y_przelotki_mm,Dlugosc_od_padu_do_przelotki_mm,Warstwa_strefy,Pin_FPGA,Odleglosc_padow_w_linii_prostej_mm
+C16,2,P32SRC_VCC_1.2,110.0,29.0,83.25,52.25,"(84.03, 52.25)",84.05,53.15,0.908,B.Cu,U1.49,2.895
+C16,1,P32SRC_GND,110.0,29.0,83.25,52.25,"(82.47, 52.25)",82.45,51.35,0.908,In1.Cu,,
+C24,2,P32SRC_VCC_1.2,159.0,52.0,93.0,26.25,"(92.22, 26.25)",92.2,25.35,0.908,B.Cu,U1.125,4.069
+C24,1,P32SRC_GND,159.0,52.0,93.0,26.25,"(93.78, 26.25)",94.7,26.3,0.941,In1.Cu,,

@@ -1,0 +1,219 @@
+{
+  "stage": "R20",
+  "baseline": "R19",
+  "pcb_sha256": "861b56d68d2ae674a8693044bf7c71e46275639d6d57631a613017711ddc9689",
+  "board_opens_before": 26,
+  "board_opens_after": 22,
+  "open_nets_before": 26,
+  "open_nets_after": 22,
+  "verified_control_paths": [
+    {
+      "Siec": "P32SRC_AS",
+      "Pady": "U1.99, U6.6",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DS",
+      "Pady": "U1.98, U6.5",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DSACK0",
+      "Pady": "U22.18, U1.103, U20.16",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_DSACK1",
+      "Pady": "U22.16, U1.105, U20.12",
+      "Przerwy_baza": "1",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_P91",
+      "Pady": "U6.7, J400.133, U23.13",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_P92",
+      "Pady": "U6.4, J400.97, U23.15",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P4000_KEL__DSACK0",
+      "Pady": "J400.91, U22.2",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P32SRC_P97",
+      "Pady": "J400.1, U22.4",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P4_AS_SENSE_3V3",
+      "Pady": "U23.7, U20.40",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    },
+    {
+      "Siec": "P4_DS_SENSE_3V3",
+      "Pady": "U23.5, U20.41",
+      "Przerwy_baza": "0",
+      "Przerwy_PCB": "0"
+    }
+  ],
+  "pad_geometry_and_net_assignments_match": true,
+  "previous_pad_groups_split": 0,
+  "copper_changes": {
+    "P32SRC_AS": {
+      "added": {
+        "segments": 45,
+        "vias": 8
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_DS": {
+      "added": {
+        "segments": 60,
+        "vias": 7
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_DSACK0": {
+      "added": {
+        "segments": 10,
+        "vias": 1
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_DSACK1": {
+      "added": {
+        "segments": 4,
+        "vias": 1
+      },
+      "removed": {
+        "segments": 7,
+        "vias": 1
+      }
+    },
+    "P32SRC_GND": {
+      "added": {
+        "segments": 11,
+        "vias": 1
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    },
+    "P32SRC_P77": {
+      "added": {
+        "segments": 16,
+        "vias": 2
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P32SRC_VCC": {
+      "added": {
+        "segments": 13,
+        "vias": 0
+      },
+      "removed": {
+        "segments": 1,
+        "vias": 0
+      }
+    },
+    "P32SRC_VCC_1.2": {
+      "added": {
+        "segments": 48,
+        "vias": 1
+      },
+      "removed": {
+        "segments": 0,
+        "vias": 0
+      }
+    }
+  },
+  "power_pads": {
+    "P32SRC_GND": 237,
+    "P32SRC_+5": 104,
+    "P32SRC_VCC": 86,
+    "P32SRC_VCC_1.2": 35
+  },
+  "smt_population": {
+    "top": 220,
+    "bottom": 0
+  },
+  "da_complete_nets": 32,
+  "cn651": 96,
+  "drc_errors_except_opens": 0,
+  "drc_warnings": 166,
+  "cleared_drc_warnings": 3,
+  "new_drc_warnings": 0,
+  "schematic_parity_issues": 0,
+  "erc_errors": 0,
+  "erc_warnings": 17,
+  "rtl": {
+    "asynchronous_longword_tests": [
+      {
+        "port_bits": 8,
+        "read": true,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 8,
+        "read": false,
+        "bus_cycles": 4,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": true,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 16,
+        "read": false,
+        "bus_cycles": 2,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": true,
+        "bus_cycles": 1,
+        "host_completions": 1
+      },
+      {
+        "port_bits": 32,
+        "read": false,
+        "bus_cycles": 1,
+        "host_completions": 1
+      }
+    ],
+    "hold_sterm_reads": 1,
+    "hold_sterm_writes": 1,
+    "off_phase_pulses_ignored": 2,
+    "board_reset_checks": 45,
+    "cpld_reset_checks": 32
+  }
+}

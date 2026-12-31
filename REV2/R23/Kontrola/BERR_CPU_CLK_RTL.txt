@@ -1,0 +1,5 @@
+BERR_CYCLE_PASS mode=0 result=1
+BERR_CYCLE_PASS mode=1 result=2
+BERR_CYCLE_PASS mode=2 result=2
+BERR_CLOCK_PASS reads=3 normal=1 bus_errors=2 clock_stop=1 relock=1
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:407: $finish called at 14607500 (1ps)

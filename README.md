@@ -6,6 +6,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R23](REV2/R23)** | [PCB i schemat](REV2/R23/Hardware) | [MASTER R23](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R23/PISTORM4000_REV2_R23_MASTER.zip) · [Linie przerwań IPL0–IPL2](REV2/R23/Kontrola/IPL_R23.csv) |
 | **[REV.2 · R22](REV2/R22)** | [PCB i schemat](REV2/R22/Hardware) | [MASTER R22](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R22/PISTORM4000_REV2_R22_MASTER.zip) · [Kody funkcji FC2:FC0](REV2/R22/Kontrola/FC_R22.csv) |
 | **[REV.2 · R21](REV2/R21)** | [PCB i schemat](REV2/R21/Hardware) | [MASTER R21](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R21/PISTORM4000_REV2_R21_MASTER.zip) · [Kierunek R/W i rozmiar transferu SIZ1:SIZ0](REV2/R21/Kontrola/RW_SIZ_R21.csv) |
 | **[REV.2 · R20](REV2/R20)** | [PCB i schemat](REV2/R20/Hardware) | [MASTER R20](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R20/PISTORM4000_REV2_R20_MASTER.zip) · [Stroby /AS, /DS i potwierdzenia /DSACK](REV2/R20/Kontrola/AS_DS_DSACK_R20.csv) |
@@ -30,7 +31,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
 
-W REV.2 R22 domknięto FC0, FC1 i FC2. Na całej płytce pozostało 16 otwartych połączeń na 16 sieciach. Wszystkie 32 linie DA mają ciągłość. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
+W REV.2 R23 domknięto trzy linie przerwań od U21 do FPGA. Na całej płytce pozostało 13 otwartych połączeń na 13 sieciach. Wszystkie 32 linie DA mają ciągłość. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

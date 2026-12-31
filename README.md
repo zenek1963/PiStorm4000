@@ -4,13 +4,15 @@
 
 Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Wybierz wersję płytki, żeby otworzyć jej projekt i pliki wykonawcze.
 
-## REV.2 · kontrola R39 i pliki montażowe R38
+## REV.2 · instrukcje pierwszego egzemplarza
 
-Przed pierwszym zasileniem sprawdź osadzenie Pi 3A+ na dystansach 13 mm i ciągłość wszystkich 40 styków gniazda HCTL J2. **[Instrukcja R39 i karta pomiarowa do druku](REV2/Instrukcje/J2/README.md)**. Pliki R38 służą do wykonania i montażu tej płytki.
+Przed założeniem Raspberry Pi 3A+ sprawdź napięcia na karcie zasilanej z zasilacza laboratoryjnego. Osobna karta pomiarowa obejmuje osadzenie Pi na dystansach 13 mm i sprawdzenie 40 styków GPIO.
+
+[**R40 · pierwsze zasilenie bez Pi**](REV2/Instrukcje/Pierwsze_zasilanie/README.md) · [R39 · osadzenie Pi i kontrola J2](REV2/Instrukcje/J2/README.md)
 
 **[Projekt REV.2](REV2)** · **[Pobierz R38 · MASTER, BOM, iBOM, CPL i Gerbery](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38)** · [Archiwum REV.2](REV2/Archiwum)
 
-**English.** [R39 first-article inspection](REV2/Instrukcje/J2/README.md#english) · [Current prototype and assembly checks](REV2/R38/README.md#english) · [R38 release files](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38) · [Revision history](REV2/Archiwum)
+**English.** [R40 first power-up without the Pi](REV2/Instrukcje/Pierwsze_zasilanie/README.md#english) · [R39 first-article inspection](REV2/Instrukcje/J2/README.md#english) · [Current prototype and assembly checks](REV2/R38/README.md#english) · [R38 release files](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38) · [Revision history](REV2/Archiwum)
 
 ## Wcześniejsze projekty
 

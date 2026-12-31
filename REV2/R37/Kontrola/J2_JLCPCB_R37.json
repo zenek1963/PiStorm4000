@@ -1,0 +1,17 @@
+{
+  "designation": "J2",
+  "manufacturer": "Samtec",
+  "mpn": "SSW-120-22-G-D-VS-K-TR",
+  "lcsc_part_number": "C7322595",
+  "jlcpcb_class": "Extended",
+  "observed_date_local": "2026-12-31",
+  "timezone": "Europe/Warsaw",
+  "jlcpcb_public_assembly_stock": 0,
+  "preorder_offered": true,
+  "preorder_displayed_minimum": 1,
+  "estimated_unit_price_usd_at_qty_1": 16.8772,
+  "query_url": "https://jlcpcb.com/parts/componentSearch?searchTxt=C7322595",
+  "product_url": "https://jlcpcb.com/partdetail/Samtec-SSW_120_22_G_D_VS_KTR/C7322595",
+  "description": "Public JLCPCB Parts Library, tab Pre-order Parts, one exact result. Stock and price can change.",
+  "lcsc_identity_url": "https://www.lcsc.com/product-detail/female-headers_samtec-ssw-120-22-g-d-vs-k-tr_C7322595.html"
+}

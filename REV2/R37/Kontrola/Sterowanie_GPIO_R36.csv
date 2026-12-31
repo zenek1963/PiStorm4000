@@ -1,0 +1,6 @@
+Siec,Zlacze,FPGA,Odgalezienie,Port_FPGA,Kierunek_FPGA,Przerwy_baza,Przerwy_PCB
+P32SRC_GPIO2,J2.3,U1.76,,PI_IPL_N[2],output,0,0
+P32SRC_GPIO3,J2.5,U1.77,,,unused_input,0,0
+P32SRC_GPIO5,J2.29,U1.14,,PI_RESET_REQUEST,input,0,0
+P32SRC_GPIO7,J2.26,U1.3,D1.2,PI_WR,input,0,0
+P32SRC_GPIO24,J2.18,U1.31,R13.2,PI_A[0],input,0,0

@@ -1,0 +1,41 @@
+{
+  "release": "R37",
+  "physical_pcb": "REV.2 R36",
+  "same_as_R36_sha256": {
+    "Hardware/Pistorm4000.kicad_pcb": "6df9ebcce6e29d266d7bb7d24b372367eb16daa120d0a5a6e2950a59b363c355",
+    "Hardware/Pistorm4000.kicad_sch": "e906729b1d5d55ea01368f1f035e0e52cd3619188f2b20d2fcc76e007f5b3492",
+    "Hardware/Pistorm4000.kicad_pro": "ad3023aba82e0449abd75698308ad30641330c93552f62801ffa4bb1b083e0a1",
+    "Hardware/Pistorm4000.kicad_dru": "9a04f3d2c899eb58a81e0a6906efa7b6944d207f8613bf17a29687215f2319b7",
+    "Hardware/Pistorm4000.3dshapes/GPIO_SSW_2x20.step": "ed54f5fcdb73803f6f42ad9b4da9b15775f99bbb2f4a7fcfed2a7597db6a2d54",
+    "Produkcja/PISTORM4000_REV2_R36_JLCPCB.zip": "d21f87c2865d27151218f7661aedbefbff8a257afe54dcfda851bd71238f2118"
+  },
+  "KiCad": "10.0.8",
+  "ERC_violations": 0,
+  "DRC_violations": 0,
+  "open_connections": 0,
+  "schematic_parity_issues": 0,
+  "changed_procurement_fields": [
+    "J2.LCSC Part #"
+  ],
+  "J2_LCSC": "C7322595",
+  "BOM_groups": 59,
+  "SMT_top": 220,
+  "SMT_bottom": 0,
+  "CPL_identical_to_R36": true,
+  "offline_iBOM_verified": 225,
+  "model_fit": {
+    "anchor_PCB_mm": [
+      122.5,
+      9.5
+    ],
+    "spacer_count": 4,
+    "spacer_height_mm": 13,
+    "pi_component_face_mm": 13.0,
+    "J2_mouth_height_mm": 9.78,
+    "pin_engagement_mm": 5.28,
+    "aligned_contacts": 40,
+    "pin_overlap_with_J2_plastic_mm3": 0,
+    "header_plastic_gap_mm": 0.73,
+    "hardware_test": false
+  }
+}

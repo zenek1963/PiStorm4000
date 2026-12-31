@@ -6,6 +6,7 @@ Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A
 
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
+| **[REV.2 · R37](REV2/R37)** | [Montaż Pi 3A+ na PCB R36](REV2/R37/Hardware) | [Wydanie R37 · pliki i BOM](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R37) · [3D góra](REV2/R37/3D/PISTORM4000_R37_Pi3Aplus_gora.png) · [3D bok](REV2/R37/3D/PISTORM4000_R37_Pi3Aplus_bok.png) |
 | **[REV.2 · R36](REV2/R36)** | [PCB i schemat z gniazdem Samtec J2](REV2/R36/Hardware) | [Wydanie R36 · MASTER, Gerbery, BOM, CPL i iBOM](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R36) · [Kontrola PCB i montażu](REV2/R36/Kontrola/Wyniki_R36.json) |
 | **[REV.2 · R35](REV2/R35)** | [PCB i schemat z J3 FDD](REV2/R35/Hardware) | [Wydanie R35 · Gerbery, BOM, CPL i iBOM](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R35) · [Uwagi CAM](REV2/R35/Produkcja/FAB_NOTES_EN.txt) |
 | **[REV.2 · R34](REV2/R34)** | [PCB i schemat](REV2/R34/Hardware) | [MASTER R34](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R34/PISTORM4000_REV2_R34_MASTER.zip) · [233 powiązania PCB–schemat](REV2/R34/Kontrola/Powiazania_symboli_R34.csv) |

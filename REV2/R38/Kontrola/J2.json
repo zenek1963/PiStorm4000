@@ -1,0 +1,47 @@
+{
+  "board_sha256": "ea0166630f642a3a5a501275ea429be770a179f8455b24ac2e7c6db4eefbce89",
+  "matches": 40,
+  "standoff_centres_mm": [
+    [
+      122.5,
+      9.5
+    ],
+    [
+      122.5,
+      58.5
+    ],
+    [
+      180.5,
+      9.5
+    ],
+    [
+      180.5,
+      58.5
+    ]
+  ],
+  "socket_MPN": "PM254-2-20-S-8.5",
+  "installed_socket_height_mm": 9.1,
+  "Pi_J8_height_mm": 8.5,
+  "spacer_height_mm": 13.0,
+  "nominal_engagement_mm": 4.6,
+  "socket_height_tolerance_mm": 0.25,
+  "engagement_socket_tolerance_only_mm": [
+    4.35,
+    4.85
+  ],
+  "minimum_effective_mating_depth_specified_by_HCTL": false,
+  "physical_fit_measured": false,
+  "package": "No posts, vertical SMT",
+  "PCB_land_mm": [
+    1.27,
+    3.43
+  ],
+  "drawing_land_span_options_mm": [
+    8.0,
+    9.0
+  ],
+  "fully_contained_pattern_span_mm": 8.0,
+  "actual_copper_span_mm": 8.64,
+  "terminal_span_max_mm": 7.35,
+  "centred_toe_margin_per_side_mm": 0.645
+}

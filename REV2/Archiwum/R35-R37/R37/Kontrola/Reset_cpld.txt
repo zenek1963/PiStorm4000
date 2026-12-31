@@ -1,0 +1,7 @@
+CPLD_RESET_SCENARIO|1|no host with DNP commissioning ARM and unknown or asserted FPGA inputs
+CPLD_RESET_SCENARIO|2|all eight ADDR, DATA and CTRL bank request combinations
+CPLD_RESET_SCENARIO|3|CPURST isolates CPU bus but preserves reset driver gate
+CPLD_RESET_SCENARIO|4|CPURST removes BG during granted DMA
+CPLD_RESET_SCENARIO|5|PG ARM and READY each override all permissions
+CPLD_RESET_PASS|scenarios=5|checks=32
+Design/tools/v198/validation/tb_cpld_reset_acceptance.sv:90: $finish called at 10442000 (1ps)

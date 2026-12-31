@@ -1,0 +1,15 @@
+{
+  "anchor_PCB_mm": [
+    122.5,
+    9.5
+  ],
+  "spacer_count": 4,
+  "spacer_height_mm": 13,
+  "pi_component_face_mm": 13.0,
+  "J2_mouth_height_mm": 9.1,
+  "pin_engagement_mm": 4.6,
+  "aligned_contacts": 40,
+  "pin_overlap_with_J2_plastic_mm3": 0,
+  "header_plastic_gap_mm": 1.41,
+  "hardware_test": false
+}

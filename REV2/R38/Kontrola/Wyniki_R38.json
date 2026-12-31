@@ -1,0 +1,37 @@
+{
+  "stage": "R38",
+  "physical_artwork": "REV.2 R36",
+  "pcb_sha256": "ea0166630f642a3a5a501275ea429be770a179f8455b24ac2e7c6db4eefbce89",
+  "parent_pcb_sha256": "6df9ebcce6e29d266d7bb7d24b372367eb16daa120d0a5a6e2950a59b363c355",
+  "KiCad": "10.0.8",
+  "ERC_violations": 0,
+  "DRC_violations": 0,
+  "open_connections": 0,
+  "schematic_parity_issues": 0,
+  "symbol_footprint_links": 234,
+  "J2_LCSC": "C3975165",
+  "BOM_changed_designators": [
+    "J2"
+  ],
+  "CPL_byte_identical_to_R37": true,
+  "gerbers_and_drills_byte_identical_to_R37": true,
+  "smd_top": 220,
+  "smd_bottom": 0,
+  "manual_THT": 5,
+  "iBOM_offline_verified": 225,
+  "assembly_fit": {
+    "anchor_PCB_mm": [
+      122.5,
+      9.5
+    ],
+    "spacer_count": 4,
+    "spacer_height_mm": 13,
+    "pi_component_face_mm": 13.0,
+    "J2_mouth_height_mm": 9.1,
+    "pin_engagement_mm": 4.6,
+    "aligned_contacts": 40,
+    "pin_overlap_with_J2_plastic_mm3": 0,
+    "header_plastic_gap_mm": 1.41,
+    "hardware_test": false
+  }
+}

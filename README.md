@@ -4,48 +4,20 @@
 
 Karta procesorowa RetroZen dla Amigi 4000 Desktop Rev.B z Raspberry Pi 3 Model A+ i Emu68. Wybierz wersję płytki, żeby otworzyć jej projekt i pliki wykonawcze.
 
+## REV.2 · aktualne wydanie R38
+
+J2 dla Raspberry Pi 3A+ to **HCTL PM254-2-20-S-8.5 (C3975165)** na dotychczasowych padach. Przy czterech dystansach 13 mm piny wchodzą w gniazdo nominalnie na 4,60 mm. Pliki do montażu i wyniki testów są zebrane w jednym wydaniu.
+
+**[Projekt REV.2](REV2)** · **[Pobierz R38 · MASTER, BOM, iBOM, CPL i Gerbery](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38)** · [Archiwum REV.2](REV2/Archiwum)
+
+**English.** [Current prototype and assembly checks](REV2/R38/README.md#english) · [R38 release files](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R38) · [Revision history](REV2/Archiwum)
+
+## Wcześniejsze projekty
+
 | Wersja | Projekt KiCad | Pliki do pobrania |
 | --- | --- | --- |
-| **[REV.2 · R37](REV2/R37)** | [Montaż Pi 3A+ na PCB R36](REV2/R37/Hardware) | [Wydanie R37 · pliki i BOM](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R37) · [3D góra](REV2/R37/3D/PISTORM4000_R37_Pi3Aplus_gora.png) · [3D bok](REV2/R37/3D/PISTORM4000_R37_Pi3Aplus_bok.png) |
-| **[REV.2 · R36](REV2/R36)** | [PCB i schemat z gniazdem Samtec J2](REV2/R36/Hardware) | [Wydanie R36 · MASTER, Gerbery, BOM, CPL i iBOM](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R36) · [Kontrola PCB i montażu](REV2/R36/Kontrola/Wyniki_R36.json) |
-| **[REV.2 · R35](REV2/R35)** | [PCB i schemat z J3 FDD](REV2/R35/Hardware) | [Wydanie R35 · Gerbery, BOM, CPL i iBOM](https://github.com/zenek1963/PiStorm4000/releases/tag/REV2-R35) · [Uwagi CAM](REV2/R35/Produkcja/FAB_NOTES_EN.txt) |
-| **[REV.2 · R34](REV2/R34)** | [PCB i schemat](REV2/R34/Hardware) | [MASTER R34](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R34/PISTORM4000_REV2_R34_MASTER.zip) · [233 powiązania PCB–schemat](REV2/R34/Kontrola/Powiazania_symboli_R34.csv) |
-| **[REV.2 · R33](REV2/R33)** | [PCB i schemat](REV2/R33/Hardware) | [MASTER R33](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R33/PISTORM4000_REV2_R33_MASTER.zip) · [Netlista XML](REV2/R33/Kontrola/Pistorm4000_R33.xml) · [3D góra](REV2/R33/3D/PISTORM4000_REV2_R33_3D_gora.png) · [3D dół](REV2/R33/3D/PISTORM4000_REV2_R33_3D_dol.png) |
-| **[REV.2 · R32](REV2/R32)** | [PCB i schemat](REV2/R32/Hardware) | [MASTER R32](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R32/PISTORM4000_REV2_R32_MASTER.zip) · [Kontrola 17 pinów · czysty ERC i DRC](REV2/R32/Kontrola/Piny_NC_R32.csv) |
-| **[REV.2 · R31](REV2/R31)** | [PCB i schemat](REV2/R31/Hardware) | [MASTER R31](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R31/PISTORM4000_REV2_R31_MASTER.zip) · [Nadruk · 0 ostrzeżeń DRC](REV2/R31/Kontrola/Korekta_nadruku_R31.csv) |
-| **[REV.2 · R30](REV2/R30)** | [PCB i schemat](REV2/R30/Hardware) | [MASTER R30](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R30/PISTORM4000_REV2_R30_MASTER.zip) · [Korekta miedzi · 20 sieci](REV2/R30/Kontrola/Korekta_miedzi_R30.csv) |
-| **[REV.2 · R29](REV2/R29)** | [PCB i schemat](REV2/R29/Hardware) | [MASTER R29](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R29/PISTORM4000_REV2_R29_MASTER.zip) · [Domknięcie trasowania · 0 przerw](REV2/R29/Kontrola/Trzy_ostatnie_sieci_R29.csv) |
-| **[REV.2 · R28](REV2/R28)** | [PCB i schemat](REV2/R28/Hardware) | [MASTER R28](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R28/PISTORM4000_REV2_R28_MASTER.zip) · [CDONE i dioda 1,2 V](REV2/R28/Kontrola/CDONE_LED_R28.csv) |
-| **[REV.2 · R27](REV2/R27)** | [PCB i schemat](REV2/R27/Hardware) | [MASTER R27](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R27/PISTORM4000_REV2_R27_MASTER.zip) · [Linie /RMC i RESET_SENSE](REV2/R27/Kontrola/RMC_RESET_SENSE_R27.csv) |
-| **[REV.2 · R26](REV2/R26)** | [PCB i schemat](REV2/R26/Hardware) | [MASTER R26](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R26/PISTORM4000_REV2_R26_MASTER.zip) · [Linie /CIIN i /CIOUT](REV2/R26/Kontrola/CIIN_CIOUT_R26.csv) |
-| **[REV.2 · R25](REV2/R25)** | [PCB i schemat](REV2/R25/Hardware) | [MASTER R25](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R25/PISTORM4000_REV2_R25_MASTER.zip) · [Linie BGACK i HLT](REV2/R25/Kontrola/BGACK_HLT_R25.csv) |
-| **[REV.2 · R24](REV2/R24)** | [PCB i schemat](REV2/R24/Hardware) | [MASTER R24](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R24/PISTORM4000_REV2_R24_MASTER.zip) · [Linie przerwań INT2 i INT6](REV2/R24/Kontrola/INT2_INT6_R24.csv) |
-| **[REV.2 · R23](REV2/R23)** | [PCB i schemat](REV2/R23/Hardware) | [MASTER R23](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R23/PISTORM4000_REV2_R23_MASTER.zip) · [Linie przerwań IPL0–IPL2](REV2/R23/Kontrola/IPL_R23.csv) |
-| **[REV.2 · R22](REV2/R22)** | [PCB i schemat](REV2/R22/Hardware) | [MASTER R22](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R22/PISTORM4000_REV2_R22_MASTER.zip) · [Kody funkcji FC2:FC0](REV2/R22/Kontrola/FC_R22.csv) |
-| **[REV.2 · R21](REV2/R21)** | [PCB i schemat](REV2/R21/Hardware) | [MASTER R21](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R21/PISTORM4000_REV2_R21_MASTER.zip) · [Kierunek R/W i rozmiar transferu SIZ1:SIZ0](REV2/R21/Kontrola/RW_SIZ_R21.csv) |
-| **[REV.2 · R20](REV2/R20)** | [PCB i schemat](REV2/R20/Hardware) | [MASTER R20](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R20/PISTORM4000_REV2_R20_MASTER.zip) · [Stroby /AS, /DS i potwierdzenia /DSACK](REV2/R20/Kontrola/AS_DS_DSACK_R20.csv) |
-| **[REV.2 · R19](REV2/R19)** | [PCB i schemat](REV2/R19/Hardware) | [MASTER R19](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R19/PISTORM4000_REV2_R19_MASTER.zip) · [Reset, HOLD i /STERM](REV2/R19/Kontrola/RST_HOLD_STERM_R19.csv) |
-| **[REV.2 · R18](REV2/R18)** | [PCB i schemat](REV2/R18/Hardware) | [MASTER R18](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R18/PISTORM4000_REV2_R18_MASTER.zip) · [Zatrzask U11 · kompletna magistrala DA](REV2/R18/Kontrola/DA_U11_R18.csv) |
-| **[REV.2 · R17](REV2/R17)** | [PCB i schemat](REV2/R17/Hardware) | [MASTER R17](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R17/PISTORM4000_REV2_R17_MASTER.zip) · [Zatrzask U8 i przełączniki U2–U3](REV2/R17/Kontrola/DA_U8_R17.csv) |
-| **[REV.2 · R16](REV2/R16)** | [PCB i schemat](REV2/R16/Hardware) | [MASTER R16](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R16/PISTORM4000_REV2_R16_MASTER.zip) · [Zatrzask U9 i przełączniki U2–U5](REV2/R16/Kontrola/DA_U9_R16.csv) |
-| **[REV.2 · R15](REV2/R15)** | [PCB i schemat](REV2/R15/Hardware) | [MASTER R15](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R15/PISTORM4000_REV2_R15_MASTER.zip) · [Osiem kanałów DA przez U10 i U4](REV2/R15/Kontrola/DA_U10_R15.csv) |
-| **[REV.2 · R14](REV2/R14)** | [PCB i schemat](REV2/R14/Hardware) | [MASTER R14](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R14/PISTORM4000_REV2_R14_MASTER.zip) · [BERR i zegar CPU](REV2/R14/Kontrola/BERR_CPU_CLK_R14.csv) · [Długości zegara](REV2/R14/Kontrola/Dlugosci_CPU_CLK_R14.csv) |
-| **[REV.2 · R13](REV2/R13)** | [PCB i schemat](REV2/R13/Hardware) | [MASTER R13](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R13/PISTORM4000_REV2_R13_MASTER.zip) · [GPIO0–GPIO27 do FPGA](REV2/R13/Kontrola/GPIO_0_27_R13.csv) |
-| **[REV.2 · R12](REV2/R12)** | [PCB i schemat](REV2/R12/Hardware) | [MASTER R12](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R12/PISTORM4000_REV2_R12_MASTER.zip) · [Magistrala danych Raspberry Pi–FPGA](REV2/R12/Kontrola/Magistrala_PI_D_R12.csv) |
-| **[REV.2 · R11](REV2/R11)** | [PCB i schemat](REV2/R11/Hardware) | [MASTER R11](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R11/PISTORM4000_REV2_R11_MASTER.zip) · [GPIO15 i zasilanie za Q1](REV2/R11/Kontrola/GPIO15_zasilanie_R11.csv) |
-| **[REV.2 · R10](REV2/R10)** | [PCB i schemat](REV2/R10/Hardware) | [MASTER R10](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R10/PISTORM4000_REV2_R10_MASTER.zip) · [Ciągłość ADDR_LE i /BR](REV2/R10/Kontrola/Linie_LE_BR_R10.csv) |
-| **[REV.2 · R09](REV2/R09)** | [PCB i schemat](REV2/R09/Hardware) | [MASTER R09](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R09/PISTORM4000_REV2_R09_MASTER.zip) · [Pomiary Kelvin 3,3 V i 1,2 V](REV2/R09/Kontrola/Pomiary_Kelvin_R09.csv) |
-| **[REV.2 · R08](REV2/R08)** | [PCB i schemat](REV2/R08/Hardware) | [MASTER R08](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R08/PISTORM4000_REV2_R08_MASTER.zip) · [Sterowanie /OE i POWER_GOOD](REV2/R08/Kontrola/Sterowanie_magistrali_R08.csv) |
-| **[REV.2 · R07](REV2/R07)** | [PCB i schemat](REV2/R07/Hardware) | [MASTER R07](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R07/PISTORM4000_REV2_R07_MASTER.zip) · [Szyny 3,3 V i 1,2 V](REV2/R07/Kontrola/Szyny_3V3_i_1V2_R07.csv) |
-| **[REV.2 · R06](REV2/R06)** | [PCB i schemat](REV2/R06/Hardware) | [MASTER R06](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R06/PISTORM4000_REV2_R06_MASTER.zip) · [Masa i +5 V](REV2/R06/Kontrola/Masa_i_5V_R06.csv) · [24 tory od KEL](REV2/R06/Kontrola/Tory_5V_KEL_R06.csv) |
-| **[REV.2 · R05](REV2/R05)** | [PCB i schemat](REV2/R05/Hardware) | [MASTER R05](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R05/PISTORM4000_REV2_R05_MASTER.zip) · [Zasilanie FPGA i CPLD](REV2/R05/Kontrola/Zasilanie_FPGA_CPLD_R05.csv) |
-| **[REV.2 · R04](REV2/R04)** | [PCB i schemat](REV2/R04/Hardware) | [MASTER R04](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R04/PISTORM4000_REV2_R04_MASTER.zip) · [KEL](REV2/R04/Kontrola/Ciaglosc_KEL_R04.csv) · [EXT](REV2/R04/Kontrola/Ciaglosc_EXT_R04.csv) |
-| **[REV.2 · R03](REV2/R03)** | [PCB i schemat](REV2/R03/Hardware) | [MASTER R03](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R03/PISTORM4000_REV2_R03_MASTER.zip) · [Ciągłość KEL · 32/32 adresy i 32/32 dane](REV2/R03/Kontrola/Ciaglosc_KEL_R03.csv) |
-| **[REV.2 · R02](REV2/R02)** | [PCB i schemat](REV2/R02/Hardware) | [MASTER R02](https://github.com/zenek1963/PiStorm4000/releases/download/REV2-R02/PISTORM4000_REV2_R02_MASTER.zip) · [3D góra](REV2/R02/PISTORM4000_REV2_R02_3D_gora.png) · [3D dół](REV2/R02/PISTORM4000_REV2_R02_3D_dol.png) |
 | **[Alfa V211.1](Alfa_V211_1)** | [PCB i schemat Alfy](Hardware) | [Pełny pakiet MASTER Alfy](https://github.com/zenek1963/PiStorm4000/releases/download/v211.1/PiStorm4000_V211_1_MASTER_PROTOTYP.zip) · [Pliki wykonawcze Alfy](Fabrication) |
 | **[Beta 1.0 · CAM R1](Beta_1_0)** | [PCB i schemat Bety](Beta_1_0/Hardware) | [ZIP do JLCPCB / Download CAM R1](https://raw.githubusercontent.com/zenek1963/PiStorm4000/main/Beta_1_0/Produkcja/JLCPCB/PiStorm4000_Beta_1_0_CAM_R1_JLCPCB.zip) · [PCB Remark (EN)](Beta_1_0/Produkcja/JLCPCB/Uwagi_CAM_EN.txt) · [Pliki produkcyjne / Fabrication files](Beta_1_0/Produkcja) |
-
-W REV.2 R36 przelotka leży 1,25 mm od pada U8.18. Gniazdo GPIO J2 to Samtec SSW-120-22-G-D-VS-K-TR z dystansami M2,5 × 13 mm do Pi 3A+. Aktualizacja ze schematu obejmuje 234 footprinty bez zmian. Opcjonalne wejście FDD J3 oznaczone „MOLEX Pi4/5” wspomaga KEL z tego samego zasilacza Amigi. ERC i DRC są czyste, a płytka ma 0 otwartych połączeń. Alfa i Beta mają status prototypów. Beta ma nowe rozmieszczenie części i ponownie poprowadzone ścieżki na sześciu warstwach. [Widok Bety z góry](Beta_1_0/PiStorm4000_Beta_1_0_3D_gora.png) · [Widok Bety od spodu](Beta_1_0/PiStorm4000_Beta_1_0_3D_dol.png)
 
 <details>
 <summary>Dokumentacja wcześniejszej wersji Alfa V211.1</summary>

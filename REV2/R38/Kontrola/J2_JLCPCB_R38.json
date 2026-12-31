@@ -1,0 +1,15 @@
+{
+  "ref": "J2",
+  "mpn": "PM254-2-20-S-8.5",
+  "manufacturer": "HCTL",
+  "jlcpcb_code": "C3975165",
+  "classification": "Extended",
+  "public_assembly_stock": 1136,
+  "observed_local": "2026-12-31T12:03:00+01:00",
+  "price_usd_at_qty_1": 0.8339,
+  "product_page": "https://jlcpcb.com/partdetail/HCTL-PM254_2_20_S_85/C3975165",
+  "stock_lookup": "https://jlcpcb.com/parts/componentSearch?searchTxt=C3975165",
+  "drawing": "HCTL PM254-2-N-S-8.5-XX (L9.1), Rev. A, page 1, via Download on product page",
+  "pdf_sha256": "f206832e7aa057ccefa2596d7f2ae530846a284b0468404efe7b00d98853e78c",
+  "pi_drawing": "https://pip-assets.raspberrypi.com/categories/512-raspberry-pi-3-model-a/documents/RP-008328-DS-1-raspberry-pi-3-a-mechanical-drawing.pdf"
+}

@@ -1,0 +1,9 @@
+HALT_PASS mode=0 read=1 result=1 strobes=1 completions=1
+HALT_PASS mode=0 read=0 result=1 strobes=1 completions=1
+HALT_PASS mode=1 read=1 result=4 strobes=1 completions=1
+HALT_PASS mode=1 read=0 result=4 strobes=1 completions=1
+HALT_PASS mode=2 read=1 result=4 strobes=1 completions=1
+HALT_PASS mode=2 read=0 result=4 strobes=1 completions=1
+HALT_PASS mode=3 read=1 result=4 strobes=1 completions=1
+HALT_PASS mode=3 read=0 result=4 strobes=1 completions=1
+Design/tools/v198/validation/tb_board_reset_acceptance.sv:544: $finish called at 35767500 (1ps)
